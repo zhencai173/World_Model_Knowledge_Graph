@@ -1,0 +1,179 @@
+﻿model_id,dataset_name,stage,relation
+M_2311.15127,LVD,pretrain,TRAINED_ON
+M_2311.15127,LVD-F,pretrain,TRAINED_ON
+M_2311.15127,WebVid-10M,evaluation,TRAINED_ON
+M_2311.15127,InternVid-10M,evaluation,TRAINED_ON
+M_2311.15127,UCF-101,evaluation,TRAINED_ON
+M_2311.15127,Objaverse,finetune,TRAINED_ON
+M_2311.15127,MVImgNet,finetune,TRAINED_ON
+M_2603.00585,MicroSim-10K,unspecified,TRAINED_ON
+M_1912.01603,DMControl,evaluation,TRAINED_ON
+M_1912.01603,Atari 100k,evaluation,TRAINED_ON
+M_1912.01603,DeepMind Lab,evaluation,TRAINED_ON
+M_1811.04551,DMControl,evaluation,TRAINED_ON
+M_2301.04104,Atari 2600,evaluation,TRAINED_ON
+M_2301.04104,ProcGen,evaluation,TRAINED_ON
+M_2301.04104,DMLab,evaluation,TRAINED_ON
+M_2301.04104,Minecraft,evaluation,TRAINED_ON
+M_2010.02193,Atari 100k,evaluation,TRAINED_ON
+M_2010.02193,Atari 55 benchmark,evaluation,TRAINED_ON
+M_2010.02193,DMControl,evaluation,TRAINED_ON
+M_2206.14176,nuScenes,unspecified,TRAINED_ON
+M_2301.08243,ImageNet-1K,pretrain,TRAINED_ON
+M_2301.08243,ImageNet-22K,pretrain,TRAINED_ON
+M_2301.08243,CIFAR100,evaluation,TRAINED_ON
+M_2301.08243,Places205,evaluation,TRAINED_ON
+M_2301.08243,iNaturalist18,evaluation,TRAINED_ON
+M_2301.08243,Clevr,evaluation,TRAINED_ON
+M_2312.14125,MSR-VTT,evaluation,TRAINED_ON
+M_2312.14125,UCF-101,evaluation,TRAINED_ON
+M_2312.14125,Kinetics 600,evaluation,TRAINED_ON
+M_2312.14125,Something-Something V2,evaluation,TRAINED_ON
+M_2312.14125,DAVIS 2016,evaluation,TRAINED_ON
+M_2404.08471,HowTo100M,pretrain,TRAINED_ON
+M_2404.08471,Kinetics-400,pretrain,TRAINED_ON
+M_2404.08471,Something-Something V2,pretrain,TRAINED_ON
+M_2404.08471,ImageNet1K,evaluation,TRAINED_ON
+M_2404.08471,AVA,evaluation,TRAINED_ON
+M_2511.00062,nuScenes,pretrain,TRAINED_ON
+M_2511.00062,AgiBot-Beta,finetune,TRAINED_ON
+M_2511.00062,BridgeData,finetune,TRAINED_ON
+M_2511.00062,DROID,finetune,TRAINED_ON
+M_2511.00062,OpenX,finetune,TRAINED_ON
+M_2401.03048,FaceForensics,unspecified,TRAINED_ON
+M_2401.03048,SkyTimelapse,unspecified,TRAINED_ON
+M_2401.03048,UCF101,unspecified,TRAINED_ON
+M_2401.03048,Taichi-HD,unspecified,TRAINED_ON
+M_2408.06072,WebVid,evaluation,TRAINED_ON
+M_2408.06072,LAION-5B,pretrain,TRAINED_ON
+M_2408.06072,COYO-700M,pretrain,TRAINED_ON
+M_1803.10122,CarRacing-v0,evaluation,TRAINED_ON
+M_1803.10122,VizDoom (Take Cover),evaluation,TRAINED_ON
+M_2412.20404,Webvid-10M,pretrain,TRAINED_ON
+M_2412.20404,Panda-70M,pretrain,TRAINED_ON
+M_2412.20404,MiraData,pretrain,TRAINED_ON
+M_2412.20404,Vript,pretrain,TRAINED_ON
+M_2412.20404,LAION,pretrain,TRAINED_ON
+M_2509.24527,VPT,pretrain,TRAINED_ON
+M_2506.09985,Something-Something V2,pretrain,TRAINED_ON
+M_2506.09985,Kinetics 400/600/700,pretrain,TRAINED_ON
+M_2506.09985,HowTo100M,pretrain,TRAINED_ON
+M_2506.09985,YT-Temporal-1B,pretrain,TRAINED_ON
+M_2506.09985,ImageNet,pretrain,TRAINED_ON
+M_2506.09985,Droid,finetune,TRAINED_ON
+M_2506.09985,EPIC-KITCHENS,evaluation,TRAINED_ON
+M_2506.09985,PerceptionTest,evaluation,TRAINED_ON
+M_2204.03458,UCF101,evaluation,TRAINED_ON
+M_2204.03458,BAIR Robot Pushing,evaluation,TRAINED_ON
+M_2204.03458,Kinetics-600,evaluation,TRAINED_ON
+M_2501.03575,RealEstate10K,evaluation,TRAINED_ON
+M_2501.03575,BridgeData,finetune,TRAINED_ON
+M_2501.03575,DAVIS,evaluation,TRAINED_ON
+M_2412.03603,ImageNet,evaluation,TRAINED_ON
+M_2412.03603,MCL-JCV,evaluation,TRAINED_ON
+M_2503.20314,LAION-5B,pretrain,TRAINED_ON
+M_2311.16813,nuScenes,unspecified,TRAINED_ON
+M_2403.06845,nuScenes,pretrain,TRAINED_ON
+M_2210.02303,LAION-400M,pretrain,TRAINED_ON
+M_2308.01898,PandaSet,evaluation,TRAINED_ON
+M_2310.06114,HM3D,pretrain,TRAINED_ON
+M_2310.06114,Language Table,pretrain,TRAINED_ON
+M_2310.06114,Bridge Data,pretrain,TRAINED_ON
+M_2310.06114,RT-1 data,pretrain,TRAINED_ON
+M_2310.06114,Ego4D,pretrain,TRAINED_ON
+M_2310.06114,Something-Something V2,pretrain,TRAINED_ON
+M_2310.06114,EPIC-KITCHENS,pretrain,TRAINED_ON
+M_2310.06114,Matterport Room-to-Room scans,pretrain,TRAINED_ON
+M_2310.06114,LAION-400M,pretrain,TRAINED_ON
+M_2310.06114,ALIGN,pretrain,TRAINED_ON
+M_2310.06114,ActivityNet Captions,finetune,TRAINED_ON
+M_2310.06114,MSR-VTT,evaluation,TRAINED_ON
+M_2310.06114,VATEX,evaluation,TRAINED_ON
+M_2310.06114,SMIT,evaluation,TRAINED_ON
+M_2411.00769,Open-World Video Game Dataset,unspecified,TRAINED_ON
+M_2405.12399,Atari 100k,evaluation,TRAINED_ON
+M_2405.12399,Counter-Strike: Global Offensive Online dataset,pretrain,TRAINED_ON
+M_2602.22208,Minecraft,unspecified,TRAINED_ON
+M_2506.18701,Matrix-Game-MC,pretrain,TRAINED_ON
+M_2506.18701,Matrix-Game-MC,finetune,TRAINED_ON
+M_2506.18701,MineDojo Dataset,pretrain,TRAINED_ON
+M_2603.14938,nuScenes,unspecified,TRAINED_ON
+M_2209.14792,WebVid-10M,pretrain,TRAINED_ON
+M_2209.14792,HD-VILA-100M,pretrain,TRAINED_ON
+M_2209.14792,UCF-101,evaluation,TRAINED_ON
+M_2209.14792,MSR-VTT,evaluation,TRAINED_ON
+M_2404.12377,RT-X,unspecified,TRAINED_ON
+M_2311.16038,nuScenes,unspecified,TRAINED_ON
+M_2303.04116,Waymo open motion dataset,unspecified,TRAINED_ON
+M_2405.04390,OpenScene,unspecified,TRAINED_ON
+M_2406.08481,nuScenes,unspecified,TRAINED_ON
+M_2205.15868,UCF-101,evaluation,TRAINED_ON
+M_2205.15868,Kinetics-600,evaluation,TRAINED_ON
+M_2205.15868,VATEX,pretrain,TRAINED_ON
+M_2205.15868,Howto100M,pretrain,TRAINED_ON
+M_2311.17918,nuScenes,pretrain,TRAINED_ON
+M_2506.08009,VidProM,pretrain,TRAINED_ON
+M_2506.08009,MovieGenBench,evaluation,TRAINED_ON
+M_2501.08325,GF-Minecraft,unspecified,TRAINED_ON
+M_2501.14729,nuScenes,unspecified,TRAINED_ON
+M_2501.14729,OmniDrive-nuScenes,unspecified,TRAINED_ON
+M_2510.19195,DriveObj3D,unspecified,TRAINED_ON
+M_2311.01017,nuScenes,unspecified,TRAINED_ON
+M_2311.01017,KITTI Odometry,unspecified,TRAINED_ON
+M_2311.01017,Argoverse2,unspecified,TRAINED_ON
+M_2311.13549,nuScenes,unspecified,TRAINED_ON
+M_2408.14837,ViZDoom,pretrain,TRAINED_ON
+M_2412.18607,nuPlan,unspecified,TRAINED_ON
+M_2412.18607,Navsim,unspecified,TRAINED_ON
+M_2504.08388,Minecraft,unspecified,TRAINED_ON
+M_2505.18650,nuScenes,unspecified,TRAINED_ON
+M_2309.09777,nuScenes,pretrain,TRAINED_ON
+M_2309.17080,Wayve UK Urban Driving Dataset,pretrain,TRAINED_ON
+M_2402.15391,Platformers,pretrain,TRAINED_ON
+M_2402.15391,RT1,pretrain,TRAINED_ON
+M_2402.15391,CoinRun,evaluation,TRAINED_ON
+M_2410.18084,CarlaSC,unspecified,TRAINED_ON
+M_2410.18084,Waymo Open Dataset,unspecified,TRAINED_ON
+M_2507.00603,nuScenes,unspecified,TRAINED_ON
+M_2512.19133,nuScenes,unspecified,TRAINED_ON
+M_2503.20523,Internal Wayve Dataset,pretrain,TRAINED_ON
+M_2510.10125,DROID,unspecified,TRAINED_ON
+M_2604.08995,DL3DV-10K,pretrain,TRAINED_ON
+M_2604.08995,RealEstate10K,pretrain,TRAINED_ON
+M_2604.08995,OmniWorld-CityWalk,pretrain,TRAINED_ON
+M_2604.08995,SpatialVid-HD,pretrain,TRAINED_ON
+M_2211.02556,ERA5,unspecified,TRAINED_ON
+M_2301.10343,CMIP6,unspecified,TRAINED_ON
+M_2605.05163,PhysDB,unspecified,TRAINED_ON
+M_2501.08983,OSM,unspecified,TRAINED_ON
+M_2501.08983,GoogleEarth,unspecified,TRAINED_ON
+M_2501.08983,CityTopia,unspecified,TRAINED_ON
+M_2305.16291,Minecraft,unspecified,TRAINED_ON
+M_2508.08086,Matrix-Pano,unspecified,TRAINED_ON
+M_2411.05619,Open X-Embodiment,unspecified,TRAINED_ON
+M_2411.06559,Mind2Web-Live,unspecified,TRAINED_ON
+M_2309.00610,CityGen Datasets,unspecified,TRAINED_ON
+M_2309.00610,OSM,unspecified,TRAINED_ON
+M_2309.00610,GoogleEarth,unspecified,TRAINED_ON
+M_2411.11844,Genex-DB,unspecified,TRAINED_ON
+M_2510.21682,3D-FRONT,unspecified,TRAINED_ON
+M_2602.14721,WebArena,unspecified,TRAINED_ON
+M_2503.02904,SurgToolLoc-2022,unspecified,TRAINED_ON
+M_2505.20171,Memory Maze,unspecified,TRAINED_ON
+M_2505.20171,Minecraft,unspecified,TRAINED_ON
+M_2603.25716,HM-World,unspecified,TRAINED_ON
+M_2603.14482,Ego4D,evaluation,TRAINED_ON
+M_2603.14482,EPIC-KITCHENS,evaluation,TRAINED_ON
+M_2603.14482,NYUv2,evaluation,TRAINED_ON
+M_2603.14482,Something-Something V2,pretrain,TRAINED_ON
+M_2603.14482,LVD-142M,pretrain,TRAINED_ON
+M_2603.14482,YT-1B,pretrain,TRAINED_ON
+M_2603.14482,ADE20K,evaluation,TRAINED_ON
+M_2603.14482,PASCAL VOC12,evaluation,TRAINED_ON
+M_2503.18945,Sintel,evaluation,TRAINED_ON
+M_2503.18945,BONN,evaluation,TRAINED_ON
+M_2503.18945,KITTI,evaluation,TRAINED_ON
+M_2503.18945,TUM-dynamics,evaluation,TRAINED_ON
+M_2503.18945,ScanNet,evaluation,TRAINED_ON
+M_2507.21809,World Labs,evaluation,TRAINED_ON
+M_2507.21809,Tanks and Temples,evaluation,TRAINED_ON

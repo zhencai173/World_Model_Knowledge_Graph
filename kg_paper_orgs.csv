@@ -1,0 +1,726 @@
+﻿paper_id,org_id,org_name,country,type
+1612.00222,I4210090411,Google DeepMind,GB,company
+1612.00341,I63966007,Massachusetts Institute of Technology,US,education
+1706.01433,I4210090411,Google DeepMind,GB,company
+1803.10122,I1291425158,Google,US,company
+1803.10122,ORG_IDSIA,IDSIA (Swiss AI Lab),CH,facility
+1803.10122,ORG_NNAISENSE,NNAISENSE,CH,company
+1811.04551,I1291425158,Google,US,company
+1811.04551,I4210090411,Google DeepMind,GB,company
+1811.04551,I143288331,Hasso Plattner Institute,DE,facility
+1811.04551,I2801253297,Southmead Hospital,GB,healthcare
+1811.04551,I27837315,University of Michigan,US,education
+1811.04551,I185261750,University of Toronto,CA,education
+1911.08265,I4210090411,Google DeepMind,GB,company
+1911.08265,I45129253,University College London,GB,education
+1912.01603,I1291425158,Google,US,company
+1912.01603,I45129253,University College London,GB,education
+1912.01603,I185261750,University of Toronto,CA,education
+2002.09405,I97018004,Stanford University,US,education
+2010.02193,I1291425158,Google,US,company
+2010.02193,I40120149,University of Oxford,GB,education
+2010.02193,I185261750,University of Toronto,CA,education
+2010.03409,I4210090411,Google DeepMind,GB,company
+2104.15060,I185261750,University of Toronto,CA,education
+2111.00210,I4405259049,Shanghai Qi Zhi Institute,CN,facility
+2111.00210,I99065089,Tsinghua University,CN,education
+2111.00210,I95457486,"University of California, Berkeley",US,education
+2202.09481,I157485424,Korea Advanced Institute of Science and Technology,KR,education
+2202.09481,I102322142,"Rutgers, The State University of New Jersey",US,education
+2202.11214,I27837315,University of Michigan,US,education
+2203.04955,I36258959,University of California San Diego,US,education
+2204.03458,I1291425158,Google,US,company
+2205.15868,I4210100255,Beijing Academy of Artificial Intelligence,CN,other
+2205.15868,I99065089,Tsinghua University,CN,education
+2206.09328,I881766915,Nanjing University,CN,education
+2206.09328,I183067930,Shanghai Jiao Tong University,CN,education
+2206.14176,I95457486,"University of California, Berkeley",US,education
+2207.05608,I1291425158,Google,US,company
+2209.00588,I114457229,University of Geneva,CH,education
+2209.14792,ORG_META,Meta,US,company
+2210.02303,I1291425158,Google,US,company
+2210.02399,I1291425158,Google,US,company
+2210.02399,I45129253,University College London,GB,education
+2210.02399,I27837315,University of Michigan,US,education
+2210.13382,I136199984,Harvard University,US,education
+2210.13382,I63966007,Massachusetts Institute of Technology,US,education
+2211.02556,I2250955327,Huawei,CN,company
+2211.11018,I4405256866,ByteDance,CN,company
+2212.02500,I4210127875,NVIDIA,US,company
+2212.12794,I4210090411,Google DeepMind,GB,company
+2301.04104,I4210090411,Google DeepMind,GB,company
+2301.04104,I185261750,University of Toronto,CA,education
+2301.08243,I5023651,McGill University,CA,education
+2301.08243,ORG_META,Meta,US,company
+2301.08243,I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,facility
+2301.08243,I57206974,New York University,US,education
+2301.10343,I1290206253,Microsoft,US,company
+2301.10343,ORG_SCALED_FOUNDATIONS,Scaled Foundations,US,company
+2301.10343,I161318765,"University of California, Los Angeles",US,education
+2302.01330,I172675005,Nanyang Technological University,SG,education
+2303.04116,I4405257466,Computer Vision Laboratory,CH,facility
+2303.04116,I35440088,ETH Zurich,CH,education
+2303.04116,I99464096,KU Leuven,BE,education
+2303.04116,I4210109712,Max Planck Institute for Informatics,DE,facility
+2303.07109,I200332995,TU Dortmund University,DE,education
+2304.02637,I63966007,Massachusetts Institute of Technology,US,education
+2305.10626,I74973139,Carnegie Mellon University,US,education
+2305.10626,I145311948,Johns Hopkins University,US,education
+2305.10626,I63966007,Massachusetts Institute of Technology,US,education
+2305.10626,I36258959,University of California San Diego,US,education
+2305.10626,ORG_UIUC,University of Illinois Urbana-Champaign,US,education
+2305.14992,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2305.16291,ORG_CALTECH,California Institute of Technology,US,education
+2305.16291,I4210127875,NVIDIA,US,company
+2305.16291,I97018004,Stanford University,US,education
+2305.16291,I86519309,The University of Texas at Austin,US,education
+2305.16291,ORG_UW_MADISON,University of Wisconsin-Madison,US,education
+2307.06135,ORG_CSIRO_DATA61,CSIRO Data61,AU,facility
+2307.06135,ORG_QUT,Queensland University of Technology,AU,education
+2307.06135,ORG_ADELAIDE,University of Adelaide,AU,education
+2308.01898,I63966007,Massachusetts Institute of Technology,US,education
+2308.01898,I185261750,University of Toronto,CA,education
+2308.01898,ORG_WAABI,Waabi,CA,company
+2308.15560,I1291425158,Google,US,company
+2308.15560,I4210090411,Google DeepMind,GB,company
+2309.00610,I172675005,Nanyang Technological University,SG,education
+2309.09777,ORG_GIGAAI,GigaAI,CN,company
+2309.09777,I99065089,Tsinghua University,CN,education
+2309.16400,I62916508,Technical University of Munich,DE,education
+2309.17080,ORG_WAYVE,Wayve,GB,company
+2310.01361,I183067930,Shanghai Jiao Tong University,CN,education
+2310.01361,I99065089,Tsinghua University,CN,education
+2310.01361,I201448701,University of Washington,US,education
+2310.02207,I63966007,Massachusetts Institute of Technology,US,education
+2310.02601,I177725633,Chinese University of Hong Kong,HK,education
+2310.02601,I200769079,Hong Kong University of Science and Technology,HK,education
+2310.02601,I889458895,University of Hong Kong,HK,education
+2310.06114,I4210090411,Google DeepMind,GB,company
+2310.06114,I63966007,Massachusetts Institute of Technology,US,education
+2310.06114,I154425047,University of Alberta,CA,education
+2310.09615,I99065089,Tsinghua University,CN,education
+2310.16828,I36258959,University of California San Diego,US,education
+2311.01017,I185261750,University of Toronto,CA,education
+2311.03622,I40120149,University of Oxford,GB,education
+2311.07222,I136199984,Harvard University,US,education
+2311.07222,I63966007,Massachusetts Institute of Technology,US,education
+2311.11762,I102335020,Karlsruhe Institute of Technology,DE,education
+2311.12198,I76130692,Zhejiang University,CN,education
+2311.13384,ORG_SNU,Seoul National University,KR,education
+2311.13549,I126520041,University of Science and Technology of China,CN,education
+2311.15127,ORG_STABILITY_AI,Stability AI,GB,company
+2311.16038,I99065089,Tsinghua University,CN,education
+2311.16038,I95457486,"University of California, Berkeley",US,education
+2311.16813,I4401726805,MEGVII,CN,company
+2311.16813,I126520041,University of Science and Technology of China,CN,education
+2311.17918,I4210121405,Centre for Artificial Intelligence and Robotics,IN,facility
+2311.17918,I19820366,Chinese Academy of Sciences,CN,government
+2311.17918,I4210112150,Institute of Automation,CN,facility
+2311.17918,I4210165038,University of Chinese Academy of Sciences,CN,education
+2311.17982,I881766915,Nanjing University,CN,education
+2311.17982,I172675005,Nanyang Technological University,SG,education
+2311.17982,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2312.02934,I24943067,Fudan University,CN,education
+2312.03876,ORG_ARGONNE,Argonne National Laboratory,US,facility
+2312.03876,I74973139,Carnegie Mellon University,US,education
+2312.03876,ORG_PENN_STATE,Pennsylvania State University,US,education
+2312.03876,I161318765,"University of California, Los Angeles",US,education
+2312.05230,I145311948,Johns Hopkins University,US,education
+2312.05230,I36258959,University of California San Diego,US,education
+2312.09109,I45928872,Alibaba Group,CN,company
+2312.09109,I47720641,Huazhong University of Science and Technology,CN,education
+2312.09109,I183067930,Shanghai Jiao Tong University,CN,education
+2312.14125,I74973139,Carnegie Mellon University,US,education
+2312.15796,I4210090411,Google DeepMind,GB,company
+2401.03048,I56590836,Monash University,AU,education
+2401.03048,I41198531,Nanjing University of Posts and Telecommunications,CN,education
+2401.03048,I172675005,Nanyang Technological University,SG,education
+2401.03048,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2401.09985,I99065089,Tsinghua University,CN,education
+2402.06275,I62916508,Technical University of Munich,DE,education
+2402.08268,I95457486,"University of California, Berkeley",US,education
+2402.15391,I4210090411,Google DeepMind,GB,company
+2402.16720,I183067930,Shanghai Jiao Tong University,CN,education
+2402.17177,I186143895,Lehigh University,US,education
+2402.17177,I1290206253,Microsoft,US,company
+2403.00564,I4405259049,Shanghai Qi Zhi Institute,CN,facility
+2403.00564,I99065089,Tsinghua University,CN,education
+2403.02622,I116953780,Tongji University,CN,education
+2403.02622,I99065089,Tsinghua University,CN,education
+2403.02622,I117965899,University of Hawaiʻi at Mānoa,US,education
+2403.02622,I204512498,University of Macau,MO,education
+2403.05131,I14243506,Hong Kong Polytechnic University,HK,education
+2403.05131,I157485424,Korea Advanced Institute of Science and Technology,KR,education
+2403.05131,I35928602,Kyung Hee University,KR,education
+2403.06845,I19820366,Chinese Academy of Sciences,CN,government
+2403.06845,I4210112150,Institute of Automation,CN,facility
+2403.06845,I4210165038,University of Chinese Academy of Sciences,CN,education
+2403.09630,I200769079,Hong Kong University of Science and Technology,HK,education
+2403.09630,I889458895,University of Hong Kong,HK,education
+2403.09631,I63966007,Massachusetts Institute of Technology,US,education
+2403.09631,I183067930,Shanghai Jiao Tong University,CN,education
+2403.09631,I90610280,South China University of Technology,CN,education
+2403.09631,I161318765,"University of California, Los Angeles",US,education
+2403.19438,I14243506,Hong Kong Polytechnic University,HK,education
+2403.19438,I4401726805,MEGVII,CN,company
+2403.19438,I126520041,University of Science and Technology of China,CN,education
+2403.19438,ORG_WHU,Wuhan University,CN,education
+2404.02903,I4210127875,NVIDIA,US,company
+2404.02903,ORG_UIUC,University of Illinois Urbana-Champaign,US,education
+2404.03575,I14243506,Hong Kong Polytechnic University,HK,education
+2404.03575,I126520041,University of Science and Technology of China,CN,education
+2404.08471,I1294671590,Centre National de la Recherche Scientifique,FR,government
+2404.08471,I36672615,"Courant Institute School of Mathematics, Computing, and Data Science",US,education
+2404.08471,I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,government
+2404.08471,I4210152518,Laboratoire d'Informatique Gaspard-Monge,FR,facility
+2404.08471,ORG_META,Meta,US,company
+2404.08471,I57206974,New York University,US,education
+2404.08471,I4210154111,Université Gustave Eiffel,FR,education
+2404.08471,I2746051580,Université Paris Sciences et Lettres,FR,education
+2404.12377,I200769079,Hong Kong University of Science and Technology,HK,education
+2404.12377,I63966007,Massachusetts Institute of Technology,US,education
+2404.13026,I205783295,Cornell University,US,education
+2404.13026,I63966007,Massachusetts Institute of Technology,US,education
+2404.13026,I97018004,Stanford University,US,education
+2404.18202,I165932596,National University of Singapore,SG,education
+2404.18202,I76130692,Zhejiang University,CN,education
+2405.03520,I19820366,Chinese Academy of Sciences,CN,government
+2405.03520,I4210112150,Institute of Automation,CN,facility
+2405.04390,I4405270328,Ant Group,CN,company
+2405.04390,I21193070,Beijing Jiaotong University,CN,education
+2405.04390,I139759216,Beijing University of Posts and Telecommunications,CN,education
+2405.04390,I200769079,Hong Kong University of Science and Technology,HK,education
+2405.04390,I20231570,Peking University,CN,education
+2405.04390,I99065089,Tsinghua University,CN,education
+2405.12399,I1290206253,Microsoft,US,company
+2405.12399,ORG_EDINBURGH,University of Edinburgh,GB,education
+2405.12399,I114457229,University of Geneva,CH,education
+2405.13063,I887064364,University of Amsterdam,NL,education
+2405.13063,I241749,University of Cambridge,GB,education
+2405.15223,I99065089,Tsinghua University,CN,education
+2405.17398,I200769079,Hong Kong University of Science and Technology,HK,education
+2406.01361,I9736820,École de Technologie Supérieure,CA,education
+2406.01733,I165932596,National University of Singapore,SG,education
+2406.06485,I145311948,Johns Hopkins University,US,education
+2406.06485,I57206974,New York University,US,education
+2406.08481,I19820366,Chinese Academy of Sciences,CN,government
+2406.08481,I4210112150,Institute of Automation,CN,facility
+2406.08481,I4210165038,University of Chinese Academy of Sciences,CN,education
+2406.08632,I20089843,Princeton University,US,education
+2406.08632,I201448701,University of Washington,US,education
+2406.09394,I97018004,Stanford University,US,education
+2406.09455,ORG_MAITRIX,Maitrix.org,US,facility
+2406.09455,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2406.09455,I36258959,University of California San Diego,US,education
+2406.10788,ORG_QUT,Queensland University of Technology,AU,education
+2406.10788,ORG_ADELAIDE,University of Adelaide,AU,education
+2406.13945,I21193070,Beijing Jiaotong University,CN,education
+2406.13945,I4405263052,Tsinghua Shenzhen International Graduate School,CN,education
+2406.13945,I99065089,Tsinghua University,CN,education
+2406.14540,I4405256866,ByteDance,CN,company
+2406.14540,I200769079,Hong Kong University of Science and Technology,HK,education
+2406.18043,ORG_GHENT,Ghent University,BE,education
+2406.18043,I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,facility
+2406.18043,ORG_SERVICENOW,ServiceNow,CA,company
+2406.18043,ORG_VERSES_AI,VERSES AI,US,company
+2406.19320,I114457229,University of Geneva,CH,education
+2407.00118,I24943067,Fudan University,CN,education
+2407.01392,I62916508,Technical University of Munich,DE,education
+2407.05679,ORG_BAIDU,Baidu,CN,company
+2408.06072,I99065089,Tsinghua University,CN,education
+2408.12588,I165932596,National University of Singapore,SG,education
+2408.14837,I1291425158,Google,US,company
+2408.14837,I4210090411,Google DeepMind,GB,company
+2408.14837,ORG_TAU,Tel Aviv University,IL,education
+2408.15511,I139759216,Beijing University of Posts and Telecommunications,CN,education
+2408.15511,I4387153335,China Telecom,CN,company
+2408.15511,I19820366,Chinese Academy of Sciences,CN,government
+2408.15511,I17145004,Northwestern Polytechnical University,CN,education
+2408.15511,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2409.08750,I4210103986,JD.com,CN,company
+2409.08750,I99065089,Tsinghua University,CN,education
+2409.12278,ORG_GATECH,Georgia Institute of Technology,US,education
+2409.18964,ORG_UIUC,University of Illinois Urbana-Champaign,US,education
+2410.05363,I177725633,Chinese University of Hong Kong,HK,education
+2410.05363,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2410.05363,I889458895,University of Hong Kong,HK,education
+2410.10394,I157773358,Sun Yat-sen University,CN,education
+2410.12822,I1290206253,Microsoft,US,company
+2410.13571,I19820366,Chinese Academy of Sciences,CN,government
+2410.13571,I4210112150,Institute of Automation,CN,facility
+2410.13571,I20231570,Peking University,CN,education
+2410.13571,I62916508,Technical University of Munich,DE,education
+2410.13571,I4210165038,University of Chinese Academy of Sciences,CN,education
+2410.13720,ORG_META,Meta,US,company
+2410.15461,I200769079,Hong Kong University of Science and Technology,HK,education
+2410.15461,I20231570,Peking University,CN,education
+2410.18072,I82880672,Beihang University,CN,education
+2410.18072,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,education
+2410.18072,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2410.18072,I889458895,University of Hong Kong,HK,education
+2410.18084,I74973139,Carnegie Mellon University,US,education
+2410.18084,I172675005,Nanyang Technological University,SG,education
+2410.18084,I165932596,National University of Singapore,SG,education
+2410.18084,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2410.18975,I114027177,University of North Carolina at Chapel Hill,US,education
+2410.19355,I172675005,Nanyang Technological University,SG,education
+2410.19355,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2410.19355,I889458895,University of Hong Kong,HK,education
+2411.00769,I19820366,Chinese Academy of Sciences,CN,government
+2411.00769,I177725633,Chinese University of Hong Kong,HK,education
+2411.00769,I2802624667,Hefei Institutes of Physical Science,CN,facility
+2411.00769,I200769079,Hong Kong University of Science and Technology,HK,education
+2411.00769,I126520041,University of Science and Technology of China,CN,education
+2411.02385,I4405256866,ByteDance,CN,company
+2411.02385,I174306211,Technion – Israel Institute of Technology,IL,education
+2411.02385,I99065089,Tsinghua University,CN,education
+2411.02397,ORG_META,Meta,US,company
+2411.02397,ORG_STONY_BROOK,Stony Brook University,US,education
+2411.05619,I881766915,Nanjing University,CN,education
+2411.06559,ORG_OSU,The Ohio State University,US,education
+2411.11844,I145311948,Johns Hopkins University,US,education
+2411.13807,I177725633,Chinese University of Hong Kong,HK,education
+2411.13807,I200769079,Hong Kong University of Science and Technology,HK,education
+2411.13807,I2250955327,Huawei,CN,company
+2411.14499,I99065089,Tsinghua University,CN,education
+2411.16375,I200769079,Hong Kong University of Science and Technology,HK,education
+2411.16375,I172675005,Nanyang Technological University,SG,education
+2411.16375,I76130692,Zhejiang University,CN,education
+2411.16800,ORG_XMU,Xiamen University,CN,education
+2411.17189,I161318765,"University of California, Los Angeles",US,education
+2411.17189,ORG_UTAH,University of Utah,US,education
+2412.00131,I20231570,Peking University,CN,education
+2412.00596,ORG_UPITT,University of Pittsburgh,US,education
+2412.03572,I57206974,New York University,US,education
+2412.03603,I2250653659,Tencent,CN,company
+2412.03795,I57206974,New York University,US,education
+2412.03795,I20089843,Princeton University,US,education
+2412.05337,ORG_TURING_INC,Turing Inc.,JP,company
+2412.07446,ORG_INTEL,Intel,US,company
+2412.07772,ORG_ADOBE,Adobe,US,company
+2412.07772,I63966007,Massachusetts Institute of Technology,US,education
+2412.09624,I145311948,Johns Hopkins University,US,education
+2412.12870,ORG_UFL,University of Florida,US,education
+2412.14957,I4210156054,Athena Research and Innovation Center In Information Communication & Knowledge Technologies,GR,facility
+2412.14957,I177477856,Politecnico di Torino,IT,education
+2412.14957,I887064364,University of Amsterdam,NL,education
+2412.14957,I138689650,University of Padua,IT,education
+2412.18607,I4210121405,Centre for Artificial Intelligence and Robotics,IN,facility
+2412.18607,I19820366,Chinese Academy of Sciences,CN,government
+2412.18607,I4210112150,Institute of Automation,CN,facility
+2412.18607,I4210165038,University of Chinese Academy of Sciences,CN,education
+2412.19505,I200769079,Hong Kong University of Science and Technology,HK,education
+2412.19505,I4401726824,Horizon Robotics,CN,company
+2412.19505,I881766915,Nanjing University,CN,education
+2412.20404,ORG_HPCAI_TECH,HPC-AI Tech,SG,company
+2412.20720,I24943067,Fudan University,CN,education
+2412.20720,I40120149,University of Oxford,GB,education
+2501.00103,ORG_LIGHTRICKS,Lightricks,IL,company
+2501.03575,I4210127875,NVIDIA,US,company
+2501.08325,I889458895,University of Hong Kong,HK,education
+2501.08983,I172675005,Nanyang Technological University,SG,education
+2501.09038,I4210090411,Google DeepMind,GB,company
+2501.09038,I58918642,"Sofia University ""St. Kliment Ohridski""",BG,education
+2501.10100,I35440088,ETH Zurich,CH,education
+2501.11260,I76130692,Zhejiang University,CN,education
+2501.14729,I47720641,Huazhong University of Science and Technology,CN,education
+2501.14729,I889458895,University of Hong Kong,HK,education
+2501.16411,I4391768151,Toyota Research Institute,US,facility
+2501.16411,I95457486,"University of California, Berkeley",US,education
+2501.16411,I1174212,University of Southern California,US,education
+2502.06764,I136199984,Harvard University,US,education
+2502.07469,ORG_JKU_LINZ,Johannes Kepler University Linz,AT,education
+2502.07469,ORG_UKAEA,United Kingdom Atomic Energy Authority,GB,government
+2502.10248,ORG_STEPFUN,StepFun,CN,company
+2502.11831,ORG_META,Meta,US,company
+2502.11831,I4210154111,Université Gustave Eiffel,FR,education
+2502.11831,ORG_EHESS,École des Hautes Études en Sciences Sociales,FR,education
+2502.13092,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2502.13092,I180726961,Shenzhen University,CN,education
+2502.13092,I889458895,University of Hong Kong,HK,education
+2502.20694,I1291425158,Google,US,company
+2502.20694,I204983213,Harbin Institute of Technology,CN,education
+2502.20694,I63966007,Massachusetts Institute of Technology,US,education
+2502.20694,I4210127875,NVIDIA,US,company
+2502.20694,I36258959,University of California San Diego,US,education
+2502.20694,I95457486,"University of California, Berkeley",US,education
+2503.02143,ORG_UFL,University of Florida,US,education
+2503.02904,ORG_NAAMII,NAAMII,NP,facility
+2503.03751,I185261750,University of Toronto,CA,education
+2503.04416,ORG_WUERZBURG,University of Würzburg,DE,education
+2503.07418,I4405256866,ByteDance,CN,company
+2503.07418,I4210112150,Institute of Automation,CN,facility
+2503.07418,I4210165038,University of Chinese Academy of Sciences,CN,education
+2503.09642,ORG_HPCAI_TECH,HPC-AI Tech,SG,company
+2503.09642,I165932596,National University of Singapore,SG,education
+2503.13952,I4210165038,University of Chinese Academy of Sciences,CN,education
+2503.18945,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2503.18945,I76130692,Zhejiang University,CN,education
+2503.20314,I45928872,Alibaba Group,CN,company
+2503.20523,ORG_WAYVE,Wayve,GB,company
+2503.20746,I99065089,Tsinghua University,CN,education
+2503.21755,I177725633,Chinese University of Hong Kong,HK,education
+2503.21755,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2503.21755,I183067930,Shanghai Jiao Tong University,CN,education
+2504.00983,I97018004,Stanford University,US,education
+2504.02792,I4391768151,Toyota Research Institute,US,facility
+2504.02792,I201448701,University of Washington,US,education
+2504.02918,I887064364,University of Amsterdam,NL,education
+2504.02918,I193223587,University of Trento,IT,education
+2504.08388,I1290206253,Microsoft,US,company
+2504.12369,I172675005,Nanyang Technological University,SG,education
+2504.12369,I20231570,Peking University,CN,education
+2504.16081,I170897317,Duke University,US,education
+2504.16081,I151746483,University of Waterloo,CA,education
+2504.16464,I200769079,Hong Kong University of Science and Technology,HK,education
+2504.16464,I20231570,Peking University,CN,education
+2504.16693,I180726961,Shenzhen University,CN,education
+2504.20995,I136199984,Harvard University,US,education
+2505.09694,I177725633,Chinese University of Hong Kong,HK,education
+2505.09694,I204983213,Harbin Institute of Technology,CN,education
+2505.09694,I183067930,Shanghai Jiao Tong University,CN,education
+2505.13211,ORG_SAND_AI,Sand.ai,CN,company
+2505.14357,I99065089,Tsinghua University,CN,education
+2505.18650,I20231570,Peking University,CN,education
+2505.18926,I21193070,Beijing Jiaotong University,CN,education
+2505.20171,I20089843,Princeton University,US,education
+2505.20171,I97018004,Stanford University,US,education
+2505.20353,I161318765,"University of California, Los Angeles",US,education
+2505.20353,I32971472,Yale University,US,education
+2505.21020,I2250653659,Tencent,CN,company
+2505.21020,I99065089,Tsinghua University,CN,education
+2505.21020,I126520041,University of Science and Technology of China,CN,education
+2505.22421,I20231570,Peking University,CN,education
+2505.22421,I95457486,"University of California, Berkeley",US,education
+2506.01103,I24943067,Fudan University,CN,education
+2506.01103,I172675005,Nanyang Technological University,SG,education
+2506.01103,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2506.01103,I183067930,Shanghai Jiao Tong University,CN,education
+2506.01103,I99065089,Tsinghua University,CN,education
+2506.01103,I126520041,University of Science and Technology of China,CN,education
+2506.01103,I76130692,Zhejiang University,CN,education
+2506.02327,I200769079,Hong Kong University of Science and Technology,HK,education
+2506.02327,I145311948,Johns Hopkins University,US,education
+2506.02918,ORG_COHERE,Cohere,CA,company
+2506.02918,ORG_EDINBURGH,University of Edinburgh,GB,education
+2506.02918,ORG_UMONTREAL,Université de Montréal,CA,education
+2506.02918,ORG_VUB,Vrije Universiteit Brussel,BE,education
+2506.03157,I78988378,Renmin University of China,CN,education
+2506.03157,I99065089,Tsinghua University,CN,education
+2506.04363,I200769079,Hong Kong University of Science and Technology,HK,education
+2506.04363,I4210150358,Institut Systèmes Intelligents et de Robotique,FR,facility
+2506.04363,I39804081,Sorbonne Université,FR,education
+2506.08009,I86519309,The University of Texas at Austin,US,education
+2506.09985,ORG_META,Meta,US,company
+2506.09985,I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,facility
+2506.09985,I45683168,Polytechnique Montréal,CA,education
+2506.18701,ORG_SKYWORK_AI,Skywork AI,SG,company
+2506.23135,I99065089,Tsinghua University,CN,education
+2506.24113,I200769079,Hong Kong University of Science and Technology,HK,education
+2506.24113,I4401726824,Horizon Robotics,CN,company
+2506.24113,I881766915,Nanjing University,CN,education
+2506.24113,I172675005,Nanyang Technological University,SG,education
+2506.24113,I20231570,Peking University,CN,education
+2506.24113,I2250653659,Tencent,CN,company
+2507.00603,I4210112150,Institute of Automation,CN,facility
+2507.00603,ORG_LI_AUTO,Li Auto,CN,company
+2507.00603,I165932596,National University of Singapore,SG,education
+2507.00603,ORG_PCL,Peng Cheng Laboratory,CN,facility
+2507.00603,I99065089,Tsinghua University,CN,education
+2507.05169,I74973139,Carnegie Mellon University,US,education
+2507.05169,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2507.13428,I154570441,"University of California, Santa Barbara",US,education
+2507.21809,I2250653659,Tencent,CN,company
+2508.03645,ORG_FREIBURG,University of Freiburg,DE,education
+2508.03645,ORG_UTN,University of Technology Nuremberg,DE,education
+2508.08086,I19820366,Chinese Academy of Sciences,CN,government
+2508.08086,I200769079,Hong Kong University of Science and Technology,HK,education
+2508.16212,I881766915,Nanjing University,CN,education
+2508.17600,I172675005,Nanyang Technological University,SG,education
+2508.17600,I99065089,Tsinghua University,CN,education
+2509.07996,I200769079,Hong Kong University of Science and Technology,HK,education
+2509.07996,I4401726824,Horizon Robotics,CN,company
+2509.07996,I172675005,Nanyang Technological University,SG,education
+2509.07996,I165932596,National University of Singapore,SG,education
+2509.07996,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2509.07996,I62916508,Technical University of Munich,DE,education
+2509.07996,I99065089,Tsinghua University,CN,education
+2509.07996,I204512498,University of Macau,MO,education
+2509.07996,I76130692,Zhejiang University,CN,education
+2509.11628,I200769079,Hong Kong University of Science and Technology,HK,education
+2509.11628,I165932596,National University of Singapore,SG,education
+2509.11628,I183067930,Shanghai Jiao Tong University,CN,education
+2509.11628,I99065089,Tsinghua University,CN,education
+2509.12201,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+2509.12201,I76130692,Zhejiang University,CN,education
+2509.15130,I3133055985,Westlake University,CN,education
+2509.20358,I200769079,Hong Kong University of Science and Technology,HK,education
+2509.20358,I889458895,University of Hong Kong,HK,education
+2509.20358,ORG_UPENN,University of Pennsylvania,US,education
+2509.24527,I4210090411,Google DeepMind,GB,company
+2510.08398,I14243506,Hong Kong Polytechnic University,HK,education
+2510.08398,I157773358,Sun Yat-sen University,CN,education
+2510.08398,I99065089,Tsinghua University,CN,education
+2510.10125,I97018004,Stanford University,US,education
+2510.11512,I40120149,University of Oxford,GB,education
+2510.16732,ORG_ASTAR,"Agency for Science, Technology and Research (A*STAR)",SG,facility
+2510.16732,I205237279,Nankai University,CN,education
+2510.16732,I152815399,Singapore University of Technology and Design,SG,education
+2510.16732,ORG_TJUT,Tianjin University of Technology,CN,education
+2510.16732,ORG_UESTC,University of Electronic Science and Technology of China,CN,education
+2510.19195,I47720641,Huazhong University of Science and Technology,CN,education
+2510.19195,I20231570,Peking University,CN,education
+2510.19788,ORG_BASIS,Basis Research Institute,US,facility
+2510.19788,I205783295,Cornell University,US,education
+2510.19788,ORG_DFKI,DFKI,DE,facility
+2510.19788,I136199984,Harvard University,US,education
+2510.19788,I63966007,Massachusetts Institute of Technology,US,education
+2510.19788,I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,facility
+2510.19788,I241749,University of Cambridge,GB,education
+2510.19818,I4210143797,Sony,JP,company
+2510.19818,I201448701,University of Washington,US,education
+2510.21682,I47720641,Huazhong University of Science and Technology,CN,education
+2511.00062,I4210127875,NVIDIA,US,company
+2511.08536,I186143895,Lehigh University,US,education
+2511.08536,ORG_TAMU,Texas A&M University,US,education
+2511.08536,ORG_NOTRE_DAME,University of Notre Dame,US,education
+2511.09057,ORG_IFM,Institute of Foundation Models,AE,facility
+2511.09057,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2511.13021,I74973139,Carnegie Mellon University,US,education
+2511.13021,I145894827,Indian Institute of Technology Kharagpur,IN,education
+2511.13021,I181343428,University of Zagreb,HR,education
+2511.17792,I35440088,ETH Zurich,CH,education
+2511.17792,I881766915,Nanjing University,CN,education
+2511.17792,I62916508,Technical University of Munich,DE,education
+2511.19836,I126520041,University of Science and Technology of China,CN,education
+2511.19836,I76130692,Zhejiang University,CN,education
+2511.23465,I84218800,"University of California, Davis",US,education
+2512.00306,I183067930,Shanghai Jiao Tong University,CN,education
+2512.04040,ORG_ADOBE,Adobe,US,company
+2512.08931,I99065089,Tsinghua University,CN,education
+2512.10958,I172675005,Nanyang Technological University,SG,education
+2512.10958,I165932596,National University of Singapore,SG,education
+2512.11226,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,education
+2512.11226,ORG_MIROMIND,MiroMind AI,CN,company
+2512.11226,ORG_XPENG,XPeng Motors,CN,company
+2512.11226,ORG_XIDIAN,Xidian University,CN,education
+2512.14014,I4210127875,NVIDIA,US,company
+2512.14014,ORG_PANASONIC,Panasonic,JP,company
+2512.14014,I161318765,"University of California, Los Angeles",US,education
+2512.14614,I82880672,Beihang University,CN,education
+2512.14614,I200769079,Hong Kong University of Science and Technology,HK,education
+2512.14614,I2250653659,Tencent,CN,company
+2512.15621,I35440088,ETH Zurich,CH,education
+2512.15621,I16609230,Hunan University,CN,education
+2512.15621,I102335020,Karlsruhe Institute of Technology,DE,education
+2512.15621,I40120149,University of Oxford,GB,education
+2512.16093,I99065089,Tsinghua University,CN,education
+2512.19133,I4210112150,Institute of Automation,CN,facility
+2512.19133,ORG_LI_AUTO,Li Auto,CN,company
+2512.19133,I4210165038,University of Chinese Academy of Sciences,CN,education
+2512.21577,I74973139,Carnegie Mellon University,US,education
+2512.21577,I97018004,Stanford University,US,education
+2601.00051,I4387153335,China Telecom,CN,company
+2601.00051,I24943067,Fudan University,CN,education
+2601.00393,ORG_CREATEAI,CreateAI,CN,company
+2601.00393,I4210112150,Institute of Automation,CN,facility
+2601.01528,I177725633,Chinese University of Hong Kong,HK,education
+2601.01528,I185261750,University of Toronto,CA,education
+2601.03665,I57206974,New York University,US,education
+2601.04137,I200769079,Hong Kong University of Science and Technology,HK,education
+2601.04137,I20231570,Peking University,CN,education
+2601.11087,I76130692,Zhejiang University,CN,education
+2601.15282,I4405256866,ByteDance,CN,company
+2601.15282,I20231570,Peking University,CN,education
+2601.16007,I168719708,City University of Hong Kong,HK,education
+2601.16007,I205783295,Cornell University,US,education
+2601.16007,I14243506,Hong Kong Polytechnic University,HK,education
+2601.16007,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2601.16007,I165932596,National University of Singapore,SG,education
+2601.16007,I20231570,Peking University,CN,education
+2601.16007,I114027177,University of North Carolina at Chapel Hill,US,education
+2601.16007,I126520041,University of Science and Technology of China,CN,education
+2601.20499,I145311948,Johns Hopkins University,US,education
+2601.20499,I99065089,Tsinghua University,CN,education
+2601.20499,I126520041,University of Science and Technology of China,CN,education
+2601.21282,I166416128,DEVCOM Army Research Laboratory,US,government
+2601.21282,I4210143797,Sony,JP,company
+2601.21282,I4210088792,United States Army,US,government
+2601.21282,I2802705668,United States Army Combat Capabilities Development Command,US,other
+2601.21282,I161318765,"University of California, Los Angeles",US,education
+2601.21282,I32971472,Yale University,US,education
+2601.21896,ORG_HOHAI,Hohai University,CN,education
+2601.21896,ORG_XIDIAN,Xidian University,CN,education
+2601.21998,I200769079,Hong Kong University of Science and Technology,HK,education
+2601.21998,I3045169105,Southern University of Science and Technology,CN,education
+2601.21998,I157773358,Sun Yat-sen University,CN,education
+2601.21998,I99065089,Tsinghua University,CN,education
+2601.21998,I889458895,University of Hong Kong,HK,education
+2601.21998,I114027177,University of North Carolina at Chapel Hill,US,education
+2601.21998,I76130692,Zhejiang University,CN,education
+2602.00268,I13955877,Bar-Ilan University,IL,education
+2602.01630,I19820366,Chinese Academy of Sciences,CN,government
+2602.01630,I20231570,Peking University,CN,education
+2602.01630,I183067930,Shanghai Jiao Tong University,CN,education
+2602.01630,I99065089,Tsinghua University,CN,education
+2602.01630,I4210165038,University of Chinese Academy of Sciences,CN,education
+2602.01801,I13955877,Bar-Ilan University,IL,education
+2602.01801,I197251160,Hebrew University of Jerusalem,IL,education
+2602.02002,ORG_BYD,BYD,CN,company
+2602.02002,ORG_GIGAAI,GigaAI,CN,company
+2602.02002,I4210112150,Institute of Automation,CN,facility
+2602.02214,I86519309,The University of Texas at Austin,US,education
+2602.02214,I99065089,Tsinghua University,CN,education
+2602.02393,I200769079,Hong Kong University of Science and Technology,HK,education
+2602.02393,I205237279,Nankai University,CN,education
+2602.02958,I1311688040,Amazon,US,company
+2602.02958,I86519309,The University of Texas at Austin,US,education
+2602.02958,I95457486,"University of California, Berkeley",US,education
+2602.03747,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,education
+2602.03747,I4401726870,Didi Chuxing,CN,company
+2602.03747,I1290206253,Microsoft,US,company
+2602.03747,I889458895,University of Hong Kong,HK,education
+2602.04789,I82880672,Beihang University,CN,education
+2602.04789,I200769079,Hong Kong University of Science and Technology,HK,education
+2602.04789,I172675005,Nanyang Technological University,SG,education
+2602.06028,I156087764,"University of California, Merced",US,education
+2602.06028,I151746483,University of Waterloo,CA,education
+2602.06949,I200769079,Hong Kong University of Science and Technology,HK,education
+2602.06949,I157485424,Korea Advanced Institute of Science and Technology,KR,education
+2602.06949,I4210127875,NVIDIA,US,company
+2602.06949,I97018004,Stanford University,US,education
+2602.06949,I86519309,The University of Texas at Austin,US,education
+2602.06949,I36258959,University of California San Diego,US,education
+2602.06949,I95457486,"University of California, Berkeley",US,education
+2602.06949,I185261750,University of Toronto,CA,education
+2602.06949,I201448701,University of Washington,US,education
+2602.07050,I136199984,Harvard University,US,education
+2602.07050,I5023651,McGill University,CA,education
+2602.07854,I165932596,National University of Singapore,SG,education
+2602.07854,I20231570,Peking University,CN,education
+2602.07854,I78988378,Renmin University of China,CN,education
+2602.07854,I183067930,Shanghai Jiao Tong University,CN,education
+2602.07854,I99065089,Tsinghua University,CN,education
+2602.08025,I139660479,Central South University,CN,education
+2602.08025,I172675005,Nanyang Technological University,SG,education
+2602.08025,I165932596,National University of Singapore,SG,education
+2602.08025,I4405261251,The Hong Kong University of Science and Technology (Guangzhou),CN,education
+2602.08971,I25355098,Chang'an University,CN,education
+2602.08971,I19820366,Chinese Academy of Sciences,CN,government
+2602.08971,I165932596,National University of Singapore,SG,education
+2602.08971,I20231570,Peking University,CN,education
+2602.08971,I20089843,Princeton University,US,education
+2602.08971,I183067930,Shanghai Jiao Tong University,CN,education
+2602.08971,I99065089,Tsinghua University,CN,education
+2602.08971,I889458895,University of Hong Kong,HK,education
+2602.08971,I126520041,University of Science and Technology of China,CN,education
+2602.10095,I63966007,Massachusetts Institute of Technology,US,education
+2602.10104,I165932596,National University of Singapore,SG,education
+2602.10825,I4405256866,ByteDance,CN,company
+2602.10825,ORG_XMU,Xiamen University,CN,education
+2602.12271,I74973139,Carnegie Mellon University,US,education
+2602.14721,I76130692,Zhejiang University,CN,education
+2602.18690,I592451,Indiana University,US,education
+2602.18690,I4210119109,Indiana University Bloomington,US,education
+2602.22208,I57206974,New York University,US,education
+2602.22960,I45928872,Alibaba Group,CN,company
+2602.22960,I99065089,Tsinghua University,CN,education
+2602.22960,I126520041,University of Science and Technology of China,CN,education
+2602.23376,ORG_BITC,Beijing Information Technology College,CN,education
+2603.00585,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,education
+2603.00585,I2801228662,Peking Union Medical College Hospital,CN,healthcare
+2603.03482,I1290206253,Microsoft,US,company
+2603.03482,ORG_EDINBURGH,University of Edinburgh,GB,education
+2603.03485,I4210093996,Dolby,US,company
+2603.03485,I111979921,Northwestern University,US,education
+2603.04379,I4405256866,ByteDance,CN,company
+2603.04379,I20231570,Peking University,CN,education
+2603.04379,I4405279436,Shanghai Innovation Institute,CN,education
+2603.06331,I19820366,Chinese Academy of Sciences,CN,government
+2603.06331,I62916508,Technical University of Munich,DE,education
+2603.06331,I4210165038,University of Chinese Academy of Sciences,CN,education
+2603.09086,I98358874,Delft University of Technology,NL,education
+2603.09086,I887968799,RWTH Aachen University,DE,education
+2603.09488,I177725633,Chinese University of Hong Kong,HK,education
+2603.09488,I145311948,Johns Hopkins University,US,education
+2603.09488,I90610280,South China University of Technology,CN,education
+2603.09488,I156087764,"University of California, Merced",US,education
+2603.09488,I3133055985,Westlake University,CN,education
+2603.14482,ORG_META,Meta,US,company
+2603.14938,I2250955327,Huawei,CN,company
+2603.14938,I76130692,Zhejiang University,CN,education
+2603.17117,I185261750,University of Toronto,CA,education
+2603.18636,I82880672,Beihang University,CN,education
+2603.18636,I19820366,Chinese Academy of Sciences,CN,government
+2603.18636,I4210112150,Institute of Automation,CN,facility
+2603.18636,I20231570,Peking University,CN,education
+2603.18636,I99065089,Tsinghua University,CN,education
+2603.18636,I126520041,University of Science and Technology of China,CN,education
+2603.19979,ORG_XPENG,XPeng Motors,CN,company
+2603.22286,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2603.25716,I47720641,Huazhong University of Science and Technology,CN,education
+2603.25887,ORG_IFM,Institute of Foundation Models,AE,facility
+2603.25887,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2603.27469,I36258959,University of California San Diego,US,education
+2603.28489,I889458895,University of Hong Kong,HK,education
+2604.02330,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+2604.02330,I4210142583,Snap,US,company
+2604.02330,I40120149,University of Oxford,GB,education
+2604.02330,I185261750,University of Toronto,CA,education
+2604.03118,I200769079,Hong Kong University of Science and Technology,HK,education
+2604.07209,ORG_INSPATIO,InSpatio Team,CN,facility
+2604.07209,I76130692,Zhejiang University,CN,education
+2604.07607,I97018004,Stanford University,US,education
+2604.07607,I36258959,University of California San Diego,US,education
+2604.07991,I4210137199,Aerospace Information Research Institute,CN,education
+2604.07991,I19820366,Chinese Academy of Sciences,CN,government
+2604.07991,I194450716,Jilin University,CN,education
+2604.08995,ORG_SKYWORK_AI,Skywork AI,SG,company
+2604.17397,I95457486,"University of California, Berkeley",US,education
+2604.18564,I889458895,University of Hong Kong,HK,education
+2604.19092,I20231570,Peking University,CN,education
+2604.19092,I99065089,Tsinghua University,CN,education
+2604.20289,ORG_XPENG,XPeng Motors,CN,company
+2604.21221,I154570441,"University of California, Santa Barbara",US,education
+2604.21686,I4405279436,Shanghai Innovation Institute,CN,education
+2604.21686,I74801974,The University of Tokyo,JP,education
+2604.22748,I74973139,Carnegie Mellon University,US,education
+2604.22748,I177725633,Chinese University of Hong Kong,HK,education
+2604.22748,I200769079,Hong Kong University of Science and Technology,HK,education
+2604.22748,I172675005,Nanyang Technological University,SG,education
+2604.22748,I165932596,National University of Singapore,SG,education
+2604.22748,I79891267,Singapore Management University,SG,education
+2604.22748,I152815399,Singapore University of Technology and Design,SG,education
+2604.22748,I74801974,The University of Tokyo,JP,education
+2604.22748,I95457486,"University of California, Berkeley",US,education
+2604.22748,I241749,University of Cambridge,GB,education
+2604.22748,I889458895,University of Hong Kong,HK,education
+2604.22748,I40120149,University of Oxford,GB,education
+2604.22748,I201448701,University of Washington,US,education
+2604.22828,I82880672,Beihang University,CN,education
+2605.00080,I35440088,ETH Zurich,CH,education
+2605.00080,I136199984,Harvard University,US,education
+2605.00080,I172675005,Nanyang Technological University,SG,education
+2605.00080,I20089843,Princeton University,US,education
+2605.00080,I97018004,Stanford University,US,education
+2605.00080,I74801974,The University of Tokyo,JP,education
+2605.00080,I95457486,"University of California, Berkeley",US,education
+2605.00080,I40120149,University of Oxford,GB,education
+2605.03941,I27837315,University of Michigan,US,education
+2605.05163,I82880672,Beihang University,CN,education
+2605.05163,I183067930,Shanghai Jiao Tong University,CN,education
+2607.02642,I99065089,Tsinghua University,CN,education
+2607.06216,ORG_MOXIN,Moxin Technology,CN,company
+2607.06291,ORG_ALAYA_LAB,Alaya Lab,CN,facility
+2607.28993,I45928872,Alibaba Group,CN,company
+2607.28993,I183935753,King's College London,GB,education
+2607.28993,I183067930,Shanghai Jiao Tong University,CN,education
+2607.28993,I99065089,Tsinghua University,CN,education
+2607.28993,I28407311,University of Manchester,GB,education
+2607.28993,I87445476,Xi'an Jiaotong University,CN,education
+TR-GENIE2-2024,I4210090411,Google DeepMind,GB,company
+TR-GENIE3-2025,I4210090411,Google DeepMind,GB,company
+TR-MARBLE-2025,ORG_WORLD_LABS,World Labs,US,company
+TR-OASIS-2024,ORG_DECART,Decart,IL,company
+TR-OASIS-2024,ORG_ETCHED,Etched,US,company
+TR-SORA-2024,ORG_OPENAI,OpenAI,US,company

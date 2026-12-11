@@ -1,0 +1,441 @@
+﻿model_id,domain_name,relation
+M_2311.15127,General World Simulation,APPLIED_TO
+M_2311.15127,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2310.16828,Reinforcement Learning & Control,APPLIED_TO
+M_2310.16828,Embodied AI & Robotics,APPLIED_TO
+M_2202.09481,Reinforcement Learning & Control,APPLIED_TO
+M_2202.09481,General World Simulation,APPLIED_TO
+M_2406.01361,Reinforcement Learning & Control,APPLIED_TO
+M_2406.01361,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2603.00585,Weather & Scientific Simulation,APPLIED_TO
+M_2603.00585,General World Simulation,APPLIED_TO
+M_1912.01603,Reinforcement Learning & Control,APPLIED_TO
+M_1811.04551,Reinforcement Learning & Control,APPLIED_TO
+M_2301.04104,Reinforcement Learning & Control,APPLIED_TO
+M_2301.04104,General World Simulation,APPLIED_TO
+M_2301.04104,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2209.00588,Reinforcement Learning & Control,APPLIED_TO
+M_2209.00588,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2406.19320,Reinforcement Learning & Control,APPLIED_TO
+M_2111.00210,Reinforcement Learning & Control,APPLIED_TO
+M_2111.00210,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2010.02193,Reinforcement Learning & Control,APPLIED_TO
+M_2010.02193,Embodied AI & Robotics,APPLIED_TO
+M_2010.02193,General World Simulation,APPLIED_TO
+M_2206.14176,Embodied AI & Robotics,APPLIED_TO
+M_2206.14176,Reinforcement Learning & Control,APPLIED_TO
+M_2301.08243,General World Simulation,APPLIED_TO
+M_2312.14125,General World Simulation,APPLIED_TO
+M_2412.00131,General World Simulation,APPLIED_TO
+M_2312.09109,General World Simulation,APPLIED_TO
+M_2404.08471,General World Simulation,APPLIED_TO
+M_2511.00062,Autonomous Driving,APPLIED_TO
+M_2511.00062,Embodied AI & Robotics,APPLIED_TO
+M_2511.00062,General World Simulation,APPLIED_TO
+M_2505.13211,General World Simulation,APPLIED_TO
+M_2505.13211,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2401.03048,General World Simulation,APPLIED_TO
+M_2408.06072,General World Simulation,APPLIED_TO
+M_1911.08265,Reinforcement Learning & Control,APPLIED_TO
+M_1911.08265,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_1803.10122,Reinforcement Learning & Control,APPLIED_TO
+M_1803.10122,General World Simulation,APPLIED_TO
+M_2412.20404,General World Simulation,APPLIED_TO
+M_2502.10248,General World Simulation,APPLIED_TO
+M_2303.07109,Reinforcement Learning & Control,APPLIED_TO
+M_2303.07109,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2410.13720,General World Simulation,APPLIED_TO
+M_2410.13720,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2501.00103,General World Simulation,APPLIED_TO
+M_2509.24527,Reinforcement Learning & Control,APPLIED_TO
+M_2509.24527,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2509.24527,Embodied AI & Robotics,APPLIED_TO
+M_2506.09985,Embodied AI & Robotics,APPLIED_TO
+M_2506.09985,General World Simulation,APPLIED_TO
+M_2503.09642,General World Simulation,APPLIED_TO
+M_2503.09642,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2607.02642,Embodied AI & Robotics,APPLIED_TO
+M_2607.02642,General World Simulation,APPLIED_TO
+M_2203.04955,Reinforcement Learning & Control,APPLIED_TO
+M_2204.03458,General World Simulation,APPLIED_TO
+M_2310.09615,Reinforcement Learning & Control,APPLIED_TO
+M_2403.00564,Reinforcement Learning & Control,APPLIED_TO
+M_2403.00564,General World Simulation,APPLIED_TO
+M_2501.03575,General World Simulation,APPLIED_TO
+M_2501.03575,Embodied AI & Robotics,APPLIED_TO
+M_2501.03575,Autonomous Driving,APPLIED_TO
+M_2412.03603,General World Simulation,APPLIED_TO
+M_2503.20314,General World Simulation,APPLIED_TO
+M_2311.16813,Autonomous Driving,APPLIED_TO
+M_2403.09631,Embodied AI & Robotics,APPLIED_TO
+M_2403.09631,General World Simulation,APPLIED_TO
+M_2403.06845,Autonomous Driving,APPLIED_TO
+M_2210.02303,General World Simulation,APPLIED_TO
+M_2210.02303,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2210.02399,General World Simulation,APPLIED_TO
+M_2308.01898,Autonomous Driving,APPLIED_TO
+M_2308.01898,General World Simulation,APPLIED_TO
+M_2310.06114,General World Simulation,APPLIED_TO
+M_2310.06114,Embodied AI & Robotics,APPLIED_TO
+M_2310.06114,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2411.00769,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2411.00769,General World Simulation,APPLIED_TO
+M_2607.06291,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2607.06291,General World Simulation,APPLIED_TO
+M_2607.06291,Embodied AI & Robotics,APPLIED_TO
+M_2512.14614,General World Simulation,APPLIED_TO
+M_2512.14614,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2604.18564,Embodied AI & Robotics,APPLIED_TO
+M_2604.18564,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2604.18564,General World Simulation,APPLIED_TO
+M_2603.09488,General World Simulation,APPLIED_TO
+M_2504.02792,Embodied AI & Robotics,APPLIED_TO
+M_2504.02792,General World Simulation,APPLIED_TO
+M_2405.12399,Reinforcement Learning & Control,APPLIED_TO
+M_2405.12399,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2602.22208,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2602.22208,General World Simulation,APPLIED_TO
+M_2506.18701,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2506.18701,General World Simulation,APPLIED_TO
+M_2411.13807,Autonomous Driving,APPLIED_TO
+M_2502.06764,General World Simulation,APPLIED_TO
+M_2604.02330,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2604.02330,General World Simulation,APPLIED_TO
+M_2603.14938,Autonomous Driving,APPLIED_TO
+M_2603.14938,General World Simulation,APPLIED_TO
+M_2209.14792,General World Simulation,APPLIED_TO
+M_2404.12377,Embodied AI & Robotics,APPLIED_TO
+M_2404.12377,General World Simulation,APPLIED_TO
+M_2311.16038,Autonomous Driving,APPLIED_TO
+M_2303.04116,Autonomous Driving,APPLIED_TO
+M_2303.04116,General World Simulation,APPLIED_TO
+M_2303.04116,Reinforcement Learning & Control,APPLIED_TO
+M_2405.04390,Autonomous Driving,APPLIED_TO
+M_2412.14957,Embodied AI & Robotics,APPLIED_TO
+M_2412.14957,Reinforcement Learning & Control,APPLIED_TO
+M_2406.08481,Autonomous Driving,APPLIED_TO
+M_2406.14540,Embodied AI & Robotics,APPLIED_TO
+M_2406.14540,General World Simulation,APPLIED_TO
+M_2406.14540,Reinforcement Learning & Control,APPLIED_TO
+M_2506.24113,Autonomous Driving,APPLIED_TO
+M_2409.08750,Embodied AI & Robotics,APPLIED_TO
+M_2409.08750,General World Simulation,APPLIED_TO
+M_2406.09455,General World Simulation,APPLIED_TO
+M_2406.09455,Embodied AI & Robotics,APPLIED_TO
+M_2406.09455,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2512.04040,General World Simulation,APPLIED_TO
+M_2512.04040,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.22421,Autonomous Driving,APPLIED_TO
+M_2505.22421,General World Simulation,APPLIED_TO
+M_2504.16464,Embodied AI & Robotics,APPLIED_TO
+M_2504.16464,General World Simulation,APPLIED_TO
+M_2512.11226,Autonomous Driving,APPLIED_TO
+M_2602.02393,General World Simulation,APPLIED_TO
+M_2602.02393,Autonomous Driving,APPLIED_TO
+M_2602.03747,General World Simulation,APPLIED_TO
+M_2602.03747,Autonomous Driving,APPLIED_TO
+M_2607.28993,Embodied AI & Robotics,APPLIED_TO
+M_2601.21998,Embodied AI & Robotics,APPLIED_TO
+M_2601.21998,Reinforcement Learning & Control,APPLIED_TO
+M_2205.15868,General World Simulation,APPLIED_TO
+M_2401.09985,General World Simulation,APPLIED_TO
+M_2401.09985,Autonomous Driving,APPLIED_TO
+M_2311.17918,Autonomous Driving,APPLIED_TO
+M_2311.17918,General World Simulation,APPLIED_TO
+M_2410.12822,Embodied AI & Robotics,APPLIED_TO
+M_2410.12822,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2410.13571,Autonomous Driving,APPLIED_TO
+M_2410.13571,General World Simulation,APPLIED_TO
+M_2410.10394,Embodied AI & Robotics,APPLIED_TO
+M_2405.15223,Embodied AI & Robotics,APPLIED_TO
+M_2405.15223,Reinforcement Learning & Control,APPLIED_TO
+M_2405.15223,General World Simulation,APPLIED_TO
+M_2603.04379,General World Simulation,APPLIED_TO
+M_2602.02214,General World Simulation,APPLIED_TO
+M_2602.02214,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2506.08009,General World Simulation,APPLIED_TO
+M_2501.08325,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2501.08325,General World Simulation,APPLIED_TO
+M_2403.09630,Autonomous Driving,APPLIED_TO
+M_2311.11762,Autonomous Driving,APPLIED_TO
+M_2411.16375,General World Simulation,APPLIED_TO
+M_2501.14729,Autonomous Driving,APPLIED_TO
+M_2510.19195,Autonomous Driving,APPLIED_TO
+M_2511.09057,General World Simulation,APPLIED_TO
+M_2511.09057,Embodied AI & Robotics,APPLIED_TO
+M_2511.09057,Reinforcement Learning & Control,APPLIED_TO
+M_2604.07209,General World Simulation,APPLIED_TO
+M_2604.07209,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2311.01017,Autonomous Driving,APPLIED_TO
+M_2311.13549,Autonomous Driving,APPLIED_TO
+M_2211.11018,General World Simulation,APPLIED_TO
+M_2407.05679,Autonomous Driving,APPLIED_TO
+M_2408.14837,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2408.14837,General World Simulation,APPLIED_TO
+M_2407.01392,General World Simulation,APPLIED_TO
+M_2407.01392,Reinforcement Learning & Control,APPLIED_TO
+M_2410.18975,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2410.18975,General World Simulation,APPLIED_TO
+M_2412.18607,Autonomous Driving,APPLIED_TO
+M_2412.18607,Reinforcement Learning & Control,APPLIED_TO
+M_2310.02601,Autonomous Driving,APPLIED_TO
+M_2503.07418,General World Simulation,APPLIED_TO
+M_2412.03572,Autonomous Driving,APPLIED_TO
+M_2412.03572,Embodied AI & Robotics,APPLIED_TO
+M_2412.03572,General World Simulation,APPLIED_TO
+M_2504.08388,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2504.08388,Reinforcement Learning & Control,APPLIED_TO
+M_2504.08388,General World Simulation,APPLIED_TO
+M_2512.08931,General World Simulation,APPLIED_TO
+M_2512.08931,Autonomous Driving,APPLIED_TO
+M_2512.08931,Embodied AI & Robotics,APPLIED_TO
+M_2602.02002,Autonomous Driving,APPLIED_TO
+M_2312.02934,Autonomous Driving,APPLIED_TO
+M_2505.18650,Autonomous Driving,APPLIED_TO
+M_2603.19979,Autonomous Driving,APPLIED_TO
+M_2603.19979,General World Simulation,APPLIED_TO
+M_2604.20289,Autonomous Driving,APPLIED_TO
+M_2604.20289,General World Simulation,APPLIED_TO
+M_2602.10104,General World Simulation,APPLIED_TO
+M_2602.10104,Embodied AI & Robotics,APPLIED_TO
+M_2309.09777,Autonomous Driving,APPLIED_TO
+M_2309.17080,Autonomous Driving,APPLIED_TO
+M_2402.15391,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2402.15391,Reinforcement Learning & Control,APPLIED_TO
+M_2104.15060,Autonomous Driving,APPLIED_TO
+M_2104.15060,General World Simulation,APPLIED_TO
+M_2402.16720,Autonomous Driving,APPLIED_TO
+M_2402.16720,Reinforcement Learning & Control,APPLIED_TO
+M_2410.18084,Autonomous Driving,APPLIED_TO
+M_2410.18084,General World Simulation,APPLIED_TO
+M_2507.00603,Autonomous Driving,APPLIED_TO
+M_2508.17600,Embodied AI & Robotics,APPLIED_TO
+M_2508.17600,General World Simulation,APPLIED_TO
+M_2508.17600,Reinforcement Learning & Control,APPLIED_TO
+M_2512.19133,Autonomous Driving,APPLIED_TO
+M_2404.02903,Autonomous Driving,APPLIED_TO
+M_2404.02903,General World Simulation,APPLIED_TO
+M_2501.10100,Embodied AI & Robotics,APPLIED_TO
+M_2501.10100,Reinforcement Learning & Control,APPLIED_TO
+M_2503.20523,Autonomous Driving,APPLIED_TO
+M_2503.20523,General World Simulation,APPLIED_TO
+M_2504.20995,Embodied AI & Robotics,APPLIED_TO
+M_2504.20995,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2504.20995,Reinforcement Learning & Control,APPLIED_TO
+M_2403.19438,Autonomous Driving,APPLIED_TO
+M_2405.17398,Autonomous Driving,APPLIED_TO
+M_2602.06949,Embodied AI & Robotics,APPLIED_TO
+M_2602.06949,General World Simulation,APPLIED_TO
+M_2510.10125,Embodied AI & Robotics,APPLIED_TO
+M_2510.10125,General World Simulation,APPLIED_TO
+M_2602.10095,General World Simulation,APPLIED_TO
+M_2412.19505,Autonomous Driving,APPLIED_TO
+M_2607.06216,General World Simulation,APPLIED_TO
+M_2607.06216,Autonomous Driving,APPLIED_TO
+M_2607.06216,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2604.08995,General World Simulation,APPLIED_TO
+M_2604.08995,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.14357,Embodied AI & Robotics,APPLIED_TO
+M_2505.14357,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.14357,Autonomous Driving,APPLIED_TO
+M_2311.03622,Embodied AI & Robotics,APPLIED_TO
+M_2311.03622,Reinforcement Learning & Control,APPLIED_TO
+M_2211.02556,Weather & Scientific Simulation,APPLIED_TO
+M_2301.10343,Weather & Scientific Simulation,APPLIED_TO
+M_2404.13026,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2404.13026,Embodied AI & Robotics,APPLIED_TO
+M_2411.02397,General World Simulation,APPLIED_TO
+M_2402.06275,Weather & Scientific Simulation,APPLIED_TO
+M_2406.10788,Embodied AI & Robotics,APPLIED_TO
+M_2406.10788,General World Simulation,APPLIED_TO
+M_2503.03751,General World Simulation,APPLIED_TO
+M_2503.03751,Autonomous Driving,APPLIED_TO
+M_2602.18690,Reinforcement Learning & Control,APPLIED_TO
+M_2602.18690,Embodied AI & Robotics,APPLIED_TO
+M_2602.18690,General World Simulation,APPLIED_TO
+M_2604.21221,General World Simulation,APPLIED_TO
+M_2512.16093,General World Simulation,APPLIED_TO
+M_2412.12870,General World Simulation,APPLIED_TO
+M_2412.12870,Reinforcement Learning & Control,APPLIED_TO
+M_2604.17397,General World Simulation,APPLIED_TO
+M_2603.22286,General World Simulation,APPLIED_TO
+M_2602.02958,General World Simulation,APPLIED_TO
+M_2605.05163,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2605.05163,Embodied AI & Robotics,APPLIED_TO
+M_2408.12588,General World Simulation,APPLIED_TO
+M_2602.00268,General World Simulation,APPLIED_TO
+M_2601.11087,General World Simulation,APPLIED_TO
+M_2501.08983,Autonomous Driving,APPLIED_TO
+M_2501.08983,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2501.08983,General World Simulation,APPLIED_TO
+M_2010.03409,Weather & Scientific Simulation,APPLIED_TO
+M_2202.11214,Weather & Scientific Simulation,APPLIED_TO
+M_2307.06135,Embodied AI & Robotics,APPLIED_TO
+M_2307.06135,LLM Agent & Reasoning,APPLIED_TO
+M_2305.16291,Embodied AI & Robotics,APPLIED_TO
+M_2305.16291,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2305.16291,LLM Agent & Reasoning,APPLIED_TO
+M_2310.01361,Embodied AI & Robotics,APPLIED_TO
+M_2310.01361,Reinforcement Learning & Control,APPLIED_TO
+M_2404.18202,General World Simulation,APPLIED_TO
+M_2404.18202,LLM Agent & Reasoning,APPLIED_TO
+M_2406.01733,General World Simulation,APPLIED_TO
+M_2405.13063,Weather & Scientific Simulation,APPLIED_TO
+M_2508.08086,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2508.08086,General World Simulation,APPLIED_TO
+M_2506.23135,Embodied AI & Robotics,APPLIED_TO
+M_2506.23135,General World Simulation,APPLIED_TO
+M_2506.23135,Reinforcement Learning & Control,APPLIED_TO
+M_2603.18636,General World Simulation,APPLIED_TO
+M_2411.05619,Embodied AI & Robotics,APPLIED_TO
+M_2411.05619,Reinforcement Learning & Control,APPLIED_TO
+M_2603.03485,General World Simulation,APPLIED_TO
+M_2603.03485,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2602.01801,General World Simulation,APPLIED_TO
+M_2602.01801,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2604.22828,General World Simulation,APPLIED_TO
+M_2604.22828,Autonomous Driving,APPLIED_TO
+M_2603.06331,General World Simulation,APPLIED_TO
+M_2207.05608,Embodied AI & Robotics,APPLIED_TO
+M_2207.05608,LLM Agent & Reasoning,APPLIED_TO
+M_2302.01330,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2302.01330,General World Simulation,APPLIED_TO
+M_2305.14992,LLM Agent & Reasoning,APPLIED_TO
+M_2210.13382,General World Simulation,APPLIED_TO
+M_2210.13382,LLM Agent & Reasoning,APPLIED_TO
+M_2402.08268,General World Simulation,APPLIED_TO
+M_2312.03876,Weather & Scientific Simulation,APPLIED_TO
+M_2603.03482,General World Simulation,APPLIED_TO
+M_2603.03482,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2603.03482,Embodied AI & Robotics,APPLIED_TO
+M_2412.00596,General World Simulation,APPLIED_TO
+M_2511.08536,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2511.08536,General World Simulation,APPLIED_TO
+M_2601.03665,General World Simulation,APPLIED_TO
+M_2411.16800,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2411.16800,General World Simulation,APPLIED_TO
+M_2601.00051,General World Simulation,APPLIED_TO
+M_2601.00051,Embodied AI & Robotics,APPLIED_TO
+M_2601.00051,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2312.15796,Weather & Scientific Simulation,APPLIED_TO
+M_2412.20720,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2412.20720,General World Simulation,APPLIED_TO
+M_2412.09624,Embodied AI & Robotics,APPLIED_TO
+M_2412.09624,General World Simulation,APPLIED_TO
+M_2406.09394,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2406.09394,General World Simulation,APPLIED_TO
+M_2503.20746,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2503.20746,General World Simulation,APPLIED_TO
+M_2504.16693,Embodied AI & Robotics,APPLIED_TO
+M_2504.16693,Reinforcement Learning & Control,APPLIED_TO
+M_2410.15461,Embodied AI & Robotics,APPLIED_TO
+M_2410.15461,General World Simulation,APPLIED_TO
+M_2601.21896,General World Simulation,APPLIED_TO
+M_2311.07222,Weather & Scientific Simulation,APPLIED_TO
+M_2311.07222,General World Simulation,APPLIED_TO
+M_2411.06559,LLM Agent & Reasoning,APPLIED_TO
+M_2411.06559,General World Simulation,APPLIED_TO
+M_2212.02500,Embodied AI & Robotics,APPLIED_TO
+M_2212.02500,General World Simulation,APPLIED_TO
+M_2309.00610,General World Simulation,APPLIED_TO
+M_2309.00610,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2404.03575,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2404.03575,General World Simulation,APPLIED_TO
+M_2409.18964,General World Simulation,APPLIED_TO
+M_2409.18964,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2601.20499,General World Simulation,APPLIED_TO
+M_2506.01103,General World Simulation,APPLIED_TO
+M_2506.01103,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2506.01103,Embodied AI & Robotics,APPLIED_TO
+M_2601.00393,General World Simulation,APPLIED_TO
+M_2601.00393,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2411.11844,Embodied AI & Robotics,APPLIED_TO
+M_2411.11844,LLM Agent & Reasoning,APPLIED_TO
+M_2602.12271,General World Simulation,APPLIED_TO
+M_2510.19818,Embodied AI & Robotics,APPLIED_TO
+M_2510.19818,Reinforcement Learning & Control,APPLIED_TO
+M_2602.04789,General World Simulation,APPLIED_TO
+M_2311.12198,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2311.12198,General World Simulation,APPLIED_TO
+M_2304.02637,General World Simulation,APPLIED_TO
+M_2311.13384,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2311.13384,General World Simulation,APPLIED_TO
+M_2510.21682,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2510.21682,General World Simulation,APPLIED_TO
+M_2506.02918,LLM Agent & Reasoning,APPLIED_TO
+M_2509.20358,General World Simulation,APPLIED_TO
+M_2509.20358,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2212.12794,Weather & Scientific Simulation,APPLIED_TO
+M_2508.16212,General World Simulation,APPLIED_TO
+M_2509.11628,General World Simulation,APPLIED_TO
+M_2505.20353,General World Simulation,APPLIED_TO
+M_2411.17189,General World Simulation,APPLIED_TO
+M_2411.17189,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2410.19355,General World Simulation,APPLIED_TO
+M_2409.12278,LLM Agent & Reasoning,APPLIED_TO
+M_2409.12278,General World Simulation,APPLIED_TO
+M_2406.18043,Embodied AI & Robotics,APPLIED_TO
+M_2406.18043,Reinforcement Learning & Control,APPLIED_TO
+M_2604.03118,General World Simulation,APPLIED_TO
+M_2602.14721,LLM Agent & Reasoning,APPLIED_TO
+M_2602.14721,General World Simulation,APPLIED_TO
+M_2509.15130,General World Simulation,APPLIED_TO
+M_2509.15130,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.18926,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.18926,General World Simulation,APPLIED_TO
+M_2602.10825,General World Simulation,APPLIED_TO
+M_2602.10825,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2508.03645,Embodied AI & Robotics,APPLIED_TO
+M_2508.03645,Reinforcement Learning & Control,APPLIED_TO
+M_2506.03157,Weather & Scientific Simulation,APPLIED_TO
+M_2503.02904,Embodied AI & Robotics,APPLIED_TO
+M_2503.02904,General World Simulation,APPLIED_TO
+M_1612.00341,General World Simulation,APPLIED_TO
+M_2602.07854,General World Simulation,APPLIED_TO
+M_2602.07854,Autonomous Driving,APPLIED_TO
+M_2602.07854,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.20171,General World Simulation,APPLIED_TO
+M_2505.20171,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.20171,Reinforcement Learning & Control,APPLIED_TO
+M_2406.08632,Weather & Scientific Simulation,APPLIED_TO
+M_1612.00222,General World Simulation,APPLIED_TO
+M_2504.12369,General World Simulation,APPLIED_TO
+M_2504.12369,Embodied AI & Robotics,APPLIED_TO
+M_2504.12369,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2506.02327,Weather & Scientific Simulation,APPLIED_TO
+M_2412.03795,Weather & Scientific Simulation,APPLIED_TO
+M_2603.25716,General World Simulation,APPLIED_TO
+M_1706.01433,General World Simulation,APPLIED_TO
+M_1706.01433,Reinforcement Learning & Control,APPLIED_TO
+M_2602.06028,General World Simulation,APPLIED_TO
+M_2512.00306,Weather & Scientific Simulation,APPLIED_TO
+M_2602.22960,General World Simulation,APPLIED_TO
+M_2602.22960,Autonomous Driving,APPLIED_TO
+M_2602.22960,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2603.17117,General World Simulation,APPLIED_TO
+M_2603.17117,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2002.09405,Weather & Scientific Simulation,APPLIED_TO
+M_2503.04416,Reinforcement Learning & Control,APPLIED_TO
+M_2503.04416,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2505.21020,Weather & Scientific Simulation,APPLIED_TO
+M_2603.14482,Embodied AI & Robotics,APPLIED_TO
+M_2603.14482,General World Simulation,APPLIED_TO
+M_2503.18945,General World Simulation,APPLIED_TO
+M_2503.18945,Embodied AI & Robotics,APPLIED_TO
+M_2503.18945,Autonomous Driving,APPLIED_TO
+M_2507.21809,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_2507.21809,General World Simulation,APPLIED_TO
+M_2507.21809,Embodied AI & Robotics,APPLIED_TO
+M_TR-SORA-2024,General World Simulation,APPLIED_TO
+M_TR-SORA-2024,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_TR-GENIE2-2024,General World Simulation,APPLIED_TO
+M_TR-GENIE2-2024,Embodied AI & Robotics,APPLIED_TO
+M_TR-GENIE2-2024,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_TR-GENIE3-2025,General World Simulation,APPLIED_TO
+M_TR-GENIE3-2025,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_TR-GENIE3-2025,Embodied AI & Robotics,APPLIED_TO
+M_TR-MARBLE-2025,General World Simulation,APPLIED_TO
+M_TR-MARBLE-2025,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_TR-MARBLE-2025,Embodied AI & Robotics,APPLIED_TO
+M_TR-OASIS-2024,Interactive Gaming & 3D/4D Worlds,APPLIED_TO
+M_TR-OASIS-2024,General World Simulation,APPLIED_TO

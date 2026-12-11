@@ -1,0 +1,405 @@
+﻿model_id,tech_name,role,relation
+M_2311.15127,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2311.15127,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2310.16828,Latent Dynamics Model,implicit_world_model,ADOPTS_TECH
+M_2202.09481,Autoregressive Transformer,dynamics_predictor,ADOPTS_TECH
+M_2202.09481,RSSM,transformer_state_space_model,ADOPTS_TECH
+M_2406.01361,Autoregressive Transformer,world_modeling,ADOPTS_TECH
+M_2406.01361,Transformer Encoder,behavior_learning,ADOPTS_TECH
+M_2603.00585,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2603.00585,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_1912.01603,Latent Dynamics Model,world_simulator,ADOPTS_TECH
+M_1912.01603,Actor-Critic,behavior_learning,ADOPTS_TECH
+M_1811.04551,RSSM,latent_dynamics,ADOPTS_TECH
+M_2301.04104,RSSM,latent_dynamics,ADOPTS_TECH
+M_2209.00588,Autoregressive Transformer,latent_dynamics,ADOPTS_TECH
+M_2209.00588,Spatio-Temporal VAE / Tokenizer,discrete_autoencoder,ADOPTS_TECH
+M_2406.19320,Discrete Autoencoder,delta_tokenizer,ADOPTS_TECH
+M_2406.19320,Autoregressive Transformer,dynamics_predictor,ADOPTS_TECH
+M_2111.00210,MuZero,model_based_dynamics,ADOPTS_TECH
+M_2010.02193,RSSM,discrete latent dynamics,ADOPTS_TECH
+M_2010.02193,Autoregressive Transformer,world model prediction,ADOPTS_TECH
+M_2206.14176,RSSM,latent_dynamics,ADOPTS_TECH
+M_2301.08243,JEPA,latent_prediction,ADOPTS_TECH
+M_2301.08243,Autoregressive Transformer,vision_transformer,ADOPTS_TECH
+M_2312.14125,Autoregressive Transformer,decoder-only backbone,ADOPTS_TECH
+M_2412.00131,Wavelet-Flow Variational Autoencoder,spatial_temporal_vae,ADOPTS_TECH
+M_2412.00131,Joint Image-Video Skiparse Denoiser,video_generator,ADOPTS_TECH
+M_2312.09109,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2312.09109,Distillation / Speculative Decoding,consistency_distillation,ADOPTS_TECH
+M_2404.08471,JEPA,feature_prediction,ADOPTS_TECH
+M_2511.00062,Flow Matching,flow_based_architecture,ADOPTS_TECH
+M_2511.00062,VLM / LLM Backbone,vision_language_model,ADOPTS_TECH
+M_2505.13211,Autoregressive Transformer,autoregressive_video_generator,ADOPTS_TECH
+M_2401.03048,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2401.03048,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2408.06072,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2408.06072,Spatio-Temporal VAE / Tokenizer,spatial_temporal_vae,ADOPTS_TECH
+M_1911.08265,Autoregressive Transformer,latent_dynamics,ADOPTS_TECH
+M_1803.10122,Spatio-Temporal VAE / Tokenizer,spatial_tokenizer,ADOPTS_TECH
+M_1803.10122,Autoregressive Transformer,temporal_dynamics,ADOPTS_TECH
+M_2412.20404,STDiT,spatial_temporal_diffusion_transformer,ADOPTS_TECH
+M_2412.20404,Spatio-Temporal VAE / Tokenizer,compressive_3d_autoencoder,ADOPTS_TECH
+M_2502.10248,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2502.10248,Spatio-Temporal VAE / Tokenizer,video_compression,ADOPTS_TECH
+M_2502.10248,Flow Matching,diffusion_denoising,ADOPTS_TECH
+M_2502.10248,VLM / LLM Backbone,text_encoder,ADOPTS_TECH
+M_2303.07109,Autoregressive Transformer,sequence_modeling,ADOPTS_TECH
+M_2303.07109,Transformer-XL,long_term_dependency,ADOPTS_TECH
+M_2410.13720,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2410.13720,Flow Matching,training_objective,ADOPTS_TECH
+M_2501.00103,DiT (Diffusion Transformer),denoising transformer,ADOPTS_TECH
+M_2501.00103,Spatio-Temporal VAE / Tokenizer,high compression VAE,ADOPTS_TECH
+M_2509.24527,Autoregressive Transformer,world_model_backbone,ADOPTS_TECH
+M_2509.24527,Shortcut Forcing,fast_realtime_inference,ADOPTS_TECH
+M_2506.09985,JEPA,joint-embedding-predictive architecture,ADOPTS_TECH
+M_2503.09642,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2607.02642,Autoregressive Transformer,dynamics_generator,ADOPTS_TECH
+M_2203.04955,Latent Dynamics,latent_dynamics,ADOPTS_TECH
+M_2204.03458,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2310.09615,Autoregressive Transformer,sequence_modeling,ADOPTS_TECH
+M_2310.09615,Spatio-Temporal VAE / Tokenizer,stochastic_representation,ADOPTS_TECH
+M_2501.03575,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2412.03603,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2503.20314,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2503.20314,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2311.16813,ControlNet,control_guidance,ADOPTS_TECH
+M_2403.09631,VLM / LLM Backbone,3d_based_llm,ADOPTS_TECH
+M_2403.09631,Latent Diffusion Model,embodied_diffusion_model,ADOPTS_TECH
+M_2403.06845,VLM / LLM Backbone,query_to_trajectory_generator,ADOPTS_TECH
+M_2403.06845,Unified Multi-View Model,spatial_temporal_coherence,ADOPTS_TECH
+M_2210.02303,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2210.02399,Autoregressive Transformer,masked_transformer,ADOPTS_TECH
+M_2210.02399,Spatio-Temporal VAE / Tokenizer,video_tokenizer,ADOPTS_TECH
+M_2308.01898,Neural Radiance Field (NeRF) / Neural Field,neural_feature_grids,ADOPTS_TECH
+M_2308.01898,Convolutional Network,view_completion,ADOPTS_TECH
+M_2411.00769,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2411.00769,InstructNet,control_signal_expert,ADOPTS_TECH
+M_2607.06291,Autoregressive Transformer,video_generator,ADOPTS_TECH
+M_2512.14614,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2512.14614,Reconstituted Context Memory,memory_management,ADOPTS_TECH
+M_2512.14614,Context Forcing,distillation_method,ADOPTS_TECH
+M_2604.18564,Multi-Agent Condition Module,multi_agent_control,ADOPTS_TECH
+M_2604.18564,Global State Encoder,global_consistency,ADOPTS_TECH
+M_2603.09488,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2603.09488,Distillation / Speculative Decoding,model_compression,ADOPTS_TECH
+M_2504.02792,DiT (Diffusion Transformer),unified_transformer_architecture,ADOPTS_TECH
+M_2405.12399,DiT (Diffusion Transformer),diffusion_world_model,ADOPTS_TECH
+M_2602.22208,Self Forcing,training_strategy,ADOPTS_TECH
+M_2602.22208,Checkpointed Self Forcing,memory_efficient_training,ADOPTS_TECH
+M_2506.18701,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2411.13807,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2411.13807,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2411.13807,MVDiT,multi_view_block,ADOPTS_TECH
+M_2502.06764,Diffusion Forcing Transformer,video_generator,ADOPTS_TECH
+M_2604.02330,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2604.02330,Spatio-Temporal VAE / Tokenizer,spatial_tokenizer,ADOPTS_TECH
+M_2603.14938,DiT (Diffusion Transformer),multi_view_video_generator,ADOPTS_TECH
+M_2603.14938,Blend-Forcing Training,autoregressive_stability,ADOPTS_TECH
+M_2603.14938,Adaptive Reference-Horizon Conditioning,long_horizon_consistency,ADOPTS_TECH
+M_2209.14792,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2209.14792,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2311.16038,Autoregressive Transformer,spatial_temporal_generator,ADOPTS_TECH
+M_2311.16038,Spatio-Temporal VAE / Tokenizer,scene_tokenizer,ADOPTS_TECH
+M_2303.04116,Autoregressive Transformer,multi_agent_policy,ADOPTS_TECH
+M_2405.04390,State Space Model,spatio_temporal_modeling,ADOPTS_TECH
+M_2405.04390,Dynamic Memory Bank,temporal_latent_dynamics,ADOPTS_TECH
+M_2405.04390,Static Scene Propagation,spatial_scene_context,ADOPTS_TECH
+M_2412.14957,3D Gaussian Splatting (3DGS),explicit_real_world_representation,ADOPTS_TECH
+M_2412.14957,Physics Simulator,action_consequence_prediction,ADOPTS_TECH
+M_2406.08481,Latent World Model,latent_dynamics,ADOPTS_TECH
+M_2406.14540,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2406.14540,ActionModule,action_conditioning,ADOPTS_TECH
+M_2506.24113,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2506.24113,Autoregressive Transformer,temporal_dynamics,ADOPTS_TECH
+M_2409.08750,Affordance Network,interaction_prediction,ADOPTS_TECH
+M_2409.08750,3D AIGC Pipeline,digital_twin_builder,ADOPTS_TECH
+M_2406.09455,Autoregressive Transformer,language_action_backbone,ADOPTS_TECH
+M_2406.09455,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2512.04040,Autoregressive Transformer,causal_student_generator,ADOPTS_TECH
+M_2512.04040,KV Cache / Feature Caching,long_horizon_memory,ADOPTS_TECH
+M_2512.04040,Distillation / Speculative Decoding,self_forcing_paradigm,ADOPTS_TECH
+M_2505.22421,3D Occupancy Network,3d_geometry_representation,ADOPTS_TECH
+M_2504.16464,Action Tree,instruction_decomposition,ADOPTS_TECH
+M_2504.16464,Visual Guidance Adapter,visual_consistency,ADOPTS_TECH
+M_2512.11226,Latent World Model,latent_future_prediction,ADOPTS_TECH
+M_2512.11226,Auto-think Switch,adaptive_reasoning_control,ADOPTS_TECH
+M_2512.11226,Summarizer Module,trajectory_refinement,ADOPTS_TECH
+M_2602.02393,Hierarchical Pose-free Memory Compressor (HPMC),long_range_memory,ADOPTS_TECH
+M_2602.02393,Uncertainty-aware Action Labeling,action_discretization,ADOPTS_TECH
+M_2602.03747,Autoregressive Transformer,autoregressive_video_generator,ADOPTS_TECH
+M_2602.03747,Diffusion Forcing,cycle_consistency_objective,ADOPTS_TECH
+M_2607.28993,Spatio-Temporal VAE / Tokenizer,fine_grained_vae_dynamics,ADOPTS_TECH
+M_2607.28993,World-Action Model (WAM),world_action_model,ADOPTS_TECH
+M_2601.21998,Autoregressive Transformer,autoregressive_framework,ADOPTS_TECH
+M_2601.21998,Mixture-of-Transformers (MoT),shared_latent_space,ADOPTS_TECH
+M_2205.15868,Autoregressive Transformer,video_generator,ADOPTS_TECH
+M_2205.15868,CogView2,pretrained_image_model_inheritance,ADOPTS_TECH
+M_2401.09985,Autoregressive Transformer,visual_sequence_modeling,ADOPTS_TECH
+M_2311.17918,Spatio-Temporal VAE / Tokenizer,spatial_temporal_modeling,ADOPTS_TECH
+M_2410.12822,Video Diffusion Adapter,action_adapter,ADOPTS_TECH
+M_2410.13571,3D Gaussian Splatting (3DGS),4d_scene_reconstruction,ADOPTS_TECH
+M_2410.10394,Waypoint-aware World Model,waypoint_prediction,ADOPTS_TECH
+M_2410.10394,Action Prediction Module,action_decoding,ADOPTS_TECH
+M_2405.15223,Autoregressive Transformer,next_token_prediction,ADOPTS_TECH
+M_2405.15223,Compressive Tokenizer,visual_tokenization,ADOPTS_TECH
+M_2603.04379,Autoregressive Transformer,autoregressive_video_generator,ADOPTS_TECH
+M_2603.04379,Diffusion Forcing,anti_drifting_strategy,ADOPTS_TECH
+M_2602.02214,Autoregressive Transformer,causal_video_generation,ADOPTS_TECH
+M_2602.02214,Diffusion Distillation,causal_distillation,ADOPTS_TECH
+M_2506.08009,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2506.08009,KV Cache / Feature Caching,autoregressive_kv_caching,ADOPTS_TECH
+M_2501.08325,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2501.08325,Action Control Module,action_controller,ADOPTS_TECH
+M_2501.08325,Domain Adapter,style_adapter,ADOPTS_TECH
+M_2403.09630,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2403.09630,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2403.09630,Temporal Reasoning Blocks,temporal_reasoning,ADOPTS_TECH
+M_2311.11762,3D Occupancy Network,occupancy_prediction,ADOPTS_TECH
+M_2411.16375,KV Cache / Feature Caching,cache_sharing,ADOPTS_TECH
+M_2411.16375,Autoregressive Transformer,video_generation,ADOPTS_TECH
+M_2501.14729,Bird's-Eye View (BEV) Representation,spatial_tokenizer,ADOPTS_TECH
+M_2501.14729,Large Language Model,vlm_llm_backbone,ADOPTS_TECH
+M_2510.19195,3D Occupancy Network,3d_asset_rendering,ADOPTS_TECH
+M_2511.09057,Generative Latent Prediction,latent_dynamics,ADOPTS_TECH
+M_2511.09057,VLM / LLM Backbone,mixed_reasoning,ADOPTS_TECH
+M_2511.09057,DiT (Diffusion Transformer),generative_reconstruction,ADOPTS_TECH
+M_2604.07209,Autoregressive Transformer,spatiotemporal_autoregressive,ADOPTS_TECH
+M_2604.07209,KV Cache / Feature Caching,implicit_spatiotemporal_cache,ADOPTS_TECH
+M_2604.07209,Distillation / Speculative Decoding,joint_distribution_matching_distillation,ADOPTS_TECH
+M_2311.01017,VQ-VAE / Discrete Tokenizer,sensor_tokenizer,ADOPTS_TECH
+M_2311.01017,Discrete Diffusion,future_prediction,ADOPTS_TECH
+M_2311.13549,VLM / LLM Backbone,multimodal_comprehension,ADOPTS_TECH
+M_2311.13549,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2311.13549,Autoregressive Transformer,autoregressive_prediction,ADOPTS_TECH
+M_2211.11018,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2211.11018,3D U-Net,denoiser_network,ADOPTS_TECH
+M_2211.11018,Spatio-Temporal VAE / Tokenizer,latent_mapper,ADOPTS_TECH
+M_2407.05679,DiT (Diffusion Transformer),latent_be_sequence_diffusion,ADOPTS_TECH
+M_2407.05679,Spatio-Temporal VAE / Tokenizer,multi_modal_tokenizer,ADOPTS_TECH
+M_2408.14837,Diffusion Model,next_frame_generator,ADOPTS_TECH
+M_2408.14837,RL-agent,gameplay_data_generator,ADOPTS_TECH
+M_2407.01392,Autoregressive Transformer,causal_next_token_prediction,ADOPTS_TECH
+M_2407.01392,Diffusion Forcing,independent_per_token_noise_denoising,ADOPTS_TECH
+M_2410.18975,VLM / LLM Backbone,dynamic_game_mechanics,ADOPTS_TECH
+M_2410.18975,Latent Diffusion Model,visual_generation,ADOPTS_TECH
+M_2412.18607,Autoregressive Transformer,multimodal_sequence_modeling,ADOPTS_TECH
+M_2310.02601,Latent Diffusion Model,image_video_generator,ADOPTS_TECH
+M_2310.02601,Spatio-Temporal VAE / Tokenizer,spatial_tokenizer,ADOPTS_TECH
+M_2503.07418,Autoregressive Transformer,sequence_modeling,ADOPTS_TECH
+M_2503.07418,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2412.03572,DiT (Diffusion Transformer),conditional video generator,ADOPTS_TECH
+M_2504.08388,Autoregressive Transformer,visual_action_generator,ADOPTS_TECH
+M_2504.08388,Diagonal Decoding,parallel_decoding,ADOPTS_TECH
+M_2512.08931,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2512.08931,Autoregressive Transformer,temporal_causal_attention,ADOPTS_TECH
+M_2602.02002,DiT (Diffusion Transformer),multimodal_diffusion_backbone,ADOPTS_TECH
+M_2602.02002,Spatio-Temporal VAE / Tokenizer,lidar_and_video_vae,ADOPTS_TECH
+M_2602.02002,Unified Latent Anchoring (ULA),cross_modal_alignment,ADOPTS_TECH
+M_2312.02934,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2312.02934,3D Occupancy Network,world_volume_modeling,ADOPTS_TECH
+M_2505.18650,Latent Action Model (LAM),latent_action_learning,ADOPTS_TECH
+M_2505.18650,Latent Diffusion Model,transition_module,ADOPTS_TECH
+M_2603.19979,Latent Diffusion Model,multi-view video generator,ADOPTS_TECH
+M_2604.20289,DiT (Diffusion Transformer),causal_diffusion_transformer,ADOPTS_TECH
+M_2604.20289,KV Cache / Feature Caching,cross_chunk_caching,ADOPTS_TECH
+M_2602.10104,Latent Action Model (LAM),latent_action_extractor,ADOPTS_TECH
+M_2602.10104,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2602.10104,Self-Supervised Video Encoder,feature_extractor,ADOPTS_TECH
+M_2309.09777,Diffusion Model,video_generator,ADOPTS_TECH
+M_2309.17080,Autoregressive Transformer,next_token_prediction,ADOPTS_TECH
+M_2309.17080,Spatio-Temporal VAE / Tokenizer,discrete_token_mapping,ADOPTS_TECH
+M_2402.15391,Autoregressive Transformer,autoregressive_dynamics_model,ADOPTS_TECH
+M_2402.15391,Spatio-Temporal VAE / Tokenizer,video_tokenizer,ADOPTS_TECH
+M_2402.15391,Latent Action Model (LAM),latent_action_model,ADOPTS_TECH
+M_2104.15060,GAN,neural_simulator,ADOPTS_TECH
+M_2402.16720,RSSM,latent_dynamics,ADOPTS_TECH
+M_2410.18084,DiT (Diffusion Transformer),diffusion_generator,ADOPTS_TECH
+M_2410.18084,HexPlane,compact_4d_representation,ADOPTS_TECH
+M_2410.18084,Spatio-Temporal VAE / Tokenizer,feature_compression,ADOPTS_TECH
+M_2507.00603,Latent Diffusion Model,latent_dynamics,ADOPTS_TECH
+M_2507.00603,VLM / LLM Backbone,vision_foundation_model,ADOPTS_TECH
+M_2508.17600,DiT (Diffusion Transformer),latent_diffusion_transformer,ADOPTS_TECH
+M_2508.17600,3D Gaussian Splatting (3DGS),gaussian_primitives_reconstruction,ADOPTS_TECH
+M_2508.17600,Spatio-Temporal VAE / Tokenizer,spatial_and_temporal_tokenizer,ADOPTS_TECH
+M_2512.19133,Latent Diffusion Model,latent_dynamics,ADOPTS_TECH
+M_2404.02903,Latent Diffusion Model,3D scene generator,ADOPTS_TECH
+M_2404.02903,4D World Generation Framework,temporal sequence generator,ADOPTS_TECH
+M_2501.10100,Autoregressive Transformer,dual_autoregressive_dynamics,ADOPTS_TECH
+M_2503.20523,Latent Diffusion Model,generative_world_model,ADOPTS_TECH
+M_2504.20995,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2403.19438,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2405.17398,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2602.06949,Latent Action Model (LAM),unified_proxy_actions,ADOPTS_TECH
+M_2602.06949,Distillation Pipeline,speed_acceleration,ADOPTS_TECH
+M_2510.10125,Pose-conditioned memory retrieval mechanism,long_horizon_consistency,ADOPTS_TECH
+M_2602.10095,Autoregressive Transformer,temporal_reasoning,ADOPTS_TECH
+M_2602.10095,DiT (Diffusion Transformer),frame_rendering,ADOPTS_TECH
+M_2412.19505,Autoregressive Transformer,video_generator,ADOPTS_TECH
+M_2607.06216,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2604.08995,Autoregressive Transformer,longform_video_generator,ADOPTS_TECH
+M_2604.08995,Distillation / Speculative Decoding,distribution_matching_distillation,ADOPTS_TECH
+M_2604.08995,Spatio-Temporal VAE / Tokenizer,spatial_temporal_vae,ADOPTS_TECH
+M_2505.14357,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2505.14357,ActionModule,action_guidance,ADOPTS_TECH
+M_2311.03622,Latent Dynamics Model,latent_dynamics,ADOPTS_TECH
+M_2211.02556,3D Earth Specific Transformer (3DEST),spatial_temporal_dynamics,ADOPTS_TECH
+M_2301.10343,Transformer,climate_and_weather_backbone,ADOPTS_TECH
+M_2404.13026,Video Generation Model,dynamics_prior,ADOPTS_TECH
+M_2411.02397,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2402.06275,Graph Neural Network (GNN),particle_dynamics_surrogate,ADOPTS_TECH
+M_2406.10788,3D Gaussian Splatting (3DGS),visual_rendering,ADOPTS_TECH
+M_2406.10788,Particle-based Physics Engine,physical_simulation,ADOPTS_TECH
+M_2503.03751,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2602.18690,Neural Fields,spatial_topology_preservation,ADOPTS_TECH
+M_2602.18690,Motor-Gated Neural Fields,action_conditional_prediction,ADOPTS_TECH
+M_2604.21221,Persistent Block-Sparse Attention (PBSA),sparse_attention_kernel,ADOPTS_TECH
+M_2512.16093,Sparse-Linear Attention (SLA),attention_acceleration,ADOPTS_TECH
+M_2512.16093,SageAttention,low_bit_attention,ADOPTS_TECH
+M_2412.12870,VQ-based visual encoder,visual_encoder,ADOPTS_TECH
+M_2412.12870,transformer-based physical encoder,physical_encoder,ADOPTS_TECH
+M_2412.12870,learnable dynamics model,dynamics_model,ADOPTS_TECH
+M_2604.17397,Spatio-Temporal VAE / Tokenizer,vae_decoder,ADOPTS_TECH
+M_2604.17397,KV Cache / Feature Caching,kv_cache_integration,ADOPTS_TECH
+M_2603.22286,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2603.22286,KV Cache / Feature Caching,feature_caching,ADOPTS_TECH
+M_2602.02958,KV Cache / Feature Caching,memory_efficient_caching,ADOPTS_TECH
+M_2602.02958,Semantic Aware Smoothing,quantization_smoothing,ADOPTS_TECH
+M_2605.05163,VLM / LLM Backbone,physical_architect,ADOPTS_TECH
+M_2605.05163,DiT (Diffusion Transformer),physics_diffusion_model,ADOPTS_TECH
+M_2408.12588,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2601.11087,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2601.11087,Mimicry-Discovery Cycle,physics_rl_framework,ADOPTS_TECH
+M_2501.08983,NeRF / Neural Field,neural_field_generator,ADOPTS_TECH
+M_2010.03409,Graph Neural Network (GNN),message_passing_dynamics,ADOPTS_TECH
+M_2202.11214,Adaptive Fourier Neural Operators,global_weather_forecasting,ADOPTS_TECH
+M_2307.06135,VLM / LLM Backbone,language_planner,ADOPTS_TECH
+M_2305.16291,VLM / LLM Backbone,language_model_reasoning,ADOPTS_TECH
+M_2305.16291,Autoregressive Transformer,skill_generation,ADOPTS_TECH
+M_2310.01361,VLM / LLM Backbone,task_and_code_generator,ADOPTS_TECH
+M_2404.18202,VLM / LLM Backbone,multimodal_backbone,ADOPTS_TECH
+M_2406.01733,DiT (Diffusion Transformer),generative_backbone,ADOPTS_TECH
+M_2405.13063,Autoregressive Transformer,earth_system_forecasting,ADOPTS_TECH
+M_2508.08086,DiT (Diffusion Transformer),panoramic_video_diffusion,ADOPTS_TECH
+M_2508.08086,NeRF / Neural Field,3d_scene_reconstruction,ADOPTS_TECH
+M_2506.23135,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2506.23135,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_2603.18636,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2411.05619,Autoregressive Transformer,spatial_temporal_backbone,ADOPTS_TECH
+M_2603.03485,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2602.01801,KV Cache / Feature Caching,temporal_cache_compression,ADOPTS_TECH
+M_2602.01801,Autoregressive Transformer,autoregressive_diffusion,ADOPTS_TECH
+M_2603.06331,KV Cache / Feature Caching,feature_caching,ADOPTS_TECH
+M_2207.05608,VLM / LLM Backbone,language_reasoning_and_planning,ADOPTS_TECH
+M_2302.01330,NeRF / Neural Field,neural_volumetric_renderer,ADOPTS_TECH
+M_2305.14992,VLM / LLM Backbone,language_model_agent,ADOPTS_TECH
+M_2210.13382,Autoregressive Transformer,sequence_modeling,ADOPTS_TECH
+M_2402.08268,Autoregressive Transformer,sequence_modeling,ADOPTS_TECH
+M_2402.08268,KV Cache / Feature Caching,blockwise_ring_attention,ADOPTS_TECH
+M_2312.03876,Autoregressive Transformer,transformer_backbone,ADOPTS_TECH
+M_2603.03482,Latent 3D Scene Simulator,latent_3d_evolution,ADOPTS_TECH
+M_2412.00596,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2511.08536,3D Gaussian Splatting (3DGS),supersplat_rendering,ADOPTS_TECH
+M_2601.03665,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2601.03665,Latte,transformer_backbone,ADOPTS_TECH
+M_2601.03665,JEPA,physics_prior,ADOPTS_TECH
+M_2411.16800,Multimodal Large Language Model,material_properties_identification,ADOPTS_TECH
+M_2601.00051,Autoregressive Transformer,long_horizon_generation,ADOPTS_TECH
+M_2601.00051,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2601.00051,Distillation / Speculative Decoding,distribution_matching_distillation,ADOPTS_TECH
+M_2312.15796,DiT (Diffusion Transformer),probabilistic_forecasting,ADOPTS_TECH
+M_2412.20720,3D Gaussian Splatting (3DGS),4d_primitives_modeling,ADOPTS_TECH
+M_2412.09624,DiT (Diffusion Transformer),world_generation,ADOPTS_TECH
+M_2406.09394,3D Gaussian Splatting (3DGS),scene_representation,ADOPTS_TECH
+M_2406.09394,Latent Diffusion Model,depth_estimation,ADOPTS_TECH
+M_2503.20746,Physics Simulation Engine,physics_simulation,ADOPTS_TECH
+M_2504.16693,3D Gaussian Splatting (3DGS),observational_loss,ADOPTS_TECH
+M_2410.15461,Autoregressive Transformer,long_video_generation,ADOPTS_TECH
+M_2601.21896,KV Cache / Feature Caching,cache_policy,ADOPTS_TECH
+M_2601.21896,Distillation / Speculative Decoding,salience_estimation,ADOPTS_TECH
+M_2311.07222,Hybrid Physics-ML,differentiable_solver_and_ml,ADOPTS_TECH
+M_2411.06559,VLM / LLM Backbone,world_model_and_value_function,ADOPTS_TECH
+M_2212.02500,DiT (Diffusion Transformer),motion_diffusion_model,ADOPTS_TECH
+M_2212.02500,Physics Simulator,physics_projection_module,ADOPTS_TECH
+M_2309.00610,NeRF / Neural Field,neural_fields,ADOPTS_TECH
+M_2309.00610,3D Occupancy Network,birds_eye_view,ADOPTS_TECH
+M_2404.03575,3D Gaussian Splatting (3DGS),scene_representation,ADOPTS_TECH
+M_2409.18964,Latent Diffusion Model,video_generator,ADOPTS_TECH
+M_2601.20499,KV Cache / Feature Caching,cache_compression,ADOPTS_TECH
+M_2601.20499,Autoregressive Transformer,causal_modeling,ADOPTS_TECH
+M_2506.01103,Autoregressive Transformer,autoregressive_generation,ADOPTS_TECH
+M_2602.12271,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2602.12271,Monarch matrices,structured_attention,ADOPTS_TECH
+M_2510.19818,VLM / LLM Backbone,semantic_world_model,ADOPTS_TECH
+M_2602.04789,Sparse Attention,attention_acceleration,ADOPTS_TECH
+M_2311.12198,3D Gaussian Splatting (3DGS),visual_rendering,ADOPTS_TECH
+M_2311.12198,Material Point Method (MPM),physical_simulation,ADOPTS_TECH
+M_2311.13384,3D Gaussian Splatting (3DGS),scene_representation,ADOPTS_TECH
+M_2311.13384,Latent Diffusion Model,generative_inpainting,ADOPTS_TECH
+M_2510.21682,3D Occupancy Network,structured_scene_block,ADOPTS_TECH
+M_2510.21682,Latent Diffusion Model,block_inpainting_generator,ADOPTS_TECH
+M_2506.02918,VLM / LLM Backbone,language_model_backbone,ADOPTS_TECH
+M_2509.20358,DiT (Diffusion Transformer),generative_physics_network,ADOPTS_TECH
+M_2212.12794,Graph Neural Network (GNN),weather_dynamics_modeling,ADOPTS_TECH
+M_2508.16212,DiT (Diffusion Transformer),generative_backbone,ADOPTS_TECH
+M_2508.16212,KV Cache / Feature Caching,cache_reuse,ADOPTS_TECH
+M_2509.11628,DiT (Diffusion Transformer),diffusion_transformer,ADOPTS_TECH
+M_2509.11628,KV Cache / Feature Caching,speculative_feature_caching,ADOPTS_TECH
+M_2505.20353,DiT (Diffusion Transformer),generative_backbone,ADOPTS_TECH
+M_2505.20353,KV Cache / Feature Caching,latent_activation_cache,ADOPTS_TECH
+M_2411.17189,3D Gaussian Splatting (3DGS),geometry_reconstruction,ADOPTS_TECH
+M_2411.17189,DiT (Diffusion Transformer),video_refinement,ADOPTS_TECH
+M_2410.19355,KV Cache / Feature Caching,feature_caching,ADOPTS_TECH
+M_2409.12278,VLM / LLM Backbone,language_model_backbone,ADOPTS_TECH
+M_2406.18043,VLM / LLM Backbone,multimodal_prompt_alignment,ADOPTS_TECH
+M_2406.18043,RSSM,generative_world_model,ADOPTS_TECH
+M_2604.03118,KV Cache / Feature Caching,cache_conditioned_training,ADOPTS_TECH
+M_2604.03118,Distillation / Speculative Decoding,distribution_matching,ADOPTS_TECH
+M_2602.14721,Autoregressive Transformer,world_simulator,ADOPTS_TECH
+M_2509.15130,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2505.18926,Diffusion Model,diffusion_controller,ADOPTS_TECH
+M_2505.18926,Numerical Solver Fallback,fallback_safeguard,ADOPTS_TECH
+M_2602.10825,Autoregressive Transformer,video_generator,ADOPTS_TECH
+M_2602.10825,KV Cache / Feature Caching,flow_caching,ADOPTS_TECH
+M_2508.03645,Diffusion Policy,action_generation,ADOPTS_TECH
+M_2506.03157,Transformer,atomic_representation,ADOPTS_TECH
+M_2503.02904,Latent Action Model (LAM),infer_latent_actions,ADOPTS_TECH
+M_1612.00341,Graph Neural Network (GNN),pairwise_interactions,ADOPTS_TECH
+M_2602.07854,Geometry-Aware Rotary Position Embedding,spatial_tokenizer,ADOPTS_TECH
+M_2602.07854,Geometry-Aware Frame-Sparse Attention,attention_mechanism,ADOPTS_TECH
+M_2602.07854,Autoregressive Transformer,video_generator,ADOPTS_TECH
+M_2505.20171,State-Space Model (SSM),temporal_memory,ADOPTS_TECH
+M_2505.20171,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2406.08632,Autoregressive Transformer,autoregressive_dynamics,ADOPTS_TECH
+M_2406.08632,Spherical Fourier Neural Operator,spatial_dynamics,ADOPTS_TECH
+M_1612.00222,Graph Neural Network (GNN),relational_reasoning,ADOPTS_TECH
+M_2504.12369,Memory Bank,long_term_memory,ADOPTS_TECH
+M_2504.12369,Memory Attention Mechanism,spatial_consistency,ADOPTS_TECH
+M_2506.02327,VLM / LLM Backbone,policy_model,ADOPTS_TECH
+M_2412.03795,ConvNeXt UNet,spatial_dynamics_emulator,ADOPTS_TECH
+M_2603.25716,Hybrid Memory,memory_mechanism,ADOPTS_TECH
+M_2603.25716,Spatiotemporal Transformer,video_generator,ADOPTS_TECH
+M_1706.01433,Convolutional Neural Network,perceptual_front_end,ADOPTS_TECH
+M_1706.01433,Interaction Networks,dynamics_predictor,ADOPTS_TECH
+M_2602.06028,Autoregressive Transformer,long_video_generator,ADOPTS_TECH
+M_2602.06028,Slow-Fast Memory,context_management,ADOPTS_TECH
+M_2512.00306,VLM / LLM Backbone,iterative_reasoning,ADOPTS_TECH
+M_2602.22960,DiT (Diffusion Transformer),dual-stream_diffusion_transformer,ADOPTS_TECH
+M_2602.22960,Time-aware Positional Encoding Warping,memory_and_camera_control,ADOPTS_TECH
+M_2603.17117,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2603.17117,3D Representation,spatial_memory,ADOPTS_TECH
+M_2002.09405,Graph Neural Network (GNN),message_passing_dynamics,ADOPTS_TECH
+M_2503.04416,Autoregressive Transformer,world_model_backbone,ADOPTS_TECH
+M_2503.04416,Contrastive Predictive Coding,temporal_representation_learning,ADOPTS_TECH
+M_2505.21020,Graph Neural Network (GNN),physics_guided_network,ADOPTS_TECH
+M_2603.14482,JEPA,dense_feature_prediction,ADOPTS_TECH
+M_2603.14482,Spatio-Temporal VAE / Tokenizer,multi_modal_tokenizer,ADOPTS_TECH
+M_2503.18945,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_2507.21809,Latent Diffusion Model,panoramic_generator,ADOPTS_TECH
+M_TR-SORA-2024,DiT (Diffusion Transformer),video_generator,ADOPTS_TECH
+M_TR-SORA-2024,Spatio-Temporal VAE / Tokenizer,spatial_temporal_tokenizer,ADOPTS_TECH
+M_TR-GENIE2-2024,Latent Diffusion Model,environment_generation,ADOPTS_TECH
+M_TR-GENIE2-2024,Autoregressive Transformer,temporal_dynamics,ADOPTS_TECH
+M_TR-MARBLE-2025,3D Gaussian Splatting (3DGS),spatial_representation,ADOPTS_TECH
+M_TR-OASIS-2024,DiT (Diffusion Transformer),spatial_temporal_backbone,ADOPTS_TECH
+M_TR-OASIS-2024,Diffusion Forcing,autoregressive_training,ADOPTS_TECH

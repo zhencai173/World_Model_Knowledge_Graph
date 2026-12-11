@@ -1,0 +1,194 @@
+﻿tech_id,name,category
+TECH_2d_cnn,2D CNN,Backbone
+TECH_2d_u_net,2D U-Net,Backbone
+TECH_3d_aigc_pipeline,3D AIGC Pipeline,3DRepresentation
+TECH_3d_causal_vae,3D Causal VAE,Tokenizer
+TECH_3d_earth_specific_transformer_3dest,3D Earth Specific Transformer (3DEST),Backbone
+TECH_3d_full_attention,3D Full Attention,Backbone
+TECH_3d_gaussian_splatting_3dgs,3D Gaussian Splatting (3DGS),3DRepresentation
+TECH_3d_occupancy_network,3D Occupancy Network,3DRepresentation
+TECH_3d_representation,3D Representation,3DRepresentation
+TECH_3d_u_net_video_u_net,3D U-Net / Video U-Net,Backbone
+TECH_3d_rope,3D-RoPE,Backbone
+TECH_4d_world_generation_framework,4D World Generation Framework,Dynamics
+TECH_action_control_module,Action Control Module,ActionModule
+TECH_action_prediction_module,Action Prediction Module,ActionModule
+TECH_action_tree,Action Tree,ActionModule
+TECH_actionformer,ActionFormer,ActionModule
+TECH_actionmodule,ActionModule,ActionModule
+TECH_actor_critic_network,Actor-Critic Network,ActionModule
+TECH_adaptive_fourier_neural_operators,Adaptive Fourier Neural Operators,Backbone
+TECH_adaptive_reference_horizon_conditioning,Adaptive Reference-Horizon Conditioning,TrainingStrategy
+TECH_affordance_network,Affordance Network,ActionModule
+TECH_attentive_probe,Attentive Probe,Efficiency
+TECH_auto_think_switch,Auto-think Switch,TrainingStrategy
+TECH_autoencoder,Autoencoder,Tokenizer
+TECH_autoregressive_transformer,Autoregressive Transformer,Backbone
+TECH_bidirectional_transformer,Bidirectional Transformer,Efficiency
+TECH_bird_s_eye_view_bev_representation,Bird's-Eye View (BEV) Representation,Tokenizer
+TECH_blend_forcing_training,Blend-Forcing Training,TrainingStrategy
+TECH_block_causal_attention_transformer,Block-Causal Attention Transformer,Dynamics
+TECH_cnn_lstm,CNN-LSTM,ActionModule
+TECH_categorical_latent_variables,Categorical Latent Variables,Dynamics
+TECH_categorical_softmax_representation,Categorical Softmax Representation,Tokenizer
+TECH_causal_tokenizer,Causal Tokenizer,Tokenizer
+TECH_causalconv3d,CausalConv3D,Tokenizer
+TECH_checkpointed_self_forcing,Checkpointed Self Forcing,TrainingStrategy
+TECH_coglm,CogLM,TrainingStrategy
+TECH_compressive_tokenizer,Compressive Tokenizer,Tokenizer
+TECH_context_forcing,Context Forcing,TrainingStrategy
+TECH_contrastive_predictive_coding,Contrastive Predictive Coding,TrainingStrategy
+TECH_controlnet,ControlNet,ActionModule
+TECH_convnext_unet,ConvNeXt UNet,Backbone
+TECH_convolutional_neural_network,Convolutional Neural Network,Tokenizer
+TECH_convolutional_neural_network_cnn,Convolutional Neural Network (CNN),Tokenizer
+TECH_convolutional_variational_autoencoder_convvae,Convolutional Variational Autoencoder (ConvVAE),Tokenizer
+TECH_cross_entropy_method_cem,Cross Entropy Method (CEM),ActionModule
+TECH_decoder_only_transformer,Decoder-Only Transformer,Backbone
+TECH_deep_self_supervision,Deep Self-Supervision,TrainingStrategy
+TECH_dense_predictive_loss,Dense Predictive Loss,TrainingStrategy
+TECH_dit_diffusion_transformer,DiT (Diffusion Transformer),Backbone
+TECH_diagonal_decoding,Diagonal Decoding,Efficiency
+TECH_diffusion_distillation,Diffusion Distillation,TrainingStrategy
+TECH_diffusion_forcing,Diffusion Forcing,TrainingStrategy
+TECH_diffusion_forcing_transformer,Diffusion Forcing Transformer,Backbone
+TECH_diffusion_model,Diffusion Model,Backbone
+TECH_diffusion_models,Diffusion Models,Dynamics
+TECH_diffusion_policy,Diffusion Policy,ActionModule
+TECH_diffusion_transformer_dit,Diffusion Transformer (DiT),Backbone
+TECH_discrete_autoencoder,Discrete Autoencoder,Tokenizer
+TECH_discrete_diffusion,Discrete Diffusion,Dynamics
+TECH_distillation_speculative_decoding,Distillation / Speculative Decoding,TrainingStrategy
+TECH_distillation_pipeline,Distillation Pipeline,Efficiency
+TECH_domain_adapter,Domain Adapter,TrainingStrategy
+TECH_dual_channel_attention,Dual-channel Attention,Dynamics
+TECH_dynamic_memory_bank,Dynamic Memory Bank,Dynamics
+TECH_edm_formulation,EDM Formulation,TrainingStrategy
+TECH_expert_adaptive_layernorm,Expert Adaptive LayerNorm,Backbone
+TECH_expert_transformer,Expert Transformer,Backbone
+TECH_exponential_moving_average_ema,Exponential Moving Average (EMA),TrainingStrategy
+TECH_fsq_finite_scalar_quantization,FSQ (Finite-Scalar-Quantization),Tokenizer
+TECH_flow_matching,Flow Matching,TrainingStrategy
+TECH_gan,GAN,Backbone
+TECH_gpt_3_5,GPT-3.5,ActionModule
+TECH_gated_recurrent_unit_gru,Gated Recurrent Unit (GRU),Backbone
+TECH_generative_latent_prediction,Generative Latent Prediction,Dynamics
+TECH_geometry_aware_frame_sparse_attention,Geometry-Aware Frame-Sparse Attention,Efficiency
+TECH_geometry_aware_rotary_position_embedding,Geometry-Aware Rotary Position Embedding,Tokenizer
+TECH_global_state_encoder,Global State Encoder,Backbone
+TECH_graph_neural_network_gnn,Graph Neural Network (GNN),Backbone
+TECH_hexplane,HexPlane,3DRepresentation
+TECH_hierarchical_pose_free_memory_compressor_hpmc,Hierarchical Pose-free Memory Compressor (HPMC),Dynamics
+TECH_hybrid_memory,Hybrid Memory,Dynamics
+TECH_hybrid_physics_ml,Hybrid Physics-ML,Backbone
+TECH_hypernetwork,Hypernetwork,Dynamics
+TECH_icetk,ICETK,Tokenizer
+TECH_instructnet,InstructNet,ActionModule
+TECH_interaction_networks,Interaction Networks,Dynamics
+TECH_jepa,JEPA,Dynamics
+TECH_joint_image_video_skiparse_denoiser,Joint Image-Video Skiparse Denoiser,Backbone
+TECH_kl_balancing,KL Balancing,TrainingStrategy
+TECH_kv_cache_feature_caching,KV Cache / Feature Caching,Efficiency
+TECH_lstm,LSTM,Dynamics
+TECH_large_language_model,Large Language Model,Backbone
+TECH_latent_3d_scene_simulator,Latent 3D Scene Simulator,Dynamics
+TECH_latent_action_model_lam,Latent Action Model (LAM),ActionModule
+TECH_latent_diffusion_model,Latent Diffusion Model,Backbone
+TECH_latent_dynamics_model,Latent Dynamics Model,Dynamics
+TECH_latent_world_model,Latent World Model,Dynamics
+TECH_latte,Latte,Backbone
+TECH_linear_controller,Linear Controller,ActionModule
+TECH_magvit_v2,MAGVIT-v2,Tokenizer
+TECH_mg_lightvae,MG-LightVAE,Tokenizer
+TECH_mlp_intensity_decoder,MLP Intensity Decoder,Backbone
+TECH_mmdit,MMDiT,Backbone
+TECH_mvdit,MVDiT,Backbone
+TECH_maskgit,MaskGIT,Dynamics
+TECH_masked_frame_interpolation_network,Masked frame interpolation network,Efficiency
+TECH_material_point_method_mpm,Material Point Method (MPM),Dynamics
+TECH_memory_attention_mechanism,Memory Attention Mechanism,Backbone
+TECH_memory_bank,Memory Bank,Dynamics
+TECH_mimicry_discovery_cycle,Mimicry-Discovery Cycle,TrainingStrategy
+TECH_mixture_density_network_mdn,Mixture Density Network (MDN),Dynamics
+TECH_mixture_of_transformers_mot,Mixture-of-Transformers (MoT),Backbone
+TECH_monarch_matrices,Monarch matrices,Efficiency
+TECH_motor_gated_neural_fields,Motor-Gated Neural Fields,Dynamics
+TECH_muzero,MuZero,Dynamics
+TECH_multi_agent_condition_module,Multi-Agent Condition Module,ActionModule
+TECH_multi_level_predictor,Multi-Level Predictor,Dynamics
+TECH_multi_modal_tokenizer,Multi-Modal Tokenizer,Tokenizer
+TECH_multi_block_masking,Multi-block Masking,TrainingStrategy
+TECH_multi_resolution_features_grid,Multi-resolution features grid,Tokenizer
+TECH_multimodal_large_language_model,Multimodal Large Language Model,Backbone
+TECH_narrow_transformer,Narrow Transformer,ActionModule
+TECH_nerf_neural_field,NeRF / Neural Field,3DRepresentation
+TECH_neural_feature_field_nff,Neural Feature Field (NFF),Backbone
+TECH_neural_fields,Neural Fields,3DRepresentation
+TECH_numerical_solver_fallback,Numerical Solver Fallback,TrainingStrategy
+TECH_particle_based_physics_engine,Particle-based Physics Engine,Dynamics
+TECH_persistent_block_sparse_attention_pbsa,Persistent Block-Sparse Attention (PBSA),Efficiency
+TECH_physics_simulation_engine,Physics Simulation Engine,Dynamics
+TECH_physics_simulator,Physics Simulator,Dynamics
+TECH_pose_conditioned_memory_retrieval_mechanism,Pose-conditioned memory retrieval mechanism,Dynamics
+TECH_pseudo_3d_attention_layers,Pseudo-3D attention layers,Dynamics
+TECH_pseudo_3d_convolutional_layers,Pseudo-3D convolutional layers,Dynamics
+TECH_rssm,RSSM,Dynamics
+TECH_raymap_sequence_representation,Raymap Sequence Representation,ActionModule
+TECH_reconstituted_context_memory,Reconstituted Context Memory,Efficiency
+TECH_recurrent_state_space_model_rssm,Recurrent State Space Model (RSSM),Dynamics
+TECH_rope,RoPE,Backbone
+TECH_st_transformer,ST-Transformer,Backbone
+TECH_st_vivit,ST-ViViT,Tokenizer
+TECH_stdit,STDiT,Backbone
+TECH_svd,SVD,Backbone
+TECH_sageattention,SageAttention,Efficiency
+TECH_self_forcing,Self Forcing,TrainingStrategy
+TECH_self_supervised_video_encoder,Self-Supervised Video Encoder,Tokenizer
+TECH_semantic_aware_smoothing,Semantic Aware Smoothing,TrainingStrategy
+TECH_shortcut_forcing_dynamics,Shortcut Forcing Dynamics,Dynamics
+TECH_slow_fast_memory,Slow-Fast Memory,Efficiency
+TECH_soundstream,SoundStream,Tokenizer
+TECH_sparse_attention,Sparse Attention,Efficiency
+TECH_sparse_linear_attention_sla,Sparse-Linear Attention (SLA),Efficiency
+TECH_spatial_attention,Spatial Attention,Backbone
+TECH_spatio_temporal_vae_tokenizer,Spatio-Temporal VAE / Tokenizer,Tokenizer
+TECH_spatio_temporal_decoder,Spatio-temporal decoder,Tokenizer
+TECH_spatiotemporal_transformer,Spatiotemporal Transformer,Backbone
+TECH_spherical_fourier_neural_operator,Spherical Fourier Neural Operator,Backbone
+TECH_state_space_model,State Space Model,Dynamics
+TECH_state_space_model_ssm,State-Space Model (SSM),Backbone
+TECH_static_scene_propagation,Static Scene Propagation,Backbone
+TECH_straight_through_gradients,Straight-Through Gradients,TrainingStrategy
+TECH_summarizer_module,Summarizer Module,ActionModule
+TECH_swin_attention,Swin Attention,Efficiency
+TECH_symexp_twohot_loss,Symexp Twohot Loss,TrainingStrategy
+TECH_symlog_loss,Symlog Loss,TrainingStrategy
+TECH_t5,T5,Backbone
+TECH_t5_xl,T5 XL,Tokenizer
+TECH_t5_xxl_text_encoder,T5-XXL Text Encoder,Tokenizer
+TECH_t5_large,T5-large,ActionModule
+TECH_temporal_attention,Temporal Attention,Backbone
+TECH_temporal_reasoning_blocks,Temporal Reasoning Blocks,Dynamics
+TECH_time_aware_positional_encoding_warping,Time-aware Positional Encoding Warping,Dynamics
+TECH_transformer,Transformer,Backbone
+TECH_transformer_encoder,Transformer Encoder,Backbone
+TECH_transformer_xl,Transformer-XL,Backbone
+TECH_uncertainty_aware_action_labeling,Uncertainty-aware Action Labeling,ActionModule
+TECH_unimvm,UniMVM,Dynamics
+TECH_unified_latent_anchoring_ula,Unified Latent Anchoring (ULA),TrainingStrategy
+TECH_vlm_llm_backbone,VLM / LLM Backbone,Backbone
+TECH_vq_vae_discrete_tokenizer,VQ-VAE / Discrete Tokenizer,Tokenizer
+TECH_vq_based_visual_encoder,VQ-based visual encoder,Tokenizer
+TECH_variational_encoder,Variational Encoder,Tokenizer
+TECH_video_diffusion_adapter,Video Diffusion Adapter,ActionModule
+TECH_video_generation_model,Video Generation Model,Backbone
+TECH_vision_transformer_vit,Vision Transformer (ViT),Backbone
+TECH_vision_transformer_vit_g,Vision Transformer (ViT-g),Backbone
+TECH_visual_guidance_adapter,Visual Guidance Adapter,Backbone
+TECH_wavelet_flow_variational_autoencoder,Wavelet-Flow Variational Autoencoder,Tokenizer
+TECH_waypoint_aware_world_model,Waypoint-aware World Model,Dynamics
+TECH_world_action_model_wam,World-Action Model (WAM),Backbone
+TECH_worldsheet,WorldSheet,3DRepresentation
+TECH_learnable_dynamics_model,learnable dynamics model,Dynamics
+TECH_transformer_based_physical_encoder,transformer-based physical encoder,Backbone
+TECH_umt5,umT5,Backbone

@@ -1,0 +1,92 @@
+﻿benchmark_id,name,source_paper_id
+BM_4dworldbench,4DWorldBench,2511.19836
+BM_act_bench,ACT-Bench,2412.05337
+BM_aeroverse,AeroVerse,2408.15511
+BM_atari_100k,Atari 100k,
+BM_autumnbench,AutumnBench,2510.19788
+BM_berkeley_function_calling_leaderboard_v2,Berkeley Function Calling Leaderboard V2,
+BM_bytesized32_state_prediction,ByteSized32-State-Prediction,2406.06485
+BM_calvin,CALVIN,
+BM_carla,CARLA,
+BM_cart_pole,Cart Pole,
+BM_chess,Chess,
+BM_citybench,CityBench,2406.13945
+BM_cornercase_repository,CornerCase-Repository,
+BM_crafter,Crafter,
+BM_dmcontrol,DMControl,
+BM_dmcontrol_100k,DMControl 100k,
+BM_donkey_car,Donkey Car,
+BM_drivinggen,DrivingGen,2601.01528
+BM_eva_bench,EVA-Bench,
+BM_ewmbench,EWMBench,2505.09694
+BM_gameworld_score,GameWorld Score,
+BM_go,Go,
+BM_hm_world,HM-World,
+BM_hy_worldplay,HY WorldPlay,
+BM_imagenet1k,ImageNet1K,
+BM_kinetics_400,Kinetics-400,
+BM_libero,LIBERO,
+BM_libero_plus,LIBERO-Plus,
+BM_likephys,LikePhys,2510.11512
+BM_longcat_video,LongCat Video,
+BM_lunar_lander,Lunar Lander,
+BM_mind,MIND,2602.08025
+BM_melting_pot,Melting Pot,
+BM_meta_world,Meta-World,
+BM_microworldbench,MicroWorldBench,
+BM_mobileworldbench,MobileWorldBench,2512.14014
+BM_morpheus,Morpheus,2504.02918
+BM_motionscape,MotionScape,2604.07991
+BM_moviegenvideobench,MovieGenVideoBench,
+BM_navsim,Navsim,
+BM_occstress,OccStress,2512.15621
+BM_online_mind2web,Online-Mind2Web,
+BM_pai_bench,PAI-Bench,
+BM_phygenbench,PhyGenBench,2410.05363
+BM_phyworld,PhyWorld,2411.02385
+BM_phyworldbench,PhyWorldBench,2507.13428
+BM_physbench,PhysBench,2501.16411
+BM_physrvgbench,PhysRVGBench,
+BM_physics_iq,Physics-IQ,2501.09038
+BM_physicsmind,PhysicsMind,2601.16007
+BM_pragworld,PragWorld,2511.13021
+BM_proprio_control,Proprio Control,
+BM_push_t,Push-T,
+BM_rbench,RBench,2601.15282
+BM_rlbench,RLbench,
+BM_robotwin_2_0,RoboTwin 2.0,
+BM_robowm_bench,RoboWM-Bench,2604.19092
+BM_seawave,SeaWave,
+BM_self_forcing,Self Forcing,
+BM_shogi,Shogi,
+BM_simworld,SimWorld,2503.13952
+BM_smallworld_benchmark,SmallWorld Benchmark,2511.23465
+BM_something_something_v2,Something-Something V2,
+BM_step_video_t2v_eval,Step-Video-T2V-Eval,
+BM_target_bench,Target-Bench,2511.17792
+BM_text2world,Text2World,2502.13092
+BM_vbench,VBench,2311.17982
+BM_vbench_2_0,VBench-2.0,2503.21755
+BM_videoverse,VideoVerse,2510.08398
+BM_viewbench,ViewBench,
+BM_vision_control,Vision Control,
+BM_visualwebarena,VisualWebArena,
+BM_wmbench,WMBench,
+BM_weatherbench_2,WeatherBench 2,2308.15560
+BM_webarena,WebArena,
+BM_webworld_bench,WebWorld-Bench,
+BM_wow_world_eval,WoW-World-Eval,2601.04137
+BM_world_reasoning_arena,World Reasoning Arena,2603.25887
+BM_worldarena,WorldArena,2602.08971
+BM_worldbench,WorldBench,2601.21282
+BM_worldlens,WorldLens,2512.10958
+BM_worldmark,WorldMark,2604.21686
+BM_worldmodelbench,WorldModelBench,2502.20694
+BM_worldnet,WorldNet,
+BM_worldprediction,WorldPrediction,2506.04363
+BM_worldscore,WorldScore,2504.00983
+BM_worldscore_dynamic,WorldScore-Dynamic,
+BM_worldsimbench,WorldSimBench,2410.18072
+BM_iworld_bench,iWorld-Bench,2605.03941
+BM_nuplan,nuPlan,
+BM_nuscenes,nuScenes,

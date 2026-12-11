@@ -1,0 +1,156 @@
+﻿model_id,benchmark_name,metric,score,setting,relation
+M_2311.15127,UCF-101,FVD,242.02,zero-shot text-to-video,EVALUATED_ON
+M_2311.15127,Google Scanned Objects,LPIPS,0.14,multi-view generation,EVALUATED_ON
+M_2311.15127,Google Scanned Objects,PSNR,16.83,multi-view generation,EVALUATED_ON
+M_2311.15127,Google Scanned Objects,CLIP-S,0.89,multi-view generation,EVALUATED_ON
+M_2406.01361,Atari 100k,,,,EVALUATED_ON
+M_2603.00585,MicroWorldBench,,,,EVALUATED_ON
+M_1912.01603,DMControl,Average Score,823.39,5x10^6 steps,EVALUATED_ON
+M_1811.04551,DMControl,Cheetah Run Score,662,"1,000 episodes",EVALUATED_ON
+M_1811.04551,DMControl,Cartpole Swing Up Score,821,"1,000 episodes",EVALUATED_ON
+M_2301.04104,Atari 100k,Score,,200M frames,EVALUATED_ON
+M_2301.04104,ProcGen,Score,,50M frames,EVALUATED_ON
+M_2301.04104,Minecraft,Diamond Discovery,100%,100M environment steps,EVALUATED_ON
+M_2209.00588,Atari 100k,,,,EVALUATED_ON
+M_2406.19320,Crafter,,,,EVALUATED_ON
+M_2111.00210,Atari 100k,,,,EVALUATED_ON
+M_2111.00210,DMControl 100k,,,,EVALUATED_ON
+M_2010.02193,Atari benchmark,Gamer Median,2.15,200M frames,EVALUATED_ON
+M_2010.02193,Atari benchmark,Gamer Mean,11.33,200M frames,EVALUATED_ON
+M_2010.02193,Atari benchmark,Clipped Record Mean,0.28,200M frames,EVALUATED_ON
+M_2301.08243,ImageNet-1K,Top-1 Accuracy,79.3%,"linear-evaluation, ViT-H/14",EVALUATED_ON
+M_2301.08243,ImageNet-1% (Low-Shot),Top-1 Accuracy,73.3%,"semi-supervised, ViT-H/14",EVALUATED_ON
+M_2312.14125,MSR-VTT,CLIPSIM,0.3123,task adapt,EVALUATED_ON
+M_2312.14125,UCF-101,FVD,355,zero-shot,EVALUATED_ON
+M_2312.14125,DAVIS 2016,CLIPSIM,0.3417,video stylization,EVALUATED_ON
+M_2404.08471,Kinetics-400,Top-1 Accuracy,81.9%,frozen evaluation,EVALUATED_ON
+M_2404.08471,Something-Something V2,Top-1 Accuracy,72.2%,frozen evaluation,EVALUATED_ON
+M_2404.08471,ImageNet1K,Top-1 Accuracy,77.9%,frozen evaluation,EVALUATED_ON
+M_2511.00062,PAI-Bench,Overall Score,0.768,Text2World,EVALUATED_ON
+M_2511.00062,PAI-Bench,Overall Score,0.810,Image2World,EVALUATED_ON
+M_2408.06072,VBench,Human Action,96.8,CogVideoX-5B,EVALUATED_ON
+M_2408.06072,VBench,Objects Multiple,70.95,CogVideoX-5B,EVALUATED_ON
+M_2408.06072,Dynamic Quality,Quality Dynamic,69.5,CogVideoX-5B,EVALUATED_ON
+M_1911.08265,Atari 100k,,,,EVALUATED_ON
+M_1911.08265,Go,,,,EVALUATED_ON
+M_1911.08265,Chess,,,,EVALUATED_ON
+M_1911.08265,Shogi,,,,EVALUATED_ON
+M_1803.10122,CarRacing-v0,Average Score,906 ± 21,100 random trials,EVALUATED_ON
+M_1803.10122,VizDoom Take Cover,Survival Time Steps,1092 ± 556,100 random trials,EVALUATED_ON
+M_2412.20404,VBench,Total Score (%),79.76,zero-shot,EVALUATED_ON
+M_2412.20404,VBench,Quality Score (%),81.35,zero-shot,EVALUATED_ON
+M_2412.20404,VBench,Semantic Score (%),73.39,zero-shot,EVALUATED_ON
+M_2502.10248,Step-Video-T2V-Eval,,,,EVALUATED_ON
+M_2303.07109,Atari 100k,,,,EVALUATED_ON
+M_2509.24527,Minecraft Diamond Challenge,Success Rate,0.7%,offline 60-minute episodes,EVALUATED_ON
+M_2506.09985,Something-Something V2,Top-1 Accuracy,77.3,attentive probe,EVALUATED_ON
+M_2506.09985,EPIC-KITCHENS,Recall-at-5,39.7,action anticipation,EVALUATED_ON
+M_2506.09985,PerceptionTest,Accuracy,84.0,test set SFT,EVALUATED_ON
+M_2506.09985,TempCompass,Multi-choice Accuracy,76.9,zero-shot,EVALUATED_ON
+M_2503.09642,VBench,,,,EVALUATED_ON
+M_2607.02642,WMBench,,,,EVALUATED_ON
+M_2203.04955,DMControl,,,,EVALUATED_ON
+M_2203.04955,Meta-World,,,,EVALUATED_ON
+M_2204.03458,UCF101,FID,295,16x64x64,EVALUATED_ON
+M_2204.03458,BAIR Robot Pushing,FVD,66.92,"Langevin sampler, 256 steps",EVALUATED_ON
+M_2204.03458,Kinetics-600,FVD,16.2,"Langevin, 128 steps",EVALUATED_ON
+M_2310.09615,Atari 100k,,,,EVALUATED_ON
+M_2403.00564,Atari 100k,,,,EVALUATED_ON
+M_2403.00564,Proprio Control,,,,EVALUATED_ON
+M_2403.00564,Vision Control,,,,EVALUATED_ON
+M_2501.03575,RealEstate10K,Sampson error,0.355,zero-shot,EVALUATED_ON
+M_2412.03603,ImageNet (256 x 256),PSNR,33.14,zero-shot,EVALUATED_ON
+M_2412.03603,MCL-JCV (33 x 360 x 640),PSNR,35.39,zero-shot,EVALUATED_ON
+M_2503.20314,VBench,Total Score,86.22%,Wan 14B,EVALUATED_ON
+M_2503.20314,VBench,Total Score,83.96%,Wan 1.3B,EVALUATED_ON
+M_2403.06845,nuScenes validation set,FID,11.2,1st-frame multi-view image,EVALUATED_ON
+M_2403.06845,nuScenes validation set,FVD,55.7,1st-frame multi-view image,EVALUATED_ON
+M_2308.01898,PandaSet,PSNR,25.63,interpolation,EVALUATED_ON
+M_2308.01898,PandaSet,SSIM,0.745,interpolation,EVALUATED_ON
+M_2308.01898,PandaSet,LPIPS,0.288,interpolation,EVALUATED_ON
+M_2308.01898,PandaSet,FID,74.7,lane shift @ 2m,EVALUATED_ON
+M_2308.01898,PandaSet,mAP,40.2,Real2Sim Log Replay,EVALUATED_ON
+M_2310.06114,Ego4D,FID,34.63,4 recent,EVALUATED_ON
+M_2310.06114,Ego4D,FVD,211.3,4 recent,EVALUATED_ON
+M_2310.06114,ActivityNet Captions,CIDEr,46.23,Simulator finetune,EVALUATED_ON
+M_2310.06114,MSR-VTT,CIDEr,27.63,Simulator finetune,EVALUATED_ON
+M_2310.06114,VATEX,CIDEr,40.03,Simulator finetune,EVALUATED_ON
+M_2310.06114,SMIT,CIDEr,20.58,Simulator finetune,EVALUATED_ON
+M_2405.12399,Atari 100k,Mean HNS,1.46,2 hours of real-time experience,EVALUATED_ON
+M_2506.18701,GameWorld Score,Image Quality,0.72,zero-shot,EVALUATED_ON
+M_2506.18701,GameWorld Score,Keyboard Acc.,0.95,zero-shot,EVALUATED_ON
+M_2604.02330,Melting Pot,,,,EVALUATED_ON
+M_2209.14792,MSR-VTT,FID,13.17,zero-shot,EVALUATED_ON
+M_2209.14792,MSR-VTT,CLIPSIM,0.3049,zero-shot,EVALUATED_ON
+M_2209.14792,UCF-101,IS,33.00,zero-shot,EVALUATED_ON
+M_2209.14792,UCF-101,FVD,367.23,zero-shot,EVALUATED_ON
+M_2311.16038,nuScenes,,,,EVALUATED_ON
+M_2406.08481,nuScenes,,,,EVALUATED_ON
+M_2406.08481,Navsim,,,,EVALUATED_ON
+M_2406.08481,CARLA,,,,EVALUATED_ON
+M_2406.14540,Push-T,,,,EVALUATED_ON
+M_2506.24113,Navsim,,,,EVALUATED_ON
+M_2504.16464,RLbench,,,,EVALUATED_ON
+M_2512.11226,Navsim,,,,EVALUATED_ON
+M_2607.28993,LIBERO,,,,EVALUATED_ON
+M_2607.28993,RoboTwin 2.0,,,,EVALUATED_ON
+M_2607.28993,LIBERO-Plus,,,,EVALUATED_ON
+M_2205.15868,UCF-101,IS,50.46,zero-shot,EVALUATED_ON
+M_2205.15868,UCF-101,FVD,626,zero-shot,EVALUATED_ON
+M_2205.15868,Kinetics-600,FVD,109.23,16-frame generated videos,EVALUATED_ON
+M_2311.17918,nuScenes,FID,15.8,layout-based video generation,EVALUATED_ON
+M_2311.17918,nuScenes,FVD,122.7,layout-based video generation,EVALUATED_ON
+M_2410.10394,SeaWave,,,,EVALUATED_ON
+M_2506.08009,VBench,Total Score,84.31,chunk-wise,EVALUATED_ON
+M_2604.07209,WorldScore-Dynamic,,,,EVALUATED_ON
+M_2408.14837,DOOM Simulation,PSNR,29.43,teacher-forcing,EVALUATED_ON
+M_2408.14837,DOOM Simulation,LPIPS,0.249,teacher-forcing,EVALUATED_ON
+M_2412.18607,nuPlan,,,,EVALUATED_ON
+M_2412.18607,Navsim,,,,EVALUATED_ON
+M_2309.09777,nuScenes,FID,14.9,validation,EVALUATED_ON
+M_2309.09777,nuScenes,FVD,340.8,validation,EVALUATED_ON
+M_2309.09777,nuScenes,L2 Avg. (m),0.29,open-loop planning,EVALUATED_ON
+M_2402.15391,Platformers,FVD,54.8,Curated dataset (6.8M videos),EVALUATED_ON
+M_2402.15391,Platformers,FVD,61.4,Original dataset (55M videos),EVALUATED_ON
+M_2402.15391,Robotics,FVD,136.4,Pixel-input (Genie),EVALUATED_ON
+M_2402.16720,CornerCase-Repository,,,,EVALUATED_ON
+M_2507.00603,nuScenes,,,,EVALUATED_ON
+M_2507.00603,Navsim,,,,EVALUATED_ON
+M_2512.19133,nuScenes,,,,EVALUATED_ON
+M_2512.19133,Navsim,,,,EVALUATED_ON
+M_2604.21221,VBench,,,,EVALUATED_ON
+M_2412.12870,Cart Pole,,,,EVALUATED_ON
+M_2412.12870,Lunar Lander,,,,EVALUATED_ON
+M_2412.12870,Donkey Car,,,,EVALUATED_ON
+M_2604.17397,MovieGenVideoBench,,,,EVALUATED_ON
+M_2603.22286,PAI-Bench,,,,EVALUATED_ON
+M_2602.02958,LongCat Video,,,,EVALUATED_ON
+M_2602.02958,HY WorldPlay,,,,EVALUATED_ON
+M_2602.02958,Self Forcing,,,,EVALUATED_ON
+M_2601.11087,PhysRVGBench,,,,EVALUATED_ON
+M_2404.18202,WorldNet,,,,EVALUATED_ON
+M_2312.03876,WeatherBench 2,,,,EVALUATED_ON
+M_2410.15461,EVA-Bench,,,,EVALUATED_ON
+M_2411.06559,VisualWebArena,,,,EVALUATED_ON
+M_2411.06559,Online-Mind2Web,,,,EVALUATED_ON
+M_2602.04789,VBench,,,,EVALUATED_ON
+M_2506.02918,Berkeley Function Calling Leaderboard V2,,,,EVALUATED_ON
+M_2509.11628,VBench,,,,EVALUATED_ON
+M_2602.14721,WebWorld-Bench,,,,EVALUATED_ON
+M_2602.14721,WebArena,,,,EVALUATED_ON
+M_2602.10825,VBench,,,,EVALUATED_ON
+M_2508.03645,CALVIN,,,,EVALUATED_ON
+M_2602.07854,ViewBench,,,,EVALUATED_ON
+M_2603.25716,HM-World,,,,EVALUATED_ON
+M_2503.04416,Atari 100k,,,,EVALUATED_ON
+M_2603.14482,Ego4D,mAP All,7.71,short-term object interaction anticipation,EVALUATED_ON
+M_2603.14482,EPIC-KITCHENS,Recall@5,40.8,action anticipation,EVALUATED_ON
+M_2603.14482,NYUv2,RMSE,0.307,linear probe depth estimation,EVALUATED_ON
+M_2603.14482,Something-Something V2,Top-1 Accuracy,77.7%,action recognition,EVALUATED_ON
+M_2503.18945,KITTI,Abs Rel,0.056,zero-shot,EVALUATED_ON
+M_2503.18945,KITTI,delta < 1.25,97.8,zero-shot,EVALUATED_ON
+M_2503.18945,Sintel,Abs Rel,0.324,zero-shot,EVALUATED_ON
+M_2507.21809,Text-to-Panorama,CLIP-T,24.3,zero-shot,EVALUATED_ON
+M_2507.21809,Image-to-Panorama,CLIP-I,85.1,zero-shot,EVALUATED_ON
+M_2507.21809,Image-to-World,CLIP-I,84.5,zero-shot,EVALUATED_ON
+M_2507.21809,Text-to-World,CLIP-T,24.0,zero-shot,EVALUATED_ON

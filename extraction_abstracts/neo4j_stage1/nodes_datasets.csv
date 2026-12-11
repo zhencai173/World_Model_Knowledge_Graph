@@ -1,0 +1,52 @@
+﻿dataset_id,name
+DS_3d_front,3D-FRONT
+DS_argoverse2,Argoverse2
+DS_cmip6,CMIP6
+DS_carlasc,CarlaSC
+DS_citygen_datasets,CityGen Datasets
+DS_citytopia,CityTopia
+DS_droid,DROID
+DS_driveobj3d,DriveObj3D
+DS_droid,Droid
+DS_epic_kitchens,EPIC-KITCHENS
+DS_era5,ERA5
+DS_ego4d,Ego4D
+DS_egoverse,EgoVerse
+DS_faceforensics,FaceForensics
+DS_gf_minecraft,GF-Minecraft
+DS_genex_db,Genex-DB
+DS_googleearth,GoogleEarth
+DS_hm_world,HM-World
+DS_imagenet,ImageNet
+DS_imagenet1k,ImageNet1K
+DS_kitti_odometry,KITTI Odometry
+DS_kinetics_400,Kinetics-400
+DS_matrix_game_mc,Matrix-Game-MC
+DS_matrix_pano,Matrix-Pano
+DS_memory_maze,Memory Maze
+DS_microsim_10k,MicroSim-10K
+DS_mind2web_live,Mind2Web-Live
+DS_minecraft,Minecraft
+DS_nyuv2,NYUv2
+DS_navsim,Navsim
+DS_osm,OSM
+DS_omnidrive_nuscenes,OmniDrive-nuScenes
+DS_omniworld,OmniWorld
+DS_open_x_embodiment,Open X-Embodiment
+DS_open_world_video_game_dataset,Open-World Video Game Dataset
+DS_openscene,OpenScene
+DS_perceptiontest,PerceptionTest
+DS_physdb,PhysDB
+DS_rt_x,RT-X
+DS_skytimelapse,SkyTimelapse
+DS_something_something_v2,Something-Something V2
+DS_surgtoolloc_2022,SurgToolLoc-2022
+DS_taichi_hd,Taichi-HD
+DS_tartandrive,TartanDrive
+DS_tempcompass,TempCompass
+DS_ucf101,UCF101
+DS_waymo_open_dataset,Waymo Open Dataset
+DS_waymo_open_motion_dataset,Waymo open motion dataset
+DS_webarena,WebArena
+DS_nuplan,nuPlan
+DS_nuscenes,nuScenes

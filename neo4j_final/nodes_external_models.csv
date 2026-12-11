@@ -1,0 +1,83 @@
+﻿model_id,name
+EXT_a3c,A3C
+EXT_alphazero,AlphaZero
+EXT_bevgen,BEVGen
+EXT_cut3r,CUT3R
+EXT_causvid,CausVid
+EXT_cot,CoT
+EXT_cogview2,CogView2
+EXT_control_a_video,Control-A-Video
+EXT_cosmos_transfer1,Cosmos-Transfer1
+EXT_d4pg,D4PG
+EXT_dall_e_3,DALL-E 3
+EXT_ddim,DDIM
+EXT_dinov2,DINOv2
+EXT_dpm_solver,DPM-Solver
+EXT_dqn,DQN
+EXT_dvd_gan,DVD-GAN
+EXT_deformable_gs,Deformable-GS
+EXT_dit,DiT
+EXT_diffusion360,Diffusion360
+EXT_diffusiondrive,DiffusionDrive
+EXT_drqv2,DrQv2
+EXT_ecmwf_integrated_forecasting_system,ECMWF Integrated Forecasting System
+EXT_ens,ENS
+EXT_flux,FLUX
+EXT_fvs,FVS
+EXT_fast_wam,Fast-WAM
+EXT_gen_2,GEN-2
+EXT_godiva,GODIVA
+EXT_gpt_4o,GPT-4o
+EXT_gpt_5,GPT-5
+EXT_gemini_3_pro,Gemini-3-Pro
+EXT_iqn,IQN
+EXT_imagen,Imagen
+EXT_imagen_3,Imagen 3
+EXT_infinite_rope,Infinite-RoPE
+EXT_instant_ngp,Instant-NGP
+EXT_kling,Kling
+EXT_lavie,LaVie
+EXT_layerpano3d,LayerPano3D
+EXT_lidarsim,LiDARsim
+EXT_longlive,LongLive
+EXT_luma_1_6,Luma 1.6
+EXT_mae,MAE
+EXT_mvdiffusion,MVDiffusion
+EXT_matrix_game_2_0,Matrix-Game 2.0
+EXT_nsg,NSG
+EXT_n_wa,NÜWA
+EXT_octo,Octo
+EXT_omnimae,OmniMAE
+EXT_ppo,PPO
+EXT_pvg,PVG
+EXT_pikalabs,PikaLabs
+EXT_pixart,PixArt
+EXT_plausivl,PlausiVL
+EXT_rainbow,Rainbow
+EXT_runway_gen_3,Runway Gen-3
+EXT_s3gaussian,S3Gaussian
+EXT_sac,SAC
+EXT_spear,SPEAR
+EXT_show_1,Show-1
+EXT_simple,SimPLe
+EXT_skyreels_v2,SkyReels-V2
+EXT_stable_diffusion_2_1,Stable Diffusion 2.1
+EXT_stable_diffusion_v1_4,Stable Diffusion v1.4
+EXT_syncdreamer,SyncDreamer
+EXT_tganv2,TGANv2
+EXT_transfuser,TransFuser
+EXT_vad,VAD
+EXT_vlm_bc,VLM-BC
+EXT_vpt,VPT
+EXT_vchitect_2_0,Vchitect-2.0
+EXT_veo_2,Veo 2
+EXT_veo_3,Veo 3
+EXT_videogpt,VideoGPT
+EXT_videoldm,VideoLDM
+EXT_videomae,VideoMAE
+EXT_videomaev2,VideoMAEv2
+EXT_wan2_2_27b_a14b,Wan2.2 27B-A14B
+EXT_wonderjourney,WonderJourney
+EXT_zero123xl,Zero123XL
+EXT_data2vec,data2vec
+EXT_ibot,iBOT
