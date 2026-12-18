@@ -1,0 +1,110 @@
+﻿dataset_id,name
+DS_3d_embodied_instruction_dataset,3D embodied instruction dataset
+DS_3d_front,3D-FRONT
+DS_argoverse2,Argoverse2
+DS_atari_100k,Atari 100k
+DS_atari_55,Atari 55
+DS_bair_robot_pushing,BAIR Robot Pushing
+DS_bonn,BONN
+DS_bridgedata,BridgeData
+DS_carla,CARLA
+DS_cmip6,CMIP6
+DS_coyo_700m,COYO-700M
+DS_carracing_v0,CarRacing-v0
+DS_carlasc,CarlaSC
+DS_citygen_datasets,CityGen Datasets
+DS_citytopia,CityTopia
+DS_clevr,Clevr
+DS_counter_strike_global_offensive_online_dataset,Counter-Strike: Global Offensive Online dataset
+DS_dl3dv_10k,DL3DV-10K
+DS_dmcontrol,DMControl
+DS_doom_vizdoom_agent_trajectories,DOOM ViZDoom Agent Trajectories
+DS_droid,DROID
+DS_deepmind_lab,DeepMind Lab
+DS_driveobj3d,DriveObj3D
+DS_epic_kitchens,EPIC-KITCHENS
+DS_era5,ERA5
+DS_ego4d,Ego4D
+DS_egoverse,EgoVerse
+DS_faceforensics,FaceForensics
+DS_gf_minecraft,GF-Minecraft
+DS_genex_db,Genex-DB
+DS_googleearth,GoogleEarth
+DS_hd_vila_10m,HD-VILA-10M
+DS_hm_world,HM-World
+DS_hm3d,HM3D
+DS_howto100m,HowTo100M
+DS_imagenet_1k,ImageNet-1K
+DS_imagenet_22k,ImageNet-22K
+DS_internvid_10m,InternVid-10M
+DS_internal_internet_scale_video_dataset,Internal Internet-Scale Video Dataset
+DS_internal_large_scale_video_and_image_dataset,Internal Large-Scale Video and Image Dataset
+DS_kitti,KITTI
+DS_kitti_odometry,KITTI Odometry
+DS_kinetics_400_600_700,Kinetics-400/600/700
+DS_kinetics_600,Kinetics-600
+DS_laion,LAION
+DS_laion_400m,LAION-400M
+DS_laion_5b,LAION-5B
+DS_language_table_data,Language Table Data
+DS_large_video_dataset_lvd,Large Video Dataset (LVD)
+DS_msr_vtt,MSR-VTT
+DS_mvimgnet,MVImgNet
+DS_matrix_game_mc,Matrix-Game-MC
+DS_matrix_pano,Matrix-Pano
+DS_matterport3d,Matterport3D
+DS_memory_maze,Memory Maze
+DS_meta_world,Meta-World
+DS_microsim_10k,MicroSim-10K
+DS_minedojo_dataset,MineDojo Dataset
+DS_minecraft,Minecraft
+DS_miradata,MiraData
+DS_navsim,Navsim
+DS_osm,OSM
+DS_objaverse,Objaverse
+DS_omnidrive_nuscenes,OmniDrive-nuScenes
+DS_omniworld,OmniWorld
+DS_omniworld_citywalk,OmniWorld-CityWalk
+DS_open_x_embodiment,Open X-Embodiment
+DS_open_world_video_game_dataset,Open-World Video Game Dataset
+DS_openscene,OpenScene
+DS_pai_bench,PAI-Bench
+DS_panda_70m,Panda-70M
+DS_pandaset,PandaSet
+DS_perceptiontest,PerceptionTest
+DS_physdb,PhysDB
+DS_platformers,Platformers
+DS_procgen,ProcGen
+DS_proprietary_london_uk_driving_data,Proprietary London UK Driving Data
+DS_rt_x,RT-X
+DS_real_world_robot_interaction_unitree_a1_ur5_xarm_sphero_ollie,"Real-world Robot Interaction (Unitree A1, UR5, XArm, Sphero Ollie)"
+DS_realestate10k,RealEstate10K
+DS_rovid_x,RoVid-X
+DS_robotics,Robotics
+DS_scannet,ScanNet
+DS_sintel,Sintel
+DS_skytimelapse,SkyTimelapse
+DS_something_something_v2,Something-Something V2
+DS_spatialvid_hd,SpatialVid-HD
+DS_surgtoolloc_2022,SurgToolLoc-2022
+DS_tum_dynamics,TUM Dynamics
+DS_taichi_hd,Taichi-HD
+DS_tanks_and_temples,Tanks and Temples
+DS_tempcompass,TempCompass
+DS_ucf_101,UCF-101
+DS_vpt_dataset,VPT dataset
+DS_vidprom,VidProM
+DS_videomix22m,VideoMix22M
+DS_visionmix163m,VisionMix163M
+DS_vizdoom,VizDoom
+DS_vript,Vript
+DS_wmbench,WMBench
+DS_waymo_open_dataset,Waymo Open Dataset
+DS_waymo_open_motion_dataset,Waymo Open Motion Dataset
+DS_webvid,WebVid
+DS_webvid_10m,WebVid-10M
+DS_world_labs,World Labs
+DS_internal_dataset,internal dataset
+DS_large_scale_private_datasets,large-scale private datasets
+DS_nuplan,nuPlan
+DS_nuscenes,nuScenes

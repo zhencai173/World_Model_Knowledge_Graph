@@ -1,0 +1,17 @@
+{
+  "finished_at": "2026-12-18T11:02:16",
+  "model": "gemini-3.5-flash-lite",
+  "thinking_level": "low",
+  "stats": {
+    "ok": 7,
+    "error": 0,
+    "input_tokens": 93308,
+    "output_tokens": 7098,
+    "thought_tokens": 0,
+    "cached_tokens": 0
+  },
+  "est_cost_usd": 0.0457,
+  "est_cost_cny": 0.33,
+  "total_completed": 45,
+  "errors": []
+}

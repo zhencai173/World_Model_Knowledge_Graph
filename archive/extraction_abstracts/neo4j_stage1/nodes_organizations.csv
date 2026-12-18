@@ -1,0 +1,225 @@
+﻿org_id,org_name,country,type
+ORG_ADOBE,Adobe,US,company
+I4210137199,Aerospace Information Research Institute,CN,education
+ORG_ASTAR,"Agency for Science, Technology and Research (A*STAR)",SG,facility
+ORG_ALAYA_LAB,Alaya Lab,CN,facility
+I45928872,Alibaba Group,CN,company
+I1311688040,Amazon,US,company
+I4405270328,Ant Group,CN,company
+ORG_ARGONNE,Argonne National Laboratory,US,facility
+I4210156054,Athena Research and Innovation Center In Information Communication & Knowledge Technologies,GR,facility
+ORG_BYD,BYD,CN,company
+ORG_BAIDU,Baidu,CN,company
+I13955877,Bar-Ilan University,IL,education
+ORG_BASIS,Basis Research Institute,US,facility
+I82880672,Beihang University,CN,education
+I4210100255,Beijing Academy of Artificial Intelligence,CN,other
+ORG_BITC,Beijing Information Technology College,CN,education
+I21193070,Beijing Jiaotong University,CN,education
+I139759216,Beijing University of Posts and Telecommunications,CN,education
+I4405256866,ByteDance,CN,company
+ORG_CSIRO_DATA61,CSIRO Data61,AU,facility
+ORG_CALTECH,California Institute of Technology,US,education
+I74973139,Carnegie Mellon University,US,education
+I139660479,Central South University,CN,education
+I1294671590,Centre National de la Recherche Scientifique,FR,government
+I4210121405,Centre for Artificial Intelligence and Robotics,IN,facility
+I25355098,Chang'an University,CN,education
+I4387153335,China Telecom,CN,company
+I19820366,Chinese Academy of Sciences,CN,government
+I177725633,Chinese University of Hong Kong,HK,education
+I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,education
+I168719708,City University of Hong Kong,HK,education
+ORG_COHERE,Cohere,CA,company
+I4405257466,Computer Vision Laboratory,CH,facility
+I205783295,Cornell University,US,education
+I36672615,"Courant Institute School of Mathematics, Computing, and Data Science",US,education
+ORG_CREATEAI,CreateAI,CN,company
+I166416128,DEVCOM Army Research Laboratory,US,government
+ORG_DFKI,DFKI,DE,facility
+ORG_DECART,Decart,IL,company
+I98358874,Delft University of Technology,NL,education
+I4401726870,Didi Chuxing,CN,company
+I4210093996,Dolby,US,company
+I170897317,Duke University,US,education
+I35440088,ETH Zurich,CH,education
+ORG_ETCHED,Etched,US,company
+I24943067,Fudan University,CN,education
+ORG_GATECH,Georgia Institute of Technology,US,education
+ORG_GHENT,Ghent University,BE,education
+ORG_GIGAAI,GigaAI,CN,company
+I1291425158,Google,US,company
+I4210090411,Google DeepMind,GB,company
+ORG_HPCAI_TECH,HPC-AI Tech,SG,company
+I204983213,Harbin Institute of Technology,CN,education
+I136199984,Harvard University,US,education
+I143288331,Hasso Plattner Institute,DE,facility
+I197251160,Hebrew University of Jerusalem,IL,education
+I2802624667,Hefei Institutes of Physical Science,CN,facility
+ORG_HOHAI,Hohai University,CN,education
+I14243506,Hong Kong Polytechnic University,HK,education
+I200769079,Hong Kong University of Science and Technology,HK,education
+I4401726824,Horizon Robotics,CN,company
+I2250955327,Huawei,CN,company
+I47720641,Huazhong University of Science and Technology,CN,education
+I16609230,Hunan University,CN,education
+ORG_IDSIA,IDSIA (Swiss AI Lab),CH,facility
+ORG_INSPATIO,InSpatio Team,CN,facility
+I145894827,Indian Institute of Technology Kharagpur,IN,education
+I592451,Indiana University,US,education
+I4210119109,Indiana University Bloomington,US,education
+I4210150358,Institut Systèmes Intelligents et de Robotique,FR,facility
+I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,government
+I4210112150,Institute of Automation,CN,facility
+ORG_IFM,Institute of Foundation Models,AE,facility
+ORG_INTEL,Intel,US,company
+I4210103986,JD.com,CN,company
+I194450716,Jilin University,CN,education
+ORG_JKU_LINZ,Johannes Kepler University Linz,AT,education
+I145311948,Johns Hopkins University,US,education
+I99464096,KU Leuven,BE,education
+I102335020,Karlsruhe Institute of Technology,DE,education
+I183935753,King's College London,GB,education
+I157485424,Korea Advanced Institute of Science and Technology,KR,education
+I35928602,Kyung Hee University,KR,education
+I4210152518,Laboratoire d'Informatique Gaspard-Monge,FR,facility
+I186143895,Lehigh University,US,education
+ORG_LI_AUTO,Li Auto,CN,company
+ORG_LIGHTRICKS,Lightricks,IL,company
+I4401726805,MEGVII,CN,company
+ORG_MAITRIX,Maitrix.org,US,facility
+I63966007,Massachusetts Institute of Technology,US,education
+I4210109712,Max Planck Institute for Informatics,DE,facility
+I5023651,McGill University,CA,education
+ORG_META,Meta,US,company
+I1290206253,Microsoft,US,company
+I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,facility
+ORG_MIROMIND,MiroMind AI,CN,company
+I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,education
+I56590836,Monash University,AU,education
+ORG_MOXIN,Moxin Technology,CN,company
+ORG_NAAMII,NAAMII,NP,facility
+ORG_NNAISENSE,NNAISENSE,CH,company
+I4210127875,NVIDIA,US,company
+I881766915,Nanjing University,CN,education
+I41198531,Nanjing University of Posts and Telecommunications,CN,education
+I205237279,Nankai University,CN,education
+I172675005,Nanyang Technological University,SG,education
+I165932596,National University of Singapore,SG,education
+I57206974,New York University,US,education
+I17145004,Northwestern Polytechnical University,CN,education
+I111979921,Northwestern University,US,education
+ORG_OPENAI,OpenAI,US,company
+ORG_PANASONIC,Panasonic,JP,company
+I2801228662,Peking Union Medical College Hospital,CN,healthcare
+I20231570,Peking University,CN,education
+ORG_PCL,Peng Cheng Laboratory,CN,facility
+ORG_PENN_STATE,Pennsylvania State University,US,education
+I177477856,Politecnico di Torino,IT,education
+I45683168,Polytechnique Montréal,CA,education
+I20089843,Princeton University,US,education
+ORG_QUT,Queensland University of Technology,AU,education
+I887968799,RWTH Aachen University,DE,education
+I78988378,Renmin University of China,CN,education
+I102322142,"Rutgers, The State University of New Jersey",US,education
+ORG_SAND_AI,Sand.ai,CN,company
+ORG_SCALED_FOUNDATIONS,Scaled Foundations,US,company
+ORG_SNU,Seoul National University,KR,education
+ORG_SERVICENOW,ServiceNow,CA,company
+I4391012619,Shanghai Artificial Intelligence Laboratory,CN,facility
+I4405279436,Shanghai Innovation Institute,CN,education
+I183067930,Shanghai Jiao Tong University,CN,education
+I4405259049,Shanghai Qi Zhi Institute,CN,facility
+I180726961,Shenzhen University,CN,education
+I79891267,Singapore Management University,SG,education
+I152815399,Singapore University of Technology and Design,SG,education
+ORG_SKYWORK_AI,Skywork AI,SG,company
+I4210142583,Snap,US,company
+I58918642,"Sofia University ""St. Kliment Ohridski""",BG,education
+I4210143797,Sony,JP,company
+I39804081,Sorbonne Université,FR,education
+I90610280,South China University of Technology,CN,education
+I3045169105,Southern University of Science and Technology,CN,education
+I2801253297,Southmead Hospital,GB,healthcare
+ORG_STABILITY_AI,Stability AI,GB,company
+I97018004,Stanford University,US,education
+ORG_STEPFUN,StepFun,CN,company
+ORG_STONY_BROOK,Stony Brook University,US,education
+I157773358,Sun Yat-sen University,CN,education
+I200332995,TU Dortmund University,DE,education
+I62916508,Technical University of Munich,DE,education
+I174306211,Technion – Israel Institute of Technology,IL,education
+ORG_TAU,Tel Aviv University,IL,education
+I2250653659,Tencent,CN,company
+ORG_TAMU,Texas A&M University,US,education
+I4405261251,The Hong Kong University of Science and Technology (Guangzhou),CN,education
+ORG_OSU,The Ohio State University,US,education
+I86519309,The University of Texas at Austin,US,education
+I74801974,The University of Tokyo,JP,education
+ORG_TJUT,Tianjin University of Technology,CN,education
+I116953780,Tongji University,CN,education
+I4391768151,Toyota Research Institute,US,facility
+I4405263052,Tsinghua Shenzhen International Graduate School,CN,education
+I99065089,Tsinghua University,CN,education
+ORG_TURING_INC,Turing Inc.,JP,company
+ORG_UKAEA,United Kingdom Atomic Energy Authority,GB,government
+I4210088792,United States Army,US,government
+I2802705668,United States Army Combat Capabilities Development Command,US,other
+I45129253,University College London,GB,education
+ORG_ADELAIDE,University of Adelaide,AU,education
+I154425047,University of Alberta,CA,education
+I887064364,University of Amsterdam,NL,education
+I36258959,University of California San Diego,US,education
+I95457486,"University of California, Berkeley",US,education
+I84218800,"University of California, Davis",US,education
+I161318765,"University of California, Los Angeles",US,education
+I156087764,"University of California, Merced",US,education
+I154570441,"University of California, Santa Barbara",US,education
+I241749,University of Cambridge,GB,education
+I4210165038,University of Chinese Academy of Sciences,CN,education
+ORG_EDINBURGH,University of Edinburgh,GB,education
+ORG_UESTC,University of Electronic Science and Technology of China,CN,education
+ORG_UFL,University of Florida,US,education
+ORG_FREIBURG,University of Freiburg,DE,education
+I114457229,University of Geneva,CH,education
+I117965899,University of Hawaiʻi at Mānoa,US,education
+I889458895,University of Hong Kong,HK,education
+ORG_UIUC,University of Illinois Urbana-Champaign,US,education
+I204512498,University of Macau,MO,education
+I28407311,University of Manchester,GB,education
+I27837315,University of Michigan,US,education
+I114027177,University of North Carolina at Chapel Hill,US,education
+ORG_NOTRE_DAME,University of Notre Dame,US,education
+I40120149,University of Oxford,GB,education
+I138689650,University of Padua,IT,education
+ORG_UPENN,University of Pennsylvania,US,education
+ORG_UPITT,University of Pittsburgh,US,education
+I126520041,University of Science and Technology of China,CN,education
+I1174212,University of Southern California,US,education
+ORG_UTN,University of Technology Nuremberg,DE,education
+I185261750,University of Toronto,CA,education
+I193223587,University of Trento,IT,education
+ORG_UTAH,University of Utah,US,education
+I201448701,University of Washington,US,education
+I151746483,University of Waterloo,CA,education
+ORG_UW_MADISON,University of Wisconsin-Madison,US,education
+ORG_WUERZBURG,University of Würzburg,DE,education
+I181343428,University of Zagreb,HR,education
+I4210154111,Université Gustave Eiffel,FR,education
+I2746051580,Université Paris Sciences et Lettres,FR,education
+ORG_UMONTREAL,Université de Montréal,CA,education
+ORG_VERSES_AI,VERSES AI,US,company
+ORG_VUB,Vrije Universiteit Brussel,BE,education
+ORG_WAABI,Waabi,CA,company
+ORG_WAYVE,Wayve,GB,company
+I3133055985,Westlake University,CN,education
+ORG_WORLD_LABS,World Labs,US,company
+ORG_WHU,Wuhan University,CN,education
+ORG_XPENG,XPeng Motors,CN,company
+I87445476,Xi'an Jiaotong University,CN,education
+ORG_XMU,Xiamen University,CN,education
+ORG_XIDIAN,Xidian University,CN,education
+I32971472,Yale University,US,education
+I76130692,Zhejiang University,CN,education
+I9736820,École de Technologie Supérieure,CA,education
+ORG_EHESS,École des Hautes Études en Sciences Sociales,FR,education
