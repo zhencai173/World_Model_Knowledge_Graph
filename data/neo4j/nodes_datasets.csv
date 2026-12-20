@@ -21,7 +21,6 @@ DS_dmcontrol,DMControl
 DS_doom_vizdoom_agent_trajectories,DOOM ViZDoom Agent Trajectories
 DS_droid,DROID
 DS_deepmind_lab,DeepMind Lab
-DS_driveobj3d,DriveObj3D
 DS_epic_kitchens,EPIC-KITCHENS
 DS_era5,ERA5
 DS_ego4d,Ego4D
@@ -36,9 +35,6 @@ DS_hm3d,HM3D
 DS_howto100m,HowTo100M
 DS_imagenet_1k,ImageNet-1K
 DS_imagenet_22k,ImageNet-22K
-DS_internvid_10m,InternVid-10M
-DS_internal_internet_scale_video_dataset,Internal Internet-Scale Video Dataset
-DS_internal_large_scale_video_and_image_dataset,Internal Large-Scale Video and Image Dataset
 DS_kitti,KITTI
 DS_kitti_odometry,KITTI Odometry
 DS_kinetics_400_600_700,Kinetics-400/600/700
@@ -93,15 +89,12 @@ DS_tanks_and_temples,Tanks and Temples
 DS_tempcompass,TempCompass
 DS_ucf_101,UCF-101
 DS_vpt_dataset,VPT dataset
-DS_vidprom,VidProM
 DS_videomix22m,VideoMix22M
 DS_visionmix163m,VisionMix163M
 DS_vizdoom,VizDoom
 DS_vript,Vript
-DS_wmbench,WMBench
 DS_waymo_open_dataset,Waymo Open Dataset
 DS_waymo_open_motion_dataset,Waymo Open Motion Dataset
-DS_webvid,WebVid
 DS_webvid_10m,WebVid-10M
 DS_world_labs,World Labs
 DS_internal_dataset,internal dataset

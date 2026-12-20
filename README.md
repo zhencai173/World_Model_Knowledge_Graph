@@ -15,7 +15,10 @@
 │   ├── 01_prepare_data.py     # 复用 archive/ 基线数据到 data/raw/（支持 --check-upstream）
 │   ├── 02_extract_light.py    # Stage 1：全量论文摘要轻抽（允许 Unknown / 空值）
 │   ├── 03_extract_deep.py     # Stage 2：Top 45 核心里程碑全文精抽（思想脉络 + 实验指标）
-│   └── 04_build_neo4j.py      # 融合 Stage1/2 + 原文证据校验 + 导出 data/neo4j/*.csv
+│   ├── 03b_verify_decisions.py # 可选：Gemini Decision 2 全量边语义防幻觉打分（0输出token）
+│   ├── 04_build_neo4j.py      # 融合 Stage1/2 + 双层防幻觉校验 + 导出 data/neo4j/*.csv
+│   ├── 05_import_neo4j.py     # 通过 Bolt 协议一键导入 Neo4j
+│   └── neo4j_queries.cypher   # 课程报告常用 Cypher 查询语句集
 ├── data/                      # 运行产物（raw / extracted / neo4j）
 ├── archive/                   # 旧版代码与历史产物归档（只读复用源）
 └── requirements.txt
@@ -43,11 +46,22 @@
    python scripts/03_extract_deep.py --limit 3
    python scripts/03_extract_deep.py --workers 4
    ```
-5. **防幻觉校验并导出 Neo4j CSV**：
+5. **（可选）Gemini Decision 2 语义防幻觉检测**（对全量 8 类抽取边并行打分，生成 `decision_audit.jsonl` 与 `decision_flagged.csv`）：
+   ```bash
+   python scripts/03b_verify_decisions.py --dry-run
+   python scripts/03b_verify_decisions.py --ids 2301.04104 2205.15868
+   python scripts/03b_verify_decisions.py --workers 6
+   ```
+6. **防幻觉校验并导出 Neo4j CSV**：
    ```bash
    python scripts/04_build_neo4j.py
    ```
-   导出文件位于 `data/neo4j/`，其中新增 `nodes_challenges.csv`、`nodes_core_ideas.csv` 及 `edges_addresses_challenge.csv`、`edges_embodies_idea.csv`、`edges_idea_evolves_to.csv`。
+   若存在 `decision_audit.jsonl`，会自动过滤低于阈值（默认 `0.50`，对兜底领域 `General World Simulation` 自动豁免，可用 `--decision-threshold` 调整）的疑似幻觉边。导出文件位于 `data/neo4j/`，其中新增 `nodes_challenges.csv`、`nodes_core_ideas.csv` 及 `edges_addresses_challenge.csv`、`edges_embodies_idea.csv`、`edges_idea_evolves_to.csv`。
+7. **导入 Neo4j 图数据库**（在 `.env` 配置 `NEO4J_URI` / `NEO4J_USER` / `NEO4J_PASSWORD` 后运行）：
+   ```bash
+   python scripts/05_import_neo4j.py --clear
+   ```
+   导入后可在 Neo4j Browser 中参考 `scripts/neo4j_queries.cypher` 进行谱系与思想脉络可视化。
 
 ## 数据来源
 - arXiv (`https://arxiv.org`)

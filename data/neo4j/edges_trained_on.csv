@@ -1,7 +1,5 @@
 ﻿model_id,dataset_name,stage,relation
 M_2311.15127,Large Video Dataset (LVD),pretrain,TRAINED_ON
-M_2311.15127,WebVid-10M,evaluation,TRAINED_ON
-M_2311.15127,InternVid-10M,evaluation,TRAINED_ON
 M_2311.15127,UCF-101,evaluation,TRAINED_ON
 M_2311.15127,Objaverse,finetune,TRAINED_ON
 M_2311.15127,MVImgNet,finetune,TRAINED_ON
@@ -9,7 +7,6 @@ M_2603.00585,MicroSim-10K,unspecified,TRAINED_ON
 M_1912.01603,DMControl,evaluation,TRAINED_ON
 M_1912.01603,Atari 100k,evaluation,TRAINED_ON
 M_1912.01603,DeepMind Lab,evaluation,TRAINED_ON
-M_1811.04551,DMControl,pretrain,TRAINED_ON
 M_2301.04104,Atari 100k,evaluation,TRAINED_ON
 M_2301.04104,ProcGen,evaluation,TRAINED_ON
 M_2301.04104,DeepMind Lab,evaluation,TRAINED_ON
@@ -28,12 +25,10 @@ M_2404.08471,Kinetics-400/600/700,pretrain,TRAINED_ON
 M_2404.08471,Something-Something V2,pretrain,TRAINED_ON
 M_2404.08471,ImageNet-1K,evaluation,TRAINED_ON
 M_2511.00062,PAI-Bench,evaluation,TRAINED_ON
-M_2511.00062,BridgeData,pretrain,TRAINED_ON
 M_2401.03048,FaceForensics,unspecified,TRAINED_ON
 M_2401.03048,SkyTimelapse,unspecified,TRAINED_ON
 M_2401.03048,UCF-101,unspecified,TRAINED_ON
 M_2401.03048,Taichi-HD,unspecified,TRAINED_ON
-M_2408.06072,WebVid,evaluation,TRAINED_ON
 M_2408.06072,LAION-5B,pretrain,TRAINED_ON
 M_2408.06072,COYO-700M,pretrain,TRAINED_ON
 M_1803.10122,CarRacing-v0,pretrain,TRAINED_ON
@@ -50,18 +45,14 @@ M_2506.09985,Something-Something V2,evaluation,TRAINED_ON
 M_2506.09985,EPIC-KITCHENS,evaluation,TRAINED_ON
 M_2506.09985,PerceptionTest,evaluation,TRAINED_ON
 M_2506.09985,TempCompass,evaluation,TRAINED_ON
-M_2607.02642,WMBench,unspecified,TRAINED_ON
 M_2203.04955,DMControl,unspecified,TRAINED_ON
 M_2203.04955,Meta-World,unspecified,TRAINED_ON
 M_2204.03458,UCF-101,evaluation,TRAINED_ON
 M_2204.03458,BAIR Robot Pushing,evaluation,TRAINED_ON
 M_2204.03458,Kinetics-600,evaluation,TRAINED_ON
 M_2501.03575,RealEstate10K,evaluation,TRAINED_ON
-M_2412.03603,Internal Internet-Scale Video Dataset,pretrain,TRAINED_ON
-M_2503.20314,Internal Large-Scale Video and Image Dataset,pretrain,TRAINED_ON
 M_2311.16813,nuScenes,unspecified,TRAINED_ON
 M_2403.09631,3D embodied instruction dataset,unspecified,TRAINED_ON
-M_2403.06845,nuScenes,pretrain,TRAINED_ON
 M_2210.02303,LAION-400M,pretrain,TRAINED_ON
 M_2308.01898,PandaSet,pretrain,TRAINED_ON
 M_2310.06114,HM3D,pretrain,TRAINED_ON
@@ -73,9 +64,7 @@ M_2310.06114,Something-Something V2,pretrain,TRAINED_ON
 M_2310.06114,Matterport3D,pretrain,TRAINED_ON
 M_2310.06114,LAION,pretrain,TRAINED_ON
 M_2411.00769,Open-World Video Game Dataset,unspecified,TRAINED_ON
-M_2405.12399,Atari 100k,pretrain,TRAINED_ON
 M_2405.12399,Counter-Strike: Global Offensive Online dataset,pretrain,TRAINED_ON
-M_2602.22208,Minecraft,unspecified,TRAINED_ON
 M_2506.18701,Matrix-Game-MC,pretrain,TRAINED_ON
 M_2506.18701,MineDojo Dataset,pretrain,TRAINED_ON
 M_2603.14938,nuScenes,unspecified,TRAINED_ON
@@ -91,12 +80,9 @@ M_2406.08481,Navsim,unspecified,TRAINED_ON
 M_2406.08481,CARLA,unspecified,TRAINED_ON
 M_2205.15868,UCF-101,evaluation,TRAINED_ON
 M_2205.15868,Kinetics-600,evaluation,TRAINED_ON
-M_2311.17918,nuScenes,pretrain,TRAINED_ON
-M_2506.08009,VidProM,pretrain,TRAINED_ON
 M_2501.08325,GF-Minecraft,unspecified,TRAINED_ON
 M_2501.14729,nuScenes,unspecified,TRAINED_ON
 M_2501.14729,OmniDrive-nuScenes,unspecified,TRAINED_ON
-M_2510.19195,DriveObj3D,unspecified,TRAINED_ON
 M_2311.01017,nuScenes,unspecified,TRAINED_ON
 M_2311.01017,KITTI Odometry,unspecified,TRAINED_ON
 M_2311.01017,Argoverse2,unspecified,TRAINED_ON
@@ -106,7 +92,6 @@ M_2408.14837,DOOM ViZDoom Agent Trajectories,pretrain,TRAINED_ON
 M_2412.18607,nuPlan,unspecified,TRAINED_ON
 M_2412.18607,Navsim,unspecified,TRAINED_ON
 M_2505.18650,nuScenes,unspecified,TRAINED_ON
-M_2309.09777,nuScenes,pretrain,TRAINED_ON
 M_2309.17080,Proprietary London UK Driving Data,pretrain,TRAINED_ON
 M_2402.15391,Platformers,pretrain,TRAINED_ON
 M_2402.15391,Robotics,pretrain,TRAINED_ON

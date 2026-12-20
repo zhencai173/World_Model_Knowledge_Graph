@@ -2,7 +2,6 @@
 M_2311.15127,UCF-101,FVD,242.02,zero-shot text-to-video,EVALUATED_ON
 M_2311.15127,Google Scanned Objects (GSO),PSNR,16.83,multi-view generation,EVALUATED_ON
 M_2406.01361,Atari 100k,,,,EVALUATED_ON
-M_2603.00585,MicroWorldBench,,,,EVALUATED_ON
 M_1912.01603,DMControl,average score,823,5 million environment steps,EVALUATED_ON
 M_1811.04551,DMControl,Episode Return,821,Cartpole Swing Up,EVALUATED_ON
 M_1811.04551,DMControl,Episode Return,662,Cheetah Run,EVALUATED_ON
@@ -13,7 +12,6 @@ M_2406.19320,Crafter,,,,EVALUATED_ON
 M_2111.00210,Atari 100k,,,,EVALUATED_ON
 M_2111.00210,DMControl,,,,EVALUATED_ON
 M_2010.02193,Atari 55,Gamer Median,2.15,200M frames,EVALUATED_ON
-M_2206.14176,Unitree A1 Quadruped Walking,reward,14,real-world online learning,EVALUATED_ON
 M_2206.14176,UR5 Multi Object Visual Pick and Place,pick rate,2.5 objects per minute,real-world sparse reward,EVALUATED_ON
 M_2206.14176,XArm Visual Pick and Place,pick rate,3.1 objects per minute,real-world sparse reward,EVALUATED_ON
 M_2206.14176,Sphero Navigation,average distance to goal,0.15,real-world image observation,EVALUATED_ON
@@ -40,7 +38,6 @@ M_2506.09985,EPIC-KITCHENS,recall-at-5,39.7,action anticipation,EVALUATED_ON
 M_2506.09985,PerceptionTest,accuracy,84.0,test set,EVALUATED_ON
 M_2506.09985,TempCompass,accuracy,76.9,multi-choice,EVALUATED_ON
 M_2503.09642,VBench,,,,EVALUATED_ON
-M_2607.02642,WMBench,,,,EVALUATED_ON
 M_2204.03458,UCF-101,FID,295,16x64x64 unconditional,EVALUATED_ON
 M_2204.03458,BAIR Robot Pushing,FVD,66.92,Langevin sampler,EVALUATED_ON
 M_2204.03458,Kinetics-600,FVD,16.2,Langevin sampler,EVALUATED_ON
@@ -92,7 +89,6 @@ M_2309.09777,nuScenes,mAP,35.8,3D object detection with BEVFusion,EVALUATED_ON
 M_2309.09777,nuScenes,FID,14.9,Video generation evaluation,EVALUATED_ON
 M_2402.15391,Platformers,FVD,40.1,Genie,EVALUATED_ON
 M_2402.15391,Robotics,FVD,136.4,Genie,EVALUATED_ON
-M_2402.16720,CornerCase-Repository,,,,EVALUATED_ON
 M_2507.00603,nuScenes,,,,EVALUATED_ON
 M_2507.00603,Navsim,,,,EVALUATED_ON
 M_2512.19133,nuScenes,,,,EVALUATED_ON
@@ -111,9 +107,6 @@ M_2601.11087,PhysRVGBench,,,,EVALUATED_ON
 M_2404.18202,WorldNet,,,,EVALUATED_ON
 M_2603.03485,4D world consistency evaluation,,,,EVALUATED_ON
 M_2312.03876,WeatherBench 2,,,,EVALUATED_ON
-M_2312.15796,ENS,,,,EVALUATED_ON
-M_2410.15461,EVA-Bench,,,,EVALUATED_ON
-M_2410.15461,Embodied Video Anticipation Benchmark,,,,EVALUATED_ON
 M_2411.06559,VisualWebArena,,,,EVALUATED_ON
 M_2411.06559,Online-Mind2Web,,,,EVALUATED_ON
 M_2411.06559,Mind2Web-Live,,,,EVALUATED_ON
@@ -121,11 +114,8 @@ M_2602.04789,VBench,,,,EVALUATED_ON
 M_2506.02918,Berkeley Function Calling Leaderboard V2,,,,EVALUATED_ON
 M_2509.11628,VBench,,,,EVALUATED_ON
 M_2602.14721,WebWorld-Bench,,,,EVALUATED_ON
-M_2602.14721,WebArena,,,,EVALUATED_ON
 M_2602.10825,VBench,,,,EVALUATED_ON
 M_2508.03645,CALVIN,,,,EVALUATED_ON
-M_2602.07854,ViewBench,,,,EVALUATED_ON
-M_2406.08632,SPEAR,,,,EVALUATED_ON
 M_2603.25716,HM-World,,,,EVALUATED_ON
 M_2503.04416,Atari 100k,,,,EVALUATED_ON
 M_2603.14482,Ego4D,mAP,7.71,short-term anticipation,EVALUATED_ON

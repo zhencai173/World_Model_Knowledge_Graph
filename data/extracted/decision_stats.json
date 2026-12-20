@@ -1,0 +1,16 @@
+{
+  "finished_at": "2026-12-20T13:41:09",
+  "model": "gemini-decision-2",
+  "threshold": 0.7,
+  "stats": {
+    "ok": 245,
+    "error": 0,
+    "input_tokens": 789952,
+    "edges_checked": 1375
+  },
+  "est_cost_usd": 0.079,
+  "est_cost_cny": 0.57,
+  "total_verified_papers": 247,
+  "flagged_edges": 278,
+  "errors": []
+}

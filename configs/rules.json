@@ -265,6 +265,7 @@
     "gaia 2": "GAIA-2",
     "cosmos": "NVIDIA Cosmos",
     "cosmos-1": "NVIDIA Cosmos",
+    "cosmos-predict1": "NVIDIA Cosmos",
     "cosmos wfm": "NVIDIA Cosmos",
     "cosmos-predict2": "Cosmos-Predict2.5",
     "openai sora": "Sora",
@@ -312,7 +313,7 @@
     "state-of-the-art methods", "sota", "sota methods", "specialized methods",
     "traditional methods", "conventional methods", "other models", "competitors",
     "current methods", "diffusion based world models", "draft-only generation",
-    "operational deterministic systems"
+    "operational deterministic systems", "diffusion transformers", "diffusion transformer", "dit"
   ],
   "generic_target_substrings": [
     "previous ", "prior ", "existing ", "baseline ", "baselines",

@@ -5,3 +5,4 @@ python-dotenv>=1.0.0
 requests>=2.31.0
 arxiv>=2.1.0
 tqdm>=4.66.0
+neo4j>=5.0.0

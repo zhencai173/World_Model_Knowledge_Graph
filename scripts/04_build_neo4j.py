@@ -1,7 +1,8 @@
 """
-步骤 4：融合 Stage1 + Stage2 抽取结果，执行原文证据防幻觉校验，并导出 Neo4j CSV 到 data/neo4j/
+步骤 4：融合 Stage1 + Stage2 抽取结果，执行双层防幻觉校验（字面证据 + Decision 2 语义打分），并导出 Neo4j CSV 到 data/neo4j/
 """
 
+import argparse
 import json
 import os
 import sys
@@ -28,7 +29,18 @@ RAW_DIR = os.path.join(ROOT_DIR, "data", "raw")
 SECTIONS_DIR = os.path.join(RAW_DIR, "fulltext_top45", "sections")
 STAGE1_JSONL = os.path.join(ROOT_DIR, "data", "extracted", "stage1_light.jsonl")
 STAGE2_JSONL = os.path.join(ROOT_DIR, "data", "extracted", "stage2_deep.jsonl")
+AUDIT_JSONL = os.path.join(ROOT_DIR, "data", "extracted", "decision_audit.jsonl")
 NEO4J_DIR = os.path.join(ROOT_DIR, "data", "neo4j")
+
+
+def _load_decision_scores(audit_path: str) -> dict[tuple[str, str, int], float]:
+    scores = {}
+    if not os.path.exists(audit_path):
+        return scores
+    for pid, rec in load_completed_jsonl(audit_path).items():
+        for chk in rec.get("checks", []):
+            scores[(pid, chk["edge_type"], int(chk["index"]))] = float(chk["noul"])
+    return scores
 
 
 def _load_source_text(pid: str, pinfo: dict, is_fulltext: bool) -> str:
@@ -52,6 +64,11 @@ def _save_csv(rows: list[dict], columns: list[str], filename: str, dedup_subset:
 
 
 def main():
+    parser = argparse.ArgumentParser(description="融合抽取结果并导出 Neo4j CSV")
+    parser.add_argument("--decision-threshold", type=float, default=0.50, help="Decision 2 语义打分过滤阈值（默认 0.50）")
+    parser.add_argument("--no-decision-filter", action="store_true", help="忽略 decision_audit.jsonl，仅做字面校验")
+    args = parser.parse_args()
+
     os.makedirs(NEO4J_DIR, exist_ok=True)
     rules = load_rules()
 
@@ -61,7 +78,8 @@ def main():
 
     stage1 = load_completed_jsonl(STAGE1_JSONL)
     stage2 = load_completed_jsonl(STAGE2_JSONL)
-    print(f"[加载] papers={len(papers_df)}, stage1={len(stage1)}, stage2={len(stage2)}")
+    decision_scores = {} if args.no_decision_filter else _load_decision_scores(AUDIT_JSONL)
+    print(f"[加载] papers={len(papers_df)}, stage1={len(stage1)}, stage2={len(stage2)}, decision2_checks={len(decision_scores)}")
 
     nodes_pubs, nodes_models = [], []
     arch_reg, bench_reg = {}, {}
@@ -69,10 +87,18 @@ def main():
     challenge_set, idea_set = set(), set()
 
     e_doc, e_tech, e_dom, e_train, e_eval = [], [], [], [], []
-    e_challenge, e_idea, e_idea_shift = [], [], []
+    e_challenge, e_idea, e_idea_shift, e_introduces = [], [], [], []
     raw_rels = []
 
     dropped_unverified = {"relation": 0, "challenge": 0, "idea": 0, "shift": 0}
+    dropped_decision2 = {"domain": 0, "tech": 0, "dataset": 0, "eval": 0, "relation": 0, "challenge": 0, "idea": 0, "shift": 0}
+
+    def pass_decision2(pid: str, edge_type: str, idx: int) -> bool:
+        score = decision_scores.get((pid, edge_type, idx))
+        if score is not None and score < args.decision_threshold:
+            dropped_decision2[edge_type] += 1
+            return False
+        return True
 
     for _, pinfo in papers_df.iterrows():
         pid = str(pinfo["id"])
@@ -107,9 +133,13 @@ def main():
         role = data["paper_role"]
 
         if role == "Benchmark" and entity_name:
-            bench_reg[canonicalize_dataset_or_benchmark(entity_name)] = pid
+            bname = canonicalize_dataset_or_benchmark(entity_name)
+            bench_reg[bname] = pid
+            e_introduces.append({"paper_id": pid, "target_type": "Benchmark", "target_name": bname, "relation": "INTRODUCES"})
         if role == "Dataset" and entity_name:
-            dataset_set.add(canonicalize_dataset_or_benchmark(entity_name))
+            dname = canonicalize_dataset_or_benchmark(entity_name)
+            dataset_set.add(dname)
+            e_introduces.append({"paper_id": pid, "target_type": "Dataset", "target_name": dname, "relation": "INTRODUCES"})
 
         if role not in ("WorldModel", "VideoFoundationModel", "MethodOrTheory") or not entity_name:
             continue
@@ -137,25 +167,32 @@ def main():
         })
         e_doc.append({"model_id": model_id, "paper_id": pid, "relation": "DOCUMENTED_IN"})
 
-        for dom in (data.get("application_domains") or [fallback_domain_from_category(pinfo.get("category", ""))]):
+        raw_domains = data.get("application_domains") or []
+        if raw_domains:
+            for idx, dom in enumerate(raw_domains):
+                if dom == "General World Simulation" or pass_decision2(pid, "domain", idx):
+                    domain_set.add(dom)
+                    e_dom.append({"model_id": model_id, "domain_name": dom, "relation": "APPLIED_TO"})
+        else:
+            dom = fallback_domain_from_category(pinfo.get("category", ""))
             domain_set.add(dom)
             e_dom.append({"model_id": model_id, "domain_name": dom, "relation": "APPLIED_TO"})
 
-        for tech in data.get("architecture_components") or []:
+        for idx, tech in enumerate(data.get("architecture_components") or []):
             tname = canonicalize_tech(tech.get("name", ""))
-            if tname:
+            if tname and pass_decision2(pid, "tech", idx):
                 arch_reg.setdefault(tname, tech.get("category", "Backbone"))
                 e_tech.append({"model_id": model_id, "tech_name": tname, "role": tech.get("role", ""), "relation": "ADOPTS_TECH"})
 
         if is_fulltext:
-            for ds in data.get("datasets_used") or []:
+            for idx, ds in enumerate(data.get("datasets_used") or []):
                 dname = canonicalize_dataset_or_benchmark(ds.get("dataset_name", ""))
-                if dname:
+                if dname and pass_decision2(pid, "dataset", idx):
                     dataset_set.add(dname)
                     e_train.append({"model_id": model_id, "dataset_name": dname, "stage": ds.get("stage", "unspecified"), "relation": "TRAINED_ON"})
-            for ev in data.get("evaluations") or []:
+            for idx, ev in enumerate(data.get("evaluations") or []):
                 bname = canonicalize_dataset_or_benchmark(ev.get("benchmark", ""))
-                if bname:
+                if bname and pass_decision2(pid, "eval", idx):
                     bench_reg.setdefault(bname, "")
                     e_eval.append({
                         "model_id": model_id, "benchmark_name": bname,
@@ -163,25 +200,27 @@ def main():
                         "setting": ev.get("setting") or "", "relation": "EVALUATED_ON",
                     })
         else:
-            for ds in data.get("datasets_mentioned") or []:
+            for idx, ds in enumerate(data.get("datasets_mentioned") or []):
                 dname = canonicalize_dataset_or_benchmark(ds)
-                if dname:
+                if dname and pass_decision2(pid, "dataset", idx):
                     dataset_set.add(dname)
                     e_train.append({"model_id": model_id, "dataset_name": dname, "stage": "unspecified", "relation": "TRAINED_ON"})
-            for bm in data.get("benchmarks_mentioned") or []:
+            for idx, bm in enumerate(data.get("benchmarks_mentioned") or []):
                 bname = canonicalize_dataset_or_benchmark(bm)
-                if bname:
+                if bname and pass_decision2(pid, "eval", idx):
                     bench_reg.setdefault(bname, "")
                     e_eval.append({"model_id": model_id, "benchmark_name": bname, "metric": "", "score": "", "setting": "", "relation": "EVALUATED_ON"})
 
         # 原文证据校验 1：跨模型关系
-        for rel in data.get("model_relations") or []:
+        for idx, rel in enumerate(data.get("model_relations") or []):
             raw_tgt = rel.get("target_model", "")
             quote = rel.get("evidence_quote", "")
             if is_generic_target_model(raw_tgt):
                 continue
             if not verify_evidence_in_source(quote, source_text):
                 dropped_unverified["relation"] += 1
+                continue
+            if not pass_decision2(pid, "relation", idx):
                 continue
             tname = canonicalize_target_model(raw_tgt)
             if tname and tname.lower() != entity_name.lower():
@@ -193,10 +232,12 @@ def main():
                 })
 
         # 原文证据校验 2：Challenge（痛点）
-        for ch in data.get("challenges_addressed") or []:
+        for idx, ch in enumerate(data.get("challenges_addressed") or []):
             quote = ch.get("evidence_quote", "")
             if not verify_evidence_in_source(quote, source_text):
                 dropped_unverified["challenge"] += 1
+                continue
+            if not pass_decision2(pid, "challenge", idx):
                 continue
             cname = ch["challenge"]
             challenge_set.add(cname)
@@ -207,10 +248,12 @@ def main():
             })
 
         # 原文证据校验 3：CoreIdea & IdeaShift（核心思想与脉络转向）
-        for ci in data.get("core_ideas") or []:
+        for idx, ci in enumerate(data.get("core_ideas") or []):
             quote = ci.get("evidence_quote", "")
             if not verify_evidence_in_source(quote, source_text):
                 dropped_unverified["idea"] += 1
+                continue
+            if not pass_decision2(pid, "idea", idx):
                 continue
             iname = ci["idea"]
             idea_set.add(iname)
@@ -220,10 +263,12 @@ def main():
                 "evidence_quote": quote, "relation": "EMBODIES_IDEA",
             })
 
-        for sh in data.get("idea_shifts") or []:
+        for idx, sh in enumerate(data.get("idea_shifts") or []):
             quote = sh.get("evidence_quote", "")
             if not verify_evidence_in_source(quote, source_text):
                 dropped_unverified["shift"] += 1
+                continue
+            if not pass_decision2(pid, "shift", idx):
                 continue
             f_idea, t_idea = sh["from_idea"], sh["to_idea"]
             if f_idea == t_idea:
@@ -285,11 +330,14 @@ def main():
     _save_csv(e_challenge, ["model_id", "challenge_id", "challenge_name", "detail_zh", "evidence_quote", "relation"], "edges_addresses_challenge.csv", ["model_id", "challenge_id"])
     _save_csv(e_idea, ["model_id", "idea_id", "idea_name", "how_applied_zh", "evidence_quote", "relation"], "edges_embodies_idea.csv", ["model_id", "idea_id"])
     _save_csv(e_idea_shift, ["from_idea_id", "from_idea_name", "to_idea_id", "to_idea_name", "via_model_id", "via_model_name", "release_year", "shift_reason_zh", "evidence_quote", "relation"], "edges_idea_evolves_to.csv", ["from_idea_id", "to_idea_id", "via_model_id"])
+    _save_csv(e_introduces, ["paper_id", "target_type", "target_name", "relation"], "edges_introduces.csv", ["paper_id", "target_type", "target_name"])
 
     print(f"[导出完成] Neo4j CSV 已写入 {NEO4J_DIR}")
     print(f"  节点: Pubs={len(nodes_pubs)}, Models={len(nodes_models)}, Challenges={len(challenge_set)}, CoreIdeas={len(idea_set)}")
     print(f"  思想边: ADDRESSES={len(e_challenge)}, EMBODIES_IDEA={len(e_idea)}, EVOLVES_TO={len(e_idea_shift)}")
     print(f"  防幻觉拦截（原文找不到证据）: {dropped_unverified}")
+    if decision_scores:
+        print(f"  Decision2 语义拦截 (<{args.decision_threshold}): {dropped_decision2}")
 
 
 if __name__ == "__main__":
