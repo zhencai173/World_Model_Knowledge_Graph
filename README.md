@@ -46,7 +46,7 @@
    python scripts/03_extract_deep.py --limit 3
    python scripts/03_extract_deep.py --workers 4
    ```
-5. **（可选）Gemini Decision 2 语义防幻觉检测**（对全量 8 类抽取边并行打分，生成 `decision_audit.jsonl` 与 `decision_flagged.csv`）：
+5. **Gemini Decision 2 语义防幻觉检测**（对全量 8 类抽取边并行打分，生成 `decision_audit.jsonl` 与 `decision_flagged.csv`）：
    ```bash
    python scripts/03b_verify_decisions.py --dry-run
    python scripts/03b_verify_decisions.py --ids 2301.04104 2205.15868
